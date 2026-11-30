@@ -15,7 +15,7 @@
   "minAge": 18,
   "website": "https://goldenhorn.si/",
   "url": "https://consurf.net/conventions/goldenhorn",
-  "lastModified": "2026-11-20T18:00:11.846Z",
+  "lastModified": "2026-11-24T03:32:48.818Z",
   "events": [
     {
       "id": "cmqnlvxuh00iolh01d6w451zb",
@@ -160,7 +160,7 @@
       "startDate": "2026-11-05",
       "endDate": "2026-11-08",
       "timezone": "Europe/Ljubljana",
-      "attendeeCount": 0,
+      "attendeeCount": 500,
       "fursuiterCount": 0,
       "vendorCount": 0,
       "charityRaised": 0,

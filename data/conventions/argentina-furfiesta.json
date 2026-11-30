@@ -15,14 +15,14 @@
   "minAge": null,
   "website": "https://furfiesta.com",
   "url": "https://consurf.net/conventions/argentina-furfiesta",
-  "lastModified": "2026-11-01T17:06:07.965Z",
+  "lastModified": "2026-11-28T21:48:16.127Z",
   "events": [
     {
       "id": "cmhpe4z2x00kqian04c5qoums",
       "slug": "argentina-furfiesta-2019",
       "name": "Argentina FurFiesta",
       "url": "https://consurf.net/argentina-furfiesta-2019",
-      "address": "Castelar, B, Argentina",
+      "address": "Hotel Castelar & Spa, Castelar, Av. de Mayo 1152, C1085 ABO, Cdad. Autónoma de Buenos Aires, Argentina",
       "country": "ARG",
       "category": "ON_SITE",
       "isCancelled": false,
@@ -31,39 +31,12 @@
       "timezone": "America/Argentina/Buenos_Aires",
       "attendeeCount": 234,
       "fursuiterCount": 91,
-      "vendorCount": null,
+      "vendorCount": 0,
       "charityRaised": 80647,
       "charityName": "Bocalan Argentina",
       "onlinePlatforms": [],
       "guestsOfHonor": [
         "Fox Amoore"
-      ],
-      "sources": [],
-      "createdAt": "2026-01-12T16:29:47.458Z",
-      "venues": [],
-      "prices": []
-    },
-    {
-      "id": "cmhpe4z3i019gian07vu54dy5",
-      "slug": "argentina-furfiesta-2021",
-      "name": "Argentina FurFiesta",
-      "url": "https://consurf.net/argentina-furfiesta-2021",
-      "address": "Virtual",
-      "country": "ARG",
-      "category": "MOVED_ONLINE",
-      "isCancelled": false,
-      "startDate": "2019-11-06",
-      "endDate": "2019-11-07",
-      "timezone": null,
-      "attendeeCount": null,
-      "fursuiterCount": null,
-      "vendorCount": null,
-      "charityRaised": 252703,
-      "charityName": null,
-      "onlinePlatforms": [],
-      "guestsOfHonor": [
-        "Negy",
-        "Peritian"
       ],
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
@@ -95,6 +68,36 @@
       "prices": []
     },
     {
+      "id": "cmhpe4z3i019gian07vu54dy5",
+      "slug": "argentina-furfiesta-2021",
+      "name": "Argentina FurFiesta",
+      "url": "https://consurf.net/argentina-furfiesta-2021",
+      "address": "Virtual",
+      "country": "ARG",
+      "category": "MOVED_ONLINE",
+      "isCancelled": false,
+      "startDate": "2021-11-06",
+      "endDate": "2021-11-07",
+      "timezone": "America/Argentina/La_Rioja",
+      "attendeeCount": 0,
+      "fursuiterCount": null,
+      "vendorCount": 0,
+      "charityRaised": 252703,
+      "charityName": "Adopciones Quilmes",
+      "onlinePlatforms": [],
+      "guestsOfHonor": [
+        "Negy",
+        "Peritian"
+      ],
+      "sources": [
+        "https://en.wikifur.com/wiki/Argentina_FurFiesta",
+        "https://furfiesta.com/past-editions"
+      ],
+      "createdAt": "2026-01-12T16:29:47.458Z",
+      "venues": [],
+      "prices": []
+    },
+    {
       "id": "cmhpe4z3600ufian0fgl9vfrj",
       "slug": "argentina-furfiesta-2022",
       "name": "Argentina FurFiesta",
@@ -108,15 +111,17 @@
       "timezone": "America/Argentina/Buenos_Aires",
       "attendeeCount": 369,
       "fursuiterCount": 118,
-      "vendorCount": null,
+      "vendorCount": 0,
       "charityRaised": 1108840,
-      "charityName": null,
+      "charityName": "Asociación Contra Maltrato Animal (ACMA)",
       "onlinePlatforms": [],
       "guestsOfHonor": [
         "Alibi",
         "Zue"
       ],
-      "sources": [],
+      "sources": [
+        "https://furfiesta.com/past-editions"
+      ],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
       "prices": []
@@ -135,14 +140,16 @@
       "timezone": "America/Argentina/Buenos_Aires",
       "attendeeCount": 427,
       "fursuiterCount": 165,
-      "vendorCount": null,
+      "vendorCount": 0,
       "charityRaised": 2141691,
-      "charityName": null,
+      "charityName": "Asociación Contra Maltrato Animal (ACMA)",
       "onlinePlatforms": [],
       "guestsOfHonor": [
         "Garoline"
       ],
-      "sources": [],
+      "sources": [
+        "https://furfiesta.com/past-editions"
+      ],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
       "prices": []
@@ -161,14 +168,16 @@
       "timezone": "America/Argentina/Buenos_Aires",
       "attendeeCount": 448,
       "fursuiterCount": 150,
-      "vendorCount": null,
+      "vendorCount": 0,
       "charityRaised": 5078452,
-      "charityName": null,
+      "charityName": "Asociación Contra Maltrato Animal (ACMA)",
       "onlinePlatforms": [],
       "guestsOfHonor": [
         "CoddyBarks"
       ],
-      "sources": [],
+      "sources": [
+        "https://furfiesta.com/past-editions"
+      ],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
       "prices": []
@@ -187,15 +196,17 @@
       "timezone": "America/Argentina/Buenos_Aires",
       "attendeeCount": 472,
       "fursuiterCount": 187,
-      "vendorCount": null,
+      "vendorCount": 0,
       "charityRaised": 7291502.25,
-      "charityName": null,
+      "charityName": "Refugio Feliz",
       "onlinePlatforms": [],
       "guestsOfHonor": [
         "Chamaquense",
         "Fox Amoore"
       ],
-      "sources": [],
+      "sources": [
+        "https://furfiesta.com/past-editions"
+      ],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
       "prices": []
@@ -216,13 +227,15 @@
       "fursuiterCount": 0,
       "vendorCount": 0,
       "charityRaised": 12042592,
-      "charityName": null,
+      "charityName": "Refugio Feliz",
       "onlinePlatforms": [],
       "guestsOfHonor": [
         "ElMichi",
         "Velow"
       ],
-      "sources": [],
+      "sources": [
+        "https://furfiesta.com/past-editions"
+      ],
       "createdAt": "2026-01-13T02:01:36.329Z",
       "venues": [],
       "prices": []

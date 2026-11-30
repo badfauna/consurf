@@ -15,7 +15,7 @@
   "minAge": null,
   "website": "https://furzue.com/",
   "url": "https://consurf.net/conventions/furzue",
-  "lastModified": "2026-11-17T03:00:16.468Z",
+  "lastModified": "2026-11-29T00:26:33.900Z",
   "events": [
     {
       "id": "cmwk21jjq000qnw01qzd3rh1j",
@@ -44,8 +44,58 @@
         "https://furzue.com"
       ],
       "createdAt": "2026-11-17T02:09:59.606Z",
-      "venues": [],
-      "prices": []
+      "venues": [
+        {
+          "id": "cmx1330s80004o601uoh30vrp",
+          "name": "Sumatra Hotel e Centro de Convenções",
+          "address": "Rua Senador Souza Naves, 803, Londrina, PR, Brazil",
+          "isMain": true
+        }
+      ],
+      "prices": [
+        {
+          "priceType": "Base: Inteira",
+          "amount": 550,
+          "currency": "BRL",
+          "rateCutoff": null
+        },
+        {
+          "priceType": "Base: Meia",
+          "amount": 250,
+          "currency": "BRL",
+          "rateCutoff": null
+        },
+        {
+          "priceType": "Base: Social (Doação de 1Kg alimento)",
+          "amount": 300,
+          "currency": "BRL",
+          "rateCutoff": null
+        },
+        {
+          "priceType": "Patrono (Add-on 2x)",
+          "amount": 2900,
+          "currency": "BRL",
+          "rateCutoff": null
+        },
+        {
+          "priceType": "Plus (Add-on)",
+          "amount": 150,
+          "currency": "BRL",
+          "rateCutoff": null
+        },
+        {
+          "priceType": "Premium (Add-on)",
+          "amount": 400,
+          "currency": "BRL",
+          "rateCutoff": null
+        },
+        {
+          "priceType": "VIP (Add-on)",
+          "amount": 850,
+          "currency": "BRL",
+          "rateCutoff": null
+        }
+      ]
     }
   ]
 }

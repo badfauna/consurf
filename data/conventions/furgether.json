@@ -15,7 +15,7 @@
   "minAge": null,
   "website": "https://www.furgether.at/en/",
   "url": "https://consurf.net/conventions/furgether",
-  "lastModified": "2026-11-01T17:20:29.257Z",
+  "lastModified": "2026-11-29T16:21:22.863Z",
   "events": [
     {
       "id": "cmmjs56mq001uoa017pf0222j",
@@ -221,7 +221,7 @@
       "startDate": "2026-09-16",
       "endDate": "2026-09-20",
       "timezone": "Europe/Vienna",
-      "attendeeCount": null,
+      "attendeeCount": 92,
       "fursuiterCount": null,
       "vendorCount": null,
       "charityRaised": null,

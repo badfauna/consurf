@@ -6,7 +6,7 @@
   "name": "Furvester",
   "shortName": null,
   "description": "We are an annual furry convention which takes place in the south of Germany and is always held around New Year's Eve, shortly after Christmas, organized by the \"Flussfussels e. V.\" association.",
-  "blueskyHandle": null,
+  "blueskyHandle": "furvester.org",
   "moreInformation": "https://t.me/furvester_announcements",
   "codeOfConduct": "https://furvester.org/attending/rules-of-conduct",
   "hostCountry": "DEU",
@@ -15,7 +15,7 @@
   "minAge": 18,
   "website": "https://furvester.org",
   "url": "https://consurf.net/conventions/furvester",
-  "lastModified": "2026-11-01T17:13:21.986Z",
+  "lastModified": "2026-11-25T01:25:58.255Z",
   "events": [
     {
       "id": "cmhpe4z2u00gsian0gq1xfrwl",

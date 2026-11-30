@@ -5,7 +5,7 @@
   "slug": "furpile",
   "name": "Furpile",
   "shortName": "FPE",
-  "description": null,
+  "description": "Furpile to konwent (wydarzenie kulturalne) trwający trzy dni (zazwyczaj jest to od piątku do niedzieli) zbierający członków subkultury furry. Na wydarzeniu dostępne są różnego rodzaju prelekcje, atrakcje stałe, a także gry i zabawy.\r\n\r\nHistoria Furpile zaczyna się dawno temu (w 2020 roku), gdy to podkręcony do 220% Toster, zdrowo walnięta Wilczyca oraz chytry Lis postanowili zorganizować futrzasty konwent. Przygotowania szły pełną parą i pomimo kilku drobnych potknięć wydarzenie zapowiadało się bardzo dobrze. Niestety pandemia COVID-19 będąca wtedy czymś nowym miała inne plany. Wchodzące kolejne obostrzenia zamknęły hotele, Furpile 2021 niestety nie mogło się odbyć i projekt został oficjalnie zawieszony do odwołania. W końcu zespół organizatorski uzbrojony w nową wiedzę i doświadczenie zebrał się ponownie, znalazł kilku dodatkowych śmiałków i tak oto w 2024 roku byliśmy świadkami pierwszej udanej edycji.",
   "blueskyHandle": "furpile.pl",
   "moreInformation": "https://t.me/info_furpile",
   "codeOfConduct": "https://furpile.pl/convention-rules",
@@ -15,7 +15,7 @@
   "minAge": 18,
   "website": "https://furpile.pl",
   "url": "https://consurf.net/conventions/furpile",
-  "lastModified": "2026-10-29T03:00:23.802Z",
+  "lastModified": "2026-11-28T19:10:50.734Z",
   "events": [
     {
       "id": "cmhpe4z3a010cian0lv1xefd0",
@@ -33,10 +33,12 @@
       "fursuiterCount": 0,
       "vendorCount": 0,
       "charityRaised": 0,
-      "charityName": null,
+      "charityName": "Stowarzyszenie Otwarte Klatki; Stowarzyszenie OwO",
       "onlinePlatforms": [],
       "guestsOfHonor": [],
-      "sources": [],
+      "sources": [
+        "https://2024.furpile.pl/aukcja"
+      ],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
       "prices": []
@@ -57,10 +59,12 @@
       "fursuiterCount": 0,
       "vendorCount": 0,
       "charityRaised": 0,
-      "charityName": null,
+      "charityName": "Stowarzyszenie Przyjaciół Bezpańskich Zwierząt \"Cichy Kąt\" w Tarnowskich Górach ; Stowarzyszenie OwO",
       "onlinePlatforms": [],
       "guestsOfHonor": [],
-      "sources": [],
+      "sources": [
+        "https://2025.furpile.pl/auction"
+      ],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
       "prices": []
@@ -81,10 +85,16 @@
       "fursuiterCount": 0,
       "vendorCount": 0,
       "charityRaised": 0,
-      "charityName": null,
+      "charityName": "Stowarzyszenie Przyjaciół Bezpańskich Zwierząt \"Cichy Kąt\" w Tarnowskich Górach",
       "onlinePlatforms": [],
-      "guestsOfHonor": [],
-      "sources": [],
+      "guestsOfHonor": [
+        "Matthew \"Darkflamewolf\" Colvath"
+      ],
+      "sources": [
+        "https://2026.furpile.pl",
+        "https://t.me/info_furpile/250",
+        "https://2026.furpile.pl/auction"
+      ],
       "createdAt": "2026-04-22T12:02:48.065Z",
       "venues": [
         {
@@ -114,6 +124,58 @@
           "rateCutoff": null
         }
       ]
+    },
+    {
+      "id": "cmx0s3hjb001ojl012yqq9shb",
+      "slug": "furpile-2026-09",
+      "name": "Furpile VR",
+      "url": "https://consurf.net/furpile-2026-09",
+      "address": "Instacja grupowa w VRChat",
+      "country": "POL",
+      "category": "MOVED_ONLINE",
+      "isCancelled": false,
+      "startDate": "2026-09-11",
+      "endDate": "2026-09-12",
+      "timezone": null,
+      "attendeeCount": 0,
+      "fursuiterCount": 0,
+      "vendorCount": 0,
+      "charityRaised": 0,
+      "charityName": null,
+      "onlinePlatforms": [],
+      "guestsOfHonor": [],
+      "sources": [
+        "https://t.me/info_furpile/347"
+      ],
+      "createdAt": "2026-11-28T19:03:39.143Z",
+      "venues": [],
+      "prices": []
+    },
+    {
+      "id": "cmx0rxqvz001ijl01izucy1wv",
+      "slug": "furpile-2027",
+      "name": "Furpile",
+      "url": "https://consurf.net/furpile-2027",
+      "address": "Metropol Hotel Katowice, Bytkowska 1a, 40-148 Katowice, Poland",
+      "country": "POL",
+      "category": "ON_SITE",
+      "isCancelled": false,
+      "startDate": "2027-04-22",
+      "endDate": "2027-04-25",
+      "timezone": "Europe/Warsaw",
+      "attendeeCount": null,
+      "fursuiterCount": null,
+      "vendorCount": null,
+      "charityRaised": null,
+      "charityName": null,
+      "onlinePlatforms": [],
+      "guestsOfHonor": [],
+      "sources": [
+        "https://t.me/info_furpile/357"
+      ],
+      "createdAt": "2026-11-28T18:59:11.327Z",
+      "venues": [],
+      "prices": []
     }
   ]
 }

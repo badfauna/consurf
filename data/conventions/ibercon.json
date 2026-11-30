@@ -15,7 +15,7 @@
   "minAge": 18,
   "website": "https://ibercon.org",
   "url": "https://consurf.net/conventions/ibercon",
-  "lastModified": "2026-11-01T17:17:45.370Z",
+  "lastModified": "2026-11-24T02:51:53.420Z",
   "events": [
     {
       "id": "cmhpe4z3d013tian0zajsdss7",
@@ -79,9 +79,15 @@
       "charityName": "Cruz Roja Española",
       "onlinePlatforms": [],
       "guestsOfHonor": [
-        "Max Fluffy"
+        "Max Fluffy",
+        "Yoby Yobser",
+        "Haps"
       ],
-      "sources": [],
+      "sources": [
+        "https://bsky.app/profile/ibercon.org/post/3m6x32q253s2b",
+        "https://bsky.app/profile/ibercon.org/post/3m7xpkhwdhc25",
+        "https://bsky.app/profile/ibercon.org/post/3lzc3jbklac2v"
+      ],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [
         {

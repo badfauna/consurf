@@ -6,7 +6,7 @@
   "name": "New Year's Furry Festival",
   "shortName": "NYFF",
   "description": "NYFF is a 21+ event where the party is the main event. Built around a massive stage and live entertainment, it’s a high-energy space for those who want to spend their New Year’s celebrating with the furry community. Let’s ring in the new year together.",
-  "blueskyHandle": null,
+  "blueskyHandle": "newyearsfurryfestival.com",
   "moreInformation": null,
   "codeOfConduct": null,
   "hostCountry": "USA",
@@ -15,7 +15,7 @@
   "minAge": 21,
   "website": "https://newyearsfurryfestival.com/",
   "url": "https://consurf.net/conventions/nyff",
-  "lastModified": "2026-10-29T03:00:23.802Z",
+  "lastModified": "2026-11-25T01:27:18.848Z",
   "events": [
     {
       "id": "cmp5x8sfc004glf01w4q59hef",
