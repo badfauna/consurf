@@ -539,6 +539,12 @@
           "name": "Sheraton Centre Toronto Hotel",
           "address": "123 Queen Street West, Toronto, ON M5H 3M9, Canada",
           "isMain": true
+        },
+        {
+          "id": "cmx6tgopj0033o6019ji4z2d3",
+          "name": "Marriott Downtown at Eaton Centre",
+          "address": "525 Bay St., Toronto, ON M5G 2L2, Canada",
+          "isMain": false
         }
       ],
       "prices": [

@@ -5,7 +5,7 @@
   "slug": "fox-den-con",
   "name": "Fox Den Con",
   "shortName": null,
-  "description": "Denver's newest furry convention! Come join the Cult Of The Fox!* (*Not a real cult).\r\n\r\nFox Den Con is organized and run by Fox Den Club. We are a non-profit corporation under IRS code 501(c)(7), which means any money we get goes right back to all of you!",
+  "description": "Denver's furry convention! Fox Den Con is organized and run by Fox Den Club. We are a non-profit corporation under IRS code 501(c)(7), which means any money we get goes right back to all of you!",
   "blueskyHandle": "foxdencon.bsky.social",
   "moreInformation": null,
   "codeOfConduct": "https://foxdenclub.org/#/code-of-conduct",
@@ -15,7 +15,7 @@
   "minAge": null,
   "website": "https://foxdenclub.org/",
   "url": "https://consurf.net/conventions/fox-den-con",
-  "lastModified": "2026-10-29T03:00:23.802Z",
+  "lastModified": "2026-12-03T03:24:48.493Z",
   "events": [
     {
       "id": "cmua2wt9d001hp601uk2y9qgg",
@@ -29,14 +29,18 @@
       "startDate": "2027-02-19",
       "endDate": "2027-02-21",
       "timezone": "America/Denver",
-      "attendeeCount": null,
-      "fursuiterCount": null,
-      "vendorCount": null,
-      "charityRaised": null,
+      "attendeeCount": 0,
+      "fursuiterCount": 0,
+      "vendorCount": 0,
+      "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
-      "guestsOfHonor": [],
-      "sources": [],
+      "guestsOfHonor": [
+        "Tango"
+      ],
+      "sources": [
+        "https://bsky.app/profile/foxdencon.bsky.social/post/3n2whkjmwjs2h"
+      ],
       "createdAt": "2026-09-20T17:17:12.097Z",
       "venues": [],
       "prices": [

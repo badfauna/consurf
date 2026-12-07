@@ -15,7 +15,7 @@
   "minAge": null,
   "website": "https://furzue.com/",
   "url": "https://consurf.net/conventions/furzue",
-  "lastModified": "2026-11-29T00:26:33.900Z",
+  "lastModified": "2026-11-30T20:48:49.435Z",
   "events": [
     {
       "id": "cmwk21jjq000qnw01qzd3rh1j",
@@ -33,7 +33,7 @@
       "fursuiterCount": 0,
       "vendorCount": 0,
       "charityRaised": 0,
-      "charityName": null,
+      "charityName": "SOS Vida Animal Londrina",
       "onlinePlatforms": [],
       "guestsOfHonor": [
         "Mock",
@@ -41,7 +41,8 @@
         "Arkoss"
       ],
       "sources": [
-        "https://furzue.com"
+        "https://furzue.com",
+        "https://t.me/furzue/58"
       ],
       "createdAt": "2026-11-17T02:09:59.606Z",
       "venues": [

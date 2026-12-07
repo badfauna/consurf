@@ -15,7 +15,7 @@
   "minAge": null,
   "website": "https://furfest.org",
   "url": "https://consurf.net/conventions/midwest-furfest",
-  "lastModified": "2026-11-03T23:33:30.468Z",
+  "lastModified": "2026-12-07T01:00:15.204Z",
   "events": [
     {
       "id": "cmhpe4z2g000yian0brq9dzqi",
@@ -667,6 +667,32 @@
       "startDate": "2026-12-03",
       "endDate": "2026-12-06",
       "timezone": "America/Chicago",
+      "attendeeCount": 19595,
+      "fursuiterCount": 0,
+      "vendorCount": 0,
+      "charityRaised": 171000,
+      "charityName": null,
+      "onlinePlatforms": [],
+      "guestsOfHonor": [],
+      "sources": [
+        "https://en.wikifur.com/wiki/Midwest_FurFest"
+      ],
+      "createdAt": "2026-01-18T06:02:08.728Z",
+      "venues": [],
+      "prices": []
+    },
+    {
+      "id": "cmxcj4o070009lh01dwc8eei8",
+      "slug": "midwest-furfest-2027",
+      "name": "Midwest FurFest",
+      "url": "https://consurf.net/midwest-furfest-2027",
+      "address": "Donald E. Stephens Convention Center, 5555 North River Road, Rosemont, IL 60018, United States of America",
+      "country": "USA",
+      "category": "ON_SITE",
+      "isCancelled": false,
+      "startDate": "2027-12-02",
+      "endDate": "2027-12-05",
+      "timezone": "America/Chicago",
       "attendeeCount": 0,
       "fursuiterCount": 0,
       "vendorCount": 0,
@@ -675,9 +701,9 @@
       "onlinePlatforms": [],
       "guestsOfHonor": [],
       "sources": [
-        "https://en.wikifur.com/wiki/Midwest_FurFest"
+        "https://t.me/FurFest/610"
       ],
-      "createdAt": "2026-01-18T06:02:08.728Z",
+      "createdAt": "2026-12-07T00:25:51.751Z",
       "venues": [],
       "prices": []
     }

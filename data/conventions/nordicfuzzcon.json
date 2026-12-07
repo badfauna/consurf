@@ -15,7 +15,7 @@
   "minAge": 18,
   "website": "https://nordicfuzzcon.org",
   "url": "https://consurf.net/conventions/nordicfuzzcon",
-  "lastModified": "2026-11-01T17:13:31.843Z",
+  "lastModified": "2026-12-03T20:39:27.670Z",
   "events": [
     {
       "id": "cmhpe4z2m0087ian03t7biy7k",
@@ -351,7 +351,7 @@
       "attendeeCount": 5962,
       "fursuiterCount": 0,
       "vendorCount": 0,
-      "charityRaised": 0,
+      "charityRaised": 383703,
       "charityName": "Råtthjälpen",
       "onlinePlatforms": [],
       "guestsOfHonor": [
@@ -360,7 +360,10 @@
         "FurScience",
         "Grimner"
       ],
-      "sources": [],
+      "sources": [
+        "https://archive.nordicfuzzcon.org/year/2026/live/",
+        "https://en.wikifur.com/wiki/NordicFuzzCon"
+      ],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
       "prices": []
