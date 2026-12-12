@@ -1,5 +1,5 @@
 [![Support on Ko-Fi](https://img.shields.io/badge/support-buy_me_a_coffee-blue)](https://ko-fi.com/getnuki)
-[![Bluesky followers](https://img.shields.io/bluesky/followers/consurf.bsky.social)](https://bsky.app/profile/consurf.bsky.social)
+[![Bluesky followers](https://img.shields.io/bluesky/followers/consurf.bsky.social)](https://bsky.app/profile/consurf.net)
 
 
 # Consurf Open Data
