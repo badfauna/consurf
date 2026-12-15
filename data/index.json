@@ -1,7 +1,7 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/index.schema.json",
   "schemaVersion": 3,
-  "generatedAt": "2026-12-07T20:40:26.691Z",
+  "generatedAt": "2026-12-15T03:26:06.905Z",
   "conventions": [
     {
       "id": "cmnwk0g800049mc011x2mi3in",
@@ -112,8 +112,8 @@
       "slug": "anthro-new-mexico",
       "name": "Anthro New Mexico",
       "path": "data/conventions/anthro-new-mexico.json",
-      "sha256": "112d8bcf133597a8e2d292caa5c1dbebb222988980fc05e07b95f913b4965300",
-      "lastModified": "2026-11-25T00:58:27.733Z"
+      "sha256": "263163054230d83873cdfc77f64b5acb81072d9167d3394fa784c0aec54ed6f7",
+      "lastModified": "2026-12-14T21:26:16.647Z"
     },
     {
       "id": "cmgiswmgl004viae0jbpnieda",
@@ -688,8 +688,8 @@
       "slug": "eurofurence",
       "name": "Eurofurence",
       "path": "data/conventions/eurofurence.json",
-      "sha256": "ee84f7ffcc231c99a836d4b62f74efadd0b16ddbb9e4338c030c1850d2a98276",
-      "lastModified": "2026-11-01T17:10:46.307Z"
+      "sha256": "e305f38609c8e57af1337c7950a061f395abf1535e9a4444e13dbde4a1f0db72",
+      "lastModified": "2026-12-14T22:04:38.754Z"
     },
     {
       "id": "cmgiswmgm005niae0ggtsmmpf",
@@ -1272,15 +1272,15 @@
       "slug": "furry-takeover",
       "name": "Furry Takeover",
       "path": "data/conventions/furry-takeover.json",
-      "sha256": "c11f5c1e0fb2d4ebeeb228640c190949d3a799625e818df253072a1125047938",
-      "lastModified": "2026-11-01T17:17:09.087Z"
+      "sha256": "617eefa4a04e1369ea8841275a397311a3df85a03f63d5d137167ee9314cb91e",
+      "lastModified": "2026-12-11T17:00:26.597Z"
     },
     {
       "id": "cmgiswmgg001liae0aslpdlda",
       "slug": "furry-weekend-holland",
       "name": "Furry Weekend Holland",
       "path": "data/conventions/furry-weekend-holland.json",
-      "sha256": "d0b7aefb171c2f3279e6fafadad57382d690310af77a2a4e0d0c9227361e1fd1",
+      "sha256": "9b28198daf5099588dda3b5c8fbcf27803c2435e58a31caa533da263f8eaab99",
       "lastModified": "2026-11-01T17:07:51.469Z"
     },
     {
@@ -1396,12 +1396,20 @@
       "lastModified": "2026-11-01T17:20:28.118Z"
     },
     {
+      "id": "cmxi8x5lx005clh01k61ropks",
+      "slug": "furstival",
+      "name": "Furstival",
+      "path": "data/conventions/furstival.json",
+      "sha256": "84a8d48c85e2d6bc47d71716703d7c560548e735fffdc726d404e44af2397c50",
+      "lastModified": "2026-12-11T01:11:05.779Z"
+    },
+    {
       "id": "cmrvi3ybx0022lh016yr93wx9",
       "slug": "furtal",
       "name": "Furtal",
       "path": "data/conventions/furtal.json",
-      "sha256": "f55a5bf7495cc65221a96b3f9e0d77792110d48f19c34ad93b8cb2082e0e0a21",
-      "lastModified": "2026-10-29T03:00:23.802Z"
+      "sha256": "30d72efbf5caf49bfc5b53d7e0944f0527c8d36f5203f9af95a436f81cf20c0f",
+      "lastModified": "2026-12-08T04:00:19.701Z"
     },
     {
       "id": "cmgiswmgg001uiae0jav2gi51",
@@ -1424,8 +1432,8 @@
       "slug": "further-south",
       "name": "Further South",
       "path": "data/conventions/further-south.json",
-      "sha256": "0ba3aadbc21070b4804503196d43c00f13e548676491678f514919227388885d",
-      "lastModified": "2026-11-01T17:20:21.936Z"
+      "sha256": "4b416e0faa928dce743e5da7709d6545cff9a604d39559a74ec4b36e9fc1c394",
+      "lastModified": "2026-12-13T00:46:36.733Z"
     },
     {
       "id": "cmgiswmgg001xiae0nj7vdbh0",
@@ -1488,8 +1496,8 @@
       "slug": "furzue",
       "name": "Furzuê",
       "path": "data/conventions/furzue.json",
-      "sha256": "2cead7ff522830172c309249381a0ddefbc9398d069ea0c6a2782bbc6b1541ed",
-      "lastModified": "2026-11-30T20:48:49.435Z"
+      "sha256": "c0409bc933e3f41994c960bac0da316cfe9e070d6046e2bd36c60e1959af0d5f",
+      "lastModified": "2026-12-08T22:50:59.539Z"
     },
     {
       "id": "cmgiswmgi0033iae0jaqzzwux",
@@ -1816,8 +1824,8 @@
       "slug": "little-island-furcon",
       "name": "Little Island Furcon",
       "path": "data/conventions/little-island-furcon.json",
-      "sha256": "9ec10315f3e9143dbecdebc7269ac65e0050f615cd6448a23ee1378b51468bf6",
-      "lastModified": "2026-11-01T17:04:49.282Z"
+      "sha256": "45476abd16e78ccf8a986dd2ecc2655896513d0485b5d4054ae12c17a9d6d9c6",
+      "lastModified": "2026-12-11T17:00:27.981Z"
     },
     {
       "id": "cmgiswmgo0078iae0g0ider7u",
@@ -1832,7 +1840,7 @@
       "slug": "louisianthro",
       "name": "Louisianthro",
       "path": "data/conventions/louisianthro.json",
-      "sha256": "25d6502d42be2bf59b026f633e46bb8c9307ed56ea98f2c84c1e1843981dd05d",
+      "sha256": "4a4a87f8d3941236820bbe0f629a3ab0e8d51590de3576dc8382311f53f4800b",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -1896,8 +1904,8 @@
       "slug": "midwest-furfest",
       "name": "Midwest FurFest",
       "path": "data/conventions/midwest-furfest.json",
-      "sha256": "36ac0960a80acb56f6acd03bafad005a9387c29df205c58078c4a07b410f16f2",
-      "lastModified": "2026-12-07T01:00:15.204Z"
+      "sha256": "4b352d3dc57707984720a058cacb1bb576408428920e36c7e8a02b59e7cbb9e4",
+      "lastModified": "2026-12-11T01:11:10.509Z"
     },
     {
       "id": "cmgiswmgp007diae0qcfp4g0b",
@@ -1936,8 +1944,8 @@
       "slug": "montana-anthro-ski-weekend",
       "name": "Montana Anthro Ski Weekend",
       "path": "data/conventions/montana-anthro-ski-weekend.json",
-      "sha256": "f4a74743096d4d9041b6dd472d98a06bd74b3801a71dc079569835907bf82aee",
-      "lastModified": "2026-11-01T17:04:43.474Z"
+      "sha256": "fb85d8a43aacd5e08a9c2dec55e76beccedba03201eebf7239a122f2cd81a7dc",
+      "lastModified": "2026-12-11T17:00:20.204Z"
     },
     {
       "id": "cmgiswmgg0022iae0jbl0bk64",
@@ -2144,8 +2152,8 @@
       "slug": "patas",
       "name": "Patas",
       "path": "data/conventions/patas.json",
-      "sha256": "da1e0eaed5359525e31ad4dd9d3d5523b3f1eb4c8d44870f69da51ae32353648",
-      "lastModified": "2026-10-30T19:52:46.940Z"
+      "sha256": "10b7fab017a1328ab2362cf97f792686a77acbda5aae582d47861432c25767c9",
+      "lastModified": "2026-12-14T20:56:49.502Z"
     },
     {
       "id": "cmgiswmgf001aiae0i8c87r95",
@@ -2200,8 +2208,8 @@
       "slug": "pawsome",
       "name": "Pawsome",
       "path": "data/conventions/pawsome.json",
-      "sha256": "e6cedc5467a7a51e5b4bd7874928da30de8a22d1aa617cee15ca19b1344f49fb",
-      "lastModified": "2026-11-01T17:18:30.882Z"
+      "sha256": "78309247bbd7db3cc88ddc111ac022bc627082a7648ae30bd779a5549f507420",
+      "lastModified": "2026-12-13T00:00:21.184Z"
     },
     {
       "id": "cmgiswmgq007yiae0yhz04pyc",
@@ -2704,8 +2712,8 @@
       "slug": "woods-flock",
       "name": "Woods Flock",
       "path": "data/conventions/woods-flock.json",
-      "sha256": "c90f92b09e06af20dbccf21b2e235c7e2c21e331bede8bae973cbbc3860c6806",
-      "lastModified": "2026-11-01T17:19:34.330Z"
+      "sha256": "fb5974bffa58a7b3f696b0821e7e7d9fc76b605c8efad461fcbab13140f994aa",
+      "lastModified": "2026-12-11T17:00:21.693Z"
     },
     {
       "id": "cmgiswmgk0041iae08nvr8ej9",

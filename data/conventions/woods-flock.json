@@ -15,7 +15,7 @@
   "minAge": null,
   "website": "https://woodsflock.com/",
   "url": "https://consurf.net/conventions/woods-flock",
-  "lastModified": "2026-11-01T17:19:34.330Z",
+  "lastModified": "2026-12-11T17:00:21.693Z",
   "events": [
     {
       "id": "cmhpe4z3000npian0hhb5pnvj",
@@ -144,7 +144,7 @@
       "slug": "woods-flock-2026",
       "name": "Woods Flock",
       "url": "https://consurf.net/woods-flock-2026",
-      "address": "Fall Creek Falls State Park, Pikeville, TN, United States of America",
+      "address": "Pikeville, TN, United States of America",
       "country": "USA",
       "category": "ON_SITE",
       "isCancelled": true,
@@ -160,6 +160,30 @@
       "guestsOfHonor": [],
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
+      "venues": [],
+      "prices": []
+    },
+    {
+      "id": "cmxj7qcfg007qlh01lp4ot21w",
+      "slug": "woods-flock-2027",
+      "name": "Woods Flock",
+      "url": "https://consurf.net/woods-flock-2027",
+      "address": "Pikeville, TN, United States of America",
+      "country": "USA",
+      "category": "ON_SITE",
+      "isCancelled": false,
+      "startDate": "2027-04-23",
+      "endDate": "2027-04-25",
+      "timezone": "America/Chicago",
+      "attendeeCount": null,
+      "fursuiterCount": null,
+      "vendorCount": null,
+      "charityRaised": null,
+      "charityName": null,
+      "onlinePlatforms": [],
+      "guestsOfHonor": [],
+      "sources": [],
+      "createdAt": "2026-12-11T16:41:11.020Z",
       "venues": [],
       "prices": []
     }

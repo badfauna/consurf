@@ -7,15 +7,15 @@
   "shortName": null,
   "description": "Patas is a hotel furry convention set on Sorocaba, Sao Paulo.",
   "blueskyHandle": null,
-  "moreInformation": "https://t.me/eventopatas",
+  "moreInformation": "https://t.me/Patas_Anuncio",
   "codeOfConduct": null,
   "hostCountry": "BRA",
   "format": "IN_PERSON",
   "anchorTimezone": null,
-  "minAge": null,
+  "minAge": 18,
   "website": "https://eventopatas.com/",
   "url": "https://consurf.net/conventions/patas",
-  "lastModified": "2026-10-30T19:52:46.940Z",
+  "lastModified": "2026-12-14T20:56:49.502Z",
   "events": [
     {
       "id": "cmkzpcx4k000dp0016gibo0ah",
@@ -77,10 +77,10 @@
       "startDate": "2026-12-11",
       "endDate": "2026-12-13",
       "timezone": "America/Sao_Paulo",
-      "attendeeCount": 0,
-      "fursuiterCount": 0,
+      "attendeeCount": 372,
+      "fursuiterCount": 118,
       "vendorCount": 0,
-      "charityRaised": 0,
+      "charityRaised": 28300.99,
       "charityName": null,
       "onlinePlatforms": [],
       "guestsOfHonor": [],
@@ -125,6 +125,48 @@
           "rateCutoff": null
         }
       ]
+    },
+    {
+      "id": "cmxmsaysr00anlh01bz31m1dv",
+      "slug": "patas-2027",
+      "name": "Patas",
+      "url": "https://consurf.net/patas-2027",
+      "address": "Golden Park Sorocaba & Convenções - Rodovia Senador José Ermírio de Moraes, Jardim Leocadia, Sorocaba - SP, 18087-125, Brazil",
+      "country": "BRA",
+      "category": "ON_SITE",
+      "isCancelled": false,
+      "startDate": "2027-12-10",
+      "endDate": "2027-12-12",
+      "timezone": "America/Sao_Paulo",
+      "attendeeCount": 0,
+      "fursuiterCount": 0,
+      "vendorCount": 0,
+      "charityRaised": 0,
+      "charityName": null,
+      "onlinePlatforms": [],
+      "guestsOfHonor": [
+        "Herutastic",
+        "Syd"
+      ],
+      "sources": [
+        "https://t.me/Patas_Anuncio/448"
+      ],
+      "createdAt": "2026-12-14T04:40:23.980Z",
+      "venues": [
+        {
+          "id": "cmxnr2vpm00bglh0184fgd3im",
+          "name": "Golden Park Sorocaba",
+          "address": "Rodovia Senador José Ermírio de Moraes, Jardim Leocadia, Sorocaba - SP, 18087-125, Brazil",
+          "isMain": true
+        },
+        {
+          "id": "cmxnr341400bklh01t0u5aixg",
+          "name": "Nacional Inn Sorocaba",
+          "address": "Rodovia Senador José Ermírio de Moraes, s/n - Km 2,6 - Iporanga, Sorocaba - SP, 18087-125, Brazil",
+          "isMain": false
+        }
+      ],
+      "prices": []
     }
   ]
 }

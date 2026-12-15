@@ -4,7 +4,7 @@
   "id": "cmwk1j06j000lnw01ahae7596",
   "slug": "furzue",
   "name": "Furzuê",
-  "shortName": null,
+  "shortName": "FZE",
   "description": "Furzuê is a Brazilian furry convention established in 2026 with its first iteration set for 2027. Ran by Gio as a chairperson, a local furry from the Estate of Parana (PR) Brazil.",
   "blueskyHandle": null,
   "moreInformation": "https://t.me/eventofurzue",
@@ -12,10 +12,10 @@
   "hostCountry": "BRA",
   "format": "IN_PERSON",
   "anchorTimezone": null,
-  "minAge": null,
+  "minAge": 16,
   "website": "https://furzue.com/",
   "url": "https://consurf.net/conventions/furzue",
-  "lastModified": "2026-11-30T20:48:49.435Z",
+  "lastModified": "2026-12-08T22:50:59.539Z",
   "events": [
     {
       "id": "cmwk21jjq000qnw01qzd3rh1j",

@@ -15,7 +15,7 @@
   "minAge": null,
   "website": "https://www.furtal.com.br/",
   "url": "https://consurf.net/conventions/furtal",
-  "lastModified": "2026-10-29T03:00:23.802Z",
+  "lastModified": "2026-12-08T04:00:19.701Z",
   "events": [
     {
       "id": "cmrvi8r4r0024lh01krrfhzsb",
@@ -70,7 +70,7 @@
       "slug": "furtal-2026",
       "name": "Furtal",
       "url": "https://consurf.net/furtal-2026",
-      "address": "Espaço Caras, Avenida Doutor Silas Munguba 2257, Itaperi, Fortaleza - CE, 60741-148, Brazil",
+      "address": "Espaço Caras, Avenida Doutor Silas Munguba 2257, Serrinha, Fortaleza - CE, 60741-010, Brazil",
       "country": "BRA",
       "category": "ON_SITE",
       "isCancelled": false,
@@ -86,6 +86,33 @@
       "guestsOfHonor": [],
       "sources": [],
       "createdAt": "2026-07-22T03:18:04.559Z",
+      "venues": [],
+      "prices": []
+    },
+    {
+      "id": "cmxe4ehjq0030lh01o9f075im",
+      "slug": "furtal-2027",
+      "name": "Furtal",
+      "url": "https://consurf.net/furtal-2027",
+      "address": "Espaço Caras, Avenida Doutor Silas Munguba 2257, Serrinha, Fortaleza - CE, 60741-010, Brazil",
+      "country": "BRA",
+      "category": "ON_SITE",
+      "isCancelled": false,
+      "startDate": "2027-07-24",
+      "endDate": "2027-07-25",
+      "timezone": "America/Fortaleza",
+      "attendeeCount": 0,
+      "fursuiterCount": 0,
+      "vendorCount": 0,
+      "charityRaised": 0,
+      "charityName": null,
+      "onlinePlatforms": [],
+      "guestsOfHonor": [],
+      "sources": [
+        "https://www.furtal.com.br/",
+        "https://www.instagram.com/furtalfortaleza"
+      ],
+      "createdAt": "2026-12-08T03:09:08.055Z",
       "venues": [],
       "prices": []
     }

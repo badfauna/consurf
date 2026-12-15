@@ -423,7 +423,26 @@
       "sources": [],
       "createdAt": "2026-04-30T00:39:59.262Z",
       "venues": [],
-      "prices": []
+      "prices": [
+        {
+          "priceType": "1 Person Camping Spot",
+          "amount": 320,
+          "currency": "EUR",
+          "rateCutoff": null
+        },
+        {
+          "priceType": "2 Person Room Share (Per Person)",
+          "amount": 410,
+          "currency": "EUR",
+          "rateCutoff": null
+        },
+        {
+          "priceType": "4 Person Room Share (Per Person)",
+          "amount": 360,
+          "currency": "EUR",
+          "rateCutoff": null
+        }
+      ]
     }
   ]
 }

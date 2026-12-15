@@ -15,7 +15,7 @@
   "minAge": null,
   "website": "https://mtanthroski.com/",
   "url": "https://consurf.net/conventions/montana-anthro-ski-weekend",
-  "lastModified": "2026-11-01T17:04:43.474Z",
+  "lastModified": "2026-12-11T17:00:20.204Z",
   "events": [
     {
       "id": "cmhpe4z3o01g2ian0yp3zqhnd",
@@ -110,6 +110,30 @@
       "guestsOfHonor": [],
       "sources": [],
       "createdAt": "2026-01-25T03:44:46.482Z",
+      "venues": [],
+      "prices": []
+    },
+    {
+      "id": "cmxj7bily007elh012ro06bm6",
+      "slug": "montana-anthro-ski-weekend-2027",
+      "name": "Montana Anthro Ski Weekend",
+      "url": "https://consurf.net/montana-anthro-ski-weekend-2027",
+      "address": "Bridger Bowl Ski Foundation, 851 Bridger Drive, Bozeman, MT 59715, United States of America",
+      "country": "USA",
+      "category": "ON_SITE",
+      "isCancelled": false,
+      "startDate": "2027-02-20",
+      "endDate": "2027-02-21",
+      "timezone": "America/Denver",
+      "attendeeCount": null,
+      "fursuiterCount": null,
+      "vendorCount": null,
+      "charityRaised": null,
+      "charityName": null,
+      "onlinePlatforms": [],
+      "guestsOfHonor": [],
+      "sources": [],
+      "createdAt": "2026-12-11T16:29:39.189Z",
       "venues": [],
       "prices": []
     }

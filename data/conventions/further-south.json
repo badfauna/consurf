@@ -15,7 +15,7 @@
   "minAge": 18,
   "website": "https://furthersouth.uk/",
   "url": "https://consurf.net/conventions/further-south",
-  "lastModified": "2026-11-01T17:20:21.936Z",
+  "lastModified": "2026-12-13T00:46:36.733Z",
   "events": [
     {
       "id": "cmmozz6gb0069oa01bj3xm4em",
@@ -33,7 +33,7 @@
       "fursuiterCount": 0,
       "vendorCount": 0,
       "charityRaised": 400.11,
-      "charityName": null,
+      "charityName": "Trans Pride Portsmouth",
       "onlinePlatforms": [],
       "guestsOfHonor": [],
       "sources": [],
@@ -53,11 +53,11 @@
       "startDate": "2026-03-06",
       "endDate": "2026-03-09",
       "timezone": "Europe/London",
-      "attendeeCount": 61,
+      "attendeeCount": 60,
       "fursuiterCount": 0,
       "vendorCount": 0,
       "charityRaised": 375.32,
-      "charityName": null,
+      "charityName": "",
       "onlinePlatforms": [],
       "guestsOfHonor": [],
       "sources": [],
@@ -87,7 +87,20 @@
       "sources": [],
       "createdAt": "2026-08-06T23:37:27.344Z",
       "venues": [],
-      "prices": []
+      "prices": [
+        {
+          "priceType": "Attendance ticket",
+          "amount": 75,
+          "currency": "GBP",
+          "rateCutoff": null
+        },
+        {
+          "priceType": "Day pass",
+          "amount": 25,
+          "currency": "GBP",
+          "rateCutoff": null
+        }
+      ]
     }
   ]
 }
