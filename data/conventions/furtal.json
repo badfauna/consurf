@@ -114,7 +114,38 @@
       ],
       "createdAt": "2026-12-08T03:09:08.055Z",
       "venues": [],
-      "prices": []
+      "prices": [
+        {
+          "priceType": "Arcanista (Add-on)",
+          "amount": 200,
+          "currency": "BRL",
+          "rateCutoff": null
+        },
+        {
+          "priceType": "Astro (Add-on)",
+          "amount": 450,
+          "currency": "BRL",
+          "rateCutoff": null
+        },
+        {
+          "priceType": "Base Inteira",
+          "amount": 300,
+          "currency": "BRL",
+          "rateCutoff": null
+        },
+        {
+          "priceType": "Base Meia Entrada",
+          "amount": 150,
+          "currency": "BRL",
+          "rateCutoff": null
+        },
+        {
+          "priceType": "Base Meia Social",
+          "amount": 160,
+          "currency": "BRL",
+          "rateCutoff": null
+        }
+      ]
     }
   ]
 }

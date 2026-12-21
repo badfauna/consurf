@@ -1,7 +1,7 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/index.schema.json",
   "schemaVersion": 3,
-  "generatedAt": "2026-12-15T03:26:06.905Z",
+  "generatedAt": "2026-12-21T16:45:46.315Z",
   "conventions": [
     {
       "id": "cmnwk0g800049mc011x2mi3in",
@@ -136,8 +136,8 @@
       "slug": "anthro-party-argentina",
       "name": "Anthro Party Argentina!",
       "path": "data/conventions/anthro-party-argentina.json",
-      "sha256": "f47469efe5d7ab948b29914d7a65a80a1d734b0ae22aa2f799c2895d03d349c2",
-      "lastModified": "2026-10-29T03:00:23.802Z"
+      "sha256": "ebf5e87030b253d894f3f5a7464cf1178b38bd1581d46ce85221fae508d607a2",
+      "lastModified": "2026-12-18T00:00:26.982Z"
     },
     {
       "id": "cmgiswmgl004siae00ne40koi",
@@ -788,12 +788,20 @@
       "lastModified": "2026-12-03T03:24:48.493Z"
     },
     {
+      "id": "cmxp94y140005lh01owbvlrwl",
+      "slug": "foxwood",
+      "name": "FoxWood",
+      "path": "data/conventions/foxwood.json",
+      "sha256": "8fc7957b9183495da16b90e19d7acdd13072c2a3f9503476b095599c5739af5c",
+      "lastModified": "2026-12-16T00:00:27.474Z"
+    },
+    {
       "id": "cmgiswmgm005qiae04kta9tyl",
       "slug": "free-fur-all",
       "name": "Free Fur All",
       "path": "data/conventions/free-fur-all.json",
-      "sha256": "50597a1a9904e69910f0de63c82dd70f29c10087329b07dd183456e4e3c96da7",
-      "lastModified": "2026-11-01T17:16:27.500Z"
+      "sha256": "74ae4b3ff96f56da8ab41c0316e0a8eaba7947b975acc51fb6df61c3983f1277",
+      "lastModified": "2026-12-19T22:30:59.044Z"
     },
     {
       "id": "cmgiswmgm005siae0kocr11y2",
@@ -1408,7 +1416,7 @@
       "slug": "furtal",
       "name": "Furtal",
       "path": "data/conventions/furtal.json",
-      "sha256": "30d72efbf5caf49bfc5b53d7e0944f0527c8d36f5203f9af95a436f81cf20c0f",
+      "sha256": "51229ec515dc51c1ed7cbdd8a02f542a1b238f2402870a66ace9f3d0bb336d35",
       "lastModified": "2026-12-08T04:00:19.701Z"
     },
     {
@@ -1992,8 +2000,8 @@
       "slug": "nashum-furcon",
       "name": "Nashum FurCon",
       "path": "data/conventions/nashum-furcon.json",
-      "sha256": "2a2b52aada4ddc83b8ab170229ed4dc8fd6c2920ed91ce32c1204431959748b2",
-      "lastModified": "2026-11-01T17:18:09.178Z"
+      "sha256": "8569efd46f3abba1aa20efbd0d79de1a250c540d653e9b48ab83d02dd5c2e653",
+      "lastModified": "2026-12-19T19:00:13.473Z"
     },
     {
       "id": "cmgiswmgg001yiae0btopvomt",
@@ -2152,8 +2160,8 @@
       "slug": "patas",
       "name": "Patas",
       "path": "data/conventions/patas.json",
-      "sha256": "10b7fab017a1328ab2362cf97f792686a77acbda5aae582d47861432c25767c9",
-      "lastModified": "2026-12-14T20:56:49.502Z"
+      "sha256": "4e88152fbb54581eae1af57d158b93c78d9c569f24d9e521981c668cd19da606",
+      "lastModified": "2026-12-19T22:36:54.171Z"
     },
     {
       "id": "cmgiswmgf001aiae0i8c87r95",

@@ -15,14 +15,14 @@
   "minAge": null,
   "website": "https://nashumfurcon.org",
   "url": "https://consurf.net/conventions/nashum-furcon",
-  "lastModified": "2026-11-01T17:18:09.178Z",
+  "lastModified": "2026-12-19T19:00:13.473Z",
   "events": [
     {
       "id": "cmhpe4z3g017fian0cpiea8x8",
       "slug": "nashum-furcon-2026",
       "name": "Nashum FurCon",
       "url": "https://consurf.net/nashum-furcon-2026",
-      "address": "Nashville, TN, United States of America",
+      "address": "Millennium Maxwell House, 2025 Rosa L Parks Blvd, Nashville, TN 37228, United States USA",
       "country": "USA",
       "category": "ON_SITE",
       "isCancelled": false,
@@ -44,6 +44,75 @@
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
       "prices": []
+    },
+    {
+      "id": "cmxure0bu004hlh01o72vmjbc",
+      "slug": "nashum-furcon-2027",
+      "name": "Nashum FurCon",
+      "url": "https://consurf.net/nashum-furcon-2027",
+      "address": "Nashville, TN, United States of America",
+      "country": "USA",
+      "category": "ON_SITE",
+      "isCancelled": false,
+      "startDate": "2027-10-22",
+      "endDate": "2027-10-24",
+      "timezone": "America/Chicago",
+      "attendeeCount": 0,
+      "fursuiterCount": 0,
+      "vendorCount": 0,
+      "charityRaised": 0,
+      "charityName": null,
+      "onlinePlatforms": [],
+      "guestsOfHonor": [],
+      "sources": [
+        "https://bsky.app/profile/nashumfurcon.org/post/3n523eirurc2j"
+      ],
+      "createdAt": "2026-12-19T18:36:55.721Z",
+      "venues": [],
+      "prices": [
+        {
+          "priceType": "10 years and younger",
+          "amount": 0,
+          "currency": "USD",
+          "rateCutoff": null
+        },
+        {
+          "priceType": "Awesome Pawsomes",
+          "amount": 600,
+          "currency": "USD",
+          "rateCutoff": null
+        },
+        {
+          "priceType": "Basic Attendee",
+          "amount": 75,
+          "currency": "USD",
+          "rateCutoff": null
+        },
+        {
+          "priceType": "Founder",
+          "amount": 400,
+          "currency": "USD",
+          "rateCutoff": null
+        },
+        {
+          "priceType": "Single Day",
+          "amount": 50,
+          "currency": "USD",
+          "rateCutoff": null
+        },
+        {
+          "priceType": "Sponsor",
+          "amount": 100,
+          "currency": "USD",
+          "rateCutoff": null
+        },
+        {
+          "priceType": "Super Sponsor",
+          "amount": 200,
+          "currency": "USD",
+          "rateCutoff": null
+        }
+      ]
     }
   ]
 }

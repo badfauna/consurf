@@ -15,7 +15,7 @@
   "minAge": null,
   "website": null,
   "url": "https://consurf.net/conventions/free-fur-all",
-  "lastModified": "2026-11-01T17:16:27.500Z",
+  "lastModified": "2026-12-19T22:30:59.044Z",
   "events": [
     {
       "id": "cmhpe4z3500ubian0u1638ulj",
@@ -29,17 +29,19 @@
       "startDate": "2022-07-29",
       "endDate": "2022-07-31",
       "timezone": "America/Chicago",
-      "attendeeCount": null,
-      "fursuiterCount": null,
-      "vendorCount": null,
-      "charityRaised": null,
+      "attendeeCount": 207,
+      "fursuiterCount": 0,
+      "vendorCount": 0,
+      "charityRaised": 8000,
       "charityName": null,
       "onlinePlatforms": [],
       "guestsOfHonor": [
         "2",
         "The Ranting Gryphon"
       ],
-      "sources": [],
+      "sources": [
+        "https://x.com/FreeFurAllCon/status/1553915326588485634"
+      ],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
       "prices": []
@@ -56,17 +58,19 @@
       "startDate": "2023-07-28",
       "endDate": "2023-07-30",
       "timezone": "America/Chicago",
-      "attendeeCount": null,
-      "fursuiterCount": null,
-      "vendorCount": null,
-      "charityRaised": null,
+      "attendeeCount": 69,
+      "fursuiterCount": 0,
+      "vendorCount": 0,
+      "charityRaised": 6030.13,
       "charityName": "Lady Safaris' Zoo",
       "onlinePlatforms": [],
       "guestsOfHonor": [
         "Jasonafex",
         "Kabier"
       ],
-      "sources": [],
+      "sources": [
+        "https://x.com/FreeFurAllCon/status/1686104159504752641"
+      ],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
       "prices": []

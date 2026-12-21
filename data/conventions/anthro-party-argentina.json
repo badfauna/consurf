@@ -15,7 +15,7 @@
   "minAge": null,
   "website": "https://anthropartyargentina.com/",
   "url": "https://consurf.net/conventions/anthro-party-argentina",
-  "lastModified": "2026-10-29T03:00:23.802Z",
+  "lastModified": "2026-12-18T00:00:26.982Z",
   "events": [
     {
       "id": "cmmf39a7w00almo01rg2j7g44",
@@ -38,6 +38,32 @@
       "guestsOfHonor": [],
       "sources": [],
       "createdAt": "2026-03-06T16:08:06.141Z",
+      "venues": [],
+      "prices": []
+    },
+    {
+      "id": "cmxs6syl6002dlh017ka7cg66",
+      "slug": "anthro-party-argentina-2027",
+      "name": "Anthro Party Argentina!",
+      "url": "https://consurf.net/anthro-party-argentina-2027",
+      "address": "Hotel Quinto Centenario, Duarte Quirós 1300, X5000ALZ Córdoba, Argentina",
+      "country": "ARG",
+      "category": "ON_SITE",
+      "isCancelled": false,
+      "startDate": "2027-10-15",
+      "endDate": "2027-10-17",
+      "timezone": "America/Argentina/Cordoba",
+      "attendeeCount": null,
+      "fursuiterCount": null,
+      "vendorCount": null,
+      "charityRaised": null,
+      "charityName": null,
+      "onlinePlatforms": [],
+      "guestsOfHonor": [],
+      "sources": [
+        "https://x.com/anthropartyarg/status/2131920179995230476"
+      ],
+      "createdAt": "2026-12-17T23:25:09.018Z",
       "venues": [],
       "prices": []
     }
