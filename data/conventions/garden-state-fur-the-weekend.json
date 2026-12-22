@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgi0036iae0lfw13soh",
   "slug": "garden-state-fur-the-weekend",
   "name": "Garden State Fur The Weekend",
@@ -22,6 +22,8 @@
       "slug": "garden-state-fur-the-weekend-2024",
       "name": "Garden State Fur The Weekend",
       "url": "https://consurf.net/garden-state-fur-the-weekend-2024",
+      "theme": "New Jersey Diners",
+      "description": "The first Garden State Fur The Weekend was held May 3 to 5, 2024, at the Hyatt Regency New Brunswick, themed \"New Jersey Diners\". Writer and artist Leaf Dubois and fursuiter Coopertom were Guests of Honor. It had 957 registered attendees and raised $6,157.30 for The Pipsqueakery.",
       "address": "Hyatt Regency New Brunswick, 2 Albany Street, New Brunswick, NJ 08901, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 957,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 6000,
       "charityName": "The Pipsqueakery",
       "onlinePlatforms": [],
@@ -42,13 +47,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3d013vian092qo0kfn",
       "slug": "garden-state-fur-the-weekend-2025",
       "name": "Garden State Fur The Weekend",
       "url": "https://consurf.net/garden-state-fur-the-weekend-2025",
+      "theme": "Back Stage Magic",
+      "description": "Garden State Fur The Weekend 2025 was held May 2 to 4, themed \"Back Stage Magic\". Musician NIIC The Singing Dog, writers Stargazer Borealis and Photographotter, and illustrator and animator Meiji Meowth were Guests of Honor. It had 348 attendees.",
       "address": "Hyatt Regency New Brunswick, 2 Albany Street, New Brunswick, NJ 08901, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -58,7 +66,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 348,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": "The Pipsqueakery",
       "onlinePlatforms": [],
@@ -70,7 +81,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

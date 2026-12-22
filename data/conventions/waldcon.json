@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgf0015iae0o3l0gb32",
   "slug": "waldcon",
   "name": "WaldCon",
@@ -22,6 +22,8 @@
       "slug": "waldcon-2025",
       "name": "WaldCon",
       "url": "https://consurf.net/waldcon-2025",
+      "theme": null,
+      "description": null,
       "address": "Heidebrinkstraße, 46539 Dinslaken, Germany",
       "country": "DEU",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/Berlin",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,7 +44,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

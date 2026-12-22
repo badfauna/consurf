@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgo006riae0q3a9rk9n",
   "slug": "futrolajki",
   "name": "Futrołajki",
@@ -22,6 +22,8 @@
       "slug": "futrolajki-2021",
       "name": "Futrołajki",
       "url": "https://consurf.net/futrolajki-2021",
+      "theme": null,
+      "description": "The first Futrołajki was held December 3 to 5, 2021, in Kielce, with over 100 attendees. Journalist and satirist Dariusz Gacek was Guest of Honor. The auction raised over PLN 1,000 for DKMS, and attendees could register for a bone marrow donor database at the convention.",
       "address": "Best Western Grand Hotel, Henryka Sienkiewicza 78, 25-501 Kielce, Poland",
       "country": "POL",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/Warsaw",
       "attendeeCount": 100,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 1000,
       "charityName": "DKMS",
       "onlinePlatforms": [],
@@ -41,13 +46,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3700vlian0pk8g55kb",
       "slug": "futrolajki-2022",
       "name": "Futrołajki",
       "url": "https://consurf.net/futrolajki-2022",
+      "theme": "Kres Koszmaru / Edge of Madness",
+      "description": "Futrołajki: Kres Koszmaru (Edge of Madness) was held December 1 to 4, 2022, at the Conrad Hotel in Kraków, themed \"Horror\", with YouTuber Wojciech \"Surreaktor\" Kiełtyka as Guest of Honor.",
       "address": "Hotel Great Polonia Conrad Kraków, Josepha Conrada 29, 30-357 Krakow, Poland",
       "country": "POL",
       "category": "ON_SITE",
@@ -57,7 +65,10 @@
       "timezone": "Europe/Warsaw",
       "attendeeCount": 269,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 5000,
       "charityName": null,
       "onlinePlatforms": [],
@@ -69,13 +80,16 @@
       ],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3900z4ian0nlrg3fak",
       "slug": "futrolajki-2023",
       "name": "Futrołajki",
       "url": "https://consurf.net/futrolajki-2023",
+      "theme": "Rewolucja / Revolution",
+      "description": "Futrołajki: Rewolucja",
       "address": "Hotel Great Polonia Conrad Kraków, Josepha Conrada 29, 30-357 Krakow, Poland",
       "country": "POL",
       "category": "ON_SITE",
@@ -85,7 +99,10 @@
       "timezone": "Europe/Warsaw",
       "attendeeCount": 373,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 10178.37,
       "charityName": "Children's Oncology in Kielce",
       "onlinePlatforms": [],
@@ -95,13 +112,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3c012kian0kup1oc3s",
       "slug": "futrolajki-2024",
       "name": "Futrołajki",
       "url": "https://consurf.net/futrolajki-2024",
+      "theme": "Zmierzch Furpile / Dusk of Furpile",
+      "description": "Futrołajki: Zmierzch Furpile",
       "address": "Best Western Grand Hotel, Henryka Sienkiewicza 78, 25-501 Kielce, Poland",
       "country": "POL",
       "category": "ON_SITE",
@@ -111,7 +131,10 @@
       "timezone": "Europe/Warsaw",
       "attendeeCount": 431,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 19,
       "charityRaised": 18482,
       "charityName": "Children's Oncology and Hematology Ward in Kielce",
       "onlinePlatforms": [],
@@ -123,13 +146,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3g016eian0lnsjiddj",
       "slug": "futrolajki-2025",
       "name": "Futrołajki",
       "url": "https://consurf.net/futrolajki-2025",
+      "theme": "Powrót do 80tych / Back to the 80's",
+      "description": "Futrołajki: Powrót do 80'tych",
       "address": "Best Western Grand Hotel, Henryka Sienkiewicza 78, 25-501 Kielce, Poland",
       "country": "POL",
       "category": "ON_SITE",
@@ -139,7 +165,10 @@
       "timezone": "Europe/Warsaw",
       "attendeeCount": 643,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 16288.36,
       "charityName": "Fundacja Schronisko dla Bezdomnych Zwierząt w Józefowie",
       "onlinePlatforms": [],
@@ -171,13 +200,16 @@
           "isMain": false
         }
       ],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmmc74k9c007omo01dxd74xwf",
       "slug": "futrolajki-2026",
       "name": "Futrołajki",
       "url": "https://consurf.net/futrolajki-2026",
+      "theme": "Apokalipsa / Apocalypse",
+      "description": "Futrołajki: Apokalipsa\r\n\r\nWe're happy to invite you to this year's edition of Futrołajki: what awaits you is a plethora of otherworldly fun, events, and a Sci-Fi theme!\r\n\r\nWhat will you find at our con?\r\n- Plenty of panels and workshops\r\n- Multiple invited guests\r\n- Mind-blowing Main Stage!\r\n- Our lovely Social Zone with plenty of options for spending time and meeting other people!\r\n- Space-age Dealers' Den\r\n- Convention teahouse, always happy to serve up both hot tea and interesting conversation!\r\n- Amazing staff, working hard to ensure Futrołajki is an unforgettable, awesome experience!\r\n\r\nAll of that and more is waiting for you in November, in Poland!",
       "address": "Best Western Grand Hotel, Henryka Sienkiewicza 78, 25-501 Kielce, Poland",
       "country": "POL",
       "category": "ON_SITE",
@@ -187,7 +219,10 @@
       "timezone": "Europe/Warsaw",
       "attendeeCount": 862,
       "fursuiterCount": 368,
+      "paradeCount": 0,
+      "volunteerCount": 254,
       "vendorCount": 34,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": "Schronisko dla Bezdomnych Zwierząt w Kielcach",
       "onlinePlatforms": [],
@@ -245,6 +280,53 @@
           "currency": "PLN",
           "rateCutoff": null
         }
+      ],
+      "importantDates": [
+        {
+          "id": "cmqimbuab00b3lh01eb9euebn",
+          "description": "Registration opening",
+          "datetime": "2026-05-24T20:00:00.000Z"
+        },
+        {
+          "id": "cmqimc3ip00b7lh01txzb1mbu",
+          "description": "Early room booking",
+          "datetime": "2026-06-15T20:00:00.000Z"
+        },
+        {
+          "id": "cmqimcbtz00bblh01ritucas4",
+          "description": "General room booking",
+          "datetime": "2026-06-21T20:00:00.000Z"
+        },
+        {
+          "id": "cmqimd6yx00bllh01wtx1eslz",
+          "description": "Dealers' Den exhibitor applications open",
+          "datetime": "2026-07-01T12:00:00.000Z"
+        },
+        {
+          "id": "cmqimdilc00bplh016jqbcib1",
+          "description": "Dealers' Den exhibitor applications close",
+          "datetime": "2026-08-31T23:59:00.000Z"
+        },
+        {
+          "id": "cmqimftil00btlh01pf86uf41",
+          "description": "Deadlines for guaranteed attendee package, room payment, editing profiles and room names",
+          "datetime": "2026-09-13T23:59:00.000Z"
+        },
+        {
+          "id": "cmqimg9h200bxlh01du7mvwb6",
+          "description": "Badge avatar upload deadline",
+          "datetime": "2026-09-20T23:59:00.000Z"
+        },
+        {
+          "id": "cmqimgk3y00c1lh01mg3gjfa1",
+          "description": "First day of the con",
+          "datetime": "2026-11-11T12:00:00.000Z"
+        },
+        {
+          "id": "cmqimh71400c5lh01doiyfo6a",
+          "description": "Last day of the con",
+          "datetime": "2026-11-15T12:00:00.000Z"
+        }
       ]
     },
     {
@@ -252,6 +334,8 @@
       "slug": "futrolajki-2027",
       "name": "Futrołajki",
       "url": "https://consurf.net/futrolajki-2027",
+      "theme": "Tour De Antique",
+      "description": "Po pokonaniu Janusza, nasi bohaterowie podczas próby ucieczki ze stacji, wpadli w czarną dziurę. Wypluła ich w Krakowie, tylko ku ich zaskoczeniu, pojawili się w czasach starożytnych.\r\n\r\n/\r\n\r\nAfter defeating the evil Janusz, our brave heroes have fallen into a black hole while trying to escape the space station!\r\nIt spat them out... in Kraków, of all places. Ancient times Kraków, at that.",
       "address": "Metropolo Krakow by Golden Tulip - Ul. Orzechowa 11, 30-422 Kraków",
       "country": "POL",
       "category": "ON_SITE",
@@ -261,7 +345,10 @@
       "timezone": "Europe/Warsaw",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -278,7 +365,19 @@
       ],
       "createdAt": "2026-11-20T16:10:13.963Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": [
+        {
+          "id": "cmws5uc5p004onc01g9q31l6c",
+          "description": "Pierwszy dzień konwentu / First day of the con",
+          "datetime": "2027-11-10T12:00:00.000Z"
+        },
+        {
+          "id": "cmws5urpb004snc01s652c66s",
+          "description": "Ostatni dzień konwentu / Last day of the con",
+          "datetime": "2027-11-14T12:00:00.000Z"
+        }
+      ]
     }
   ]
 }

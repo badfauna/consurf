@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmxp94y140005lh01owbvlrwl",
   "slug": "foxwood",
   "name": "FoxWood",
@@ -22,6 +22,8 @@
       "slug": "foxwood-2023",
       "name": "FoxWood",
       "url": "https://consurf.net/foxwood-2023",
+      "theme": "2023",
+      "description": "",
       "address": "Rozendorf Park-Hotel Grounds, Voskresensk Urban Okrug, Moscow Oblast, Russia",
       "country": "RUS",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/Moscow",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-12-15T23:01:55.463Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmxpb5cl2000zlh01y85pd5or",
       "slug": "foxwood-2024",
       "name": "FoxWood",
       "url": "https://consurf.net/foxwood-2024",
+      "theme": "2024",
+      "description": "",
       "address": "Rozendorf Park-Hotel Grounds, Voskresensk Urban Okrug, Moscow Oblast, Russia",
       "country": "RUS",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "Europe/Moscow",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-12-15T23:03:26.966Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmxpb6ayo0013lh01shctd1md",
       "slug": "foxwood-2025",
       "name": "FoxWood",
       "url": "https://consurf.net/foxwood-2025",
+      "theme": "Back to the 00's +100500",
+      "description": "",
       "address": "Rozendorf Park-Hotel Grounds, Voskresensk Urban Okrug, Moscow Oblast, Russia",
       "country": "RUS",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": "Europe/Moscow",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -87,13 +104,16 @@
       "sources": [],
       "createdAt": "2026-12-15T23:04:11.520Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmxp9k69d000blh01tt2mvxas",
       "slug": "foxwood-2026",
       "name": "FoxWood",
       "url": "https://consurf.net/foxwood-2026",
+      "theme": "Circus",
+      "description": "We've been hosting furry events since 2019, and every year we strive to make the convention bigger, brighter, and more interesting.\r\n\r\nNew performances, shows, activities, and guests appear. But the most important thing remains the same: that same warm atmosphere that makes you want to come back again.\r\n\r\nFoxwood Circus is a few days where you can meet old friends, make new ones, and temporarily enter another world.\r\n\r\nA world of lights, music, performances and furry faces all around.\r\n\r\nA world you want to return to again and again.",
       "address": "Rozendorf Park-Hotel Grounds, Voskresensk Urban Okrug, Moscow Oblast, Russia",
       "country": "RUS",
       "category": "ON_SITE",
@@ -103,7 +123,10 @@
       "timezone": "Europe/Moscow",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -130,7 +153,8 @@
           "currency": "RUB",
           "rateCutoff": null
         }
-      ]
+      ],
+      "importantDates": []
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmge000oiae05llqyw64",
   "slug": "camping-paws",
   "name": "Camping Paws",
@@ -22,6 +22,8 @@
       "slug": "camping-paws-2018",
       "name": "Camping Paws",
       "url": "https://consurf.net/camping-paws-2018",
+      "theme": null,
+      "description": "The first edition under the name Camping Paws was held March 31 to April 1, 2018, at the Capoxi Dam, with outdoor and lounge games, a campfire and a night party. It had 36 attendees.",
       "address": "Jilotzingo, MEX, Mexico",
       "country": "MEX",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Mexico_City",
       "attendeeCount": 36,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3o01gnian075y4bkh4",
       "slug": "camping-paws-2019",
       "name": "Camping Paws",
       "url": "https://consurf.net/camping-paws-2019",
+      "theme": null,
+      "description": "Camping Paws 2019 was held March 30 to 31 at the same site, with capacity limited to 50. It had 54 attendees.",
       "address": "Jilotzingo, MEX, Mexico",
       "country": "MEX",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "America/Mexico_City",
       "attendeeCount": 54,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,7 +74,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

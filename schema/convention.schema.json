@@ -23,7 +23,7 @@
       "format": "uri"
     },
     "schemaVersion": {
-      "const": 3
+      "const": 4
     },
     "id": {
       "type": "string",
@@ -133,7 +133,8 @@
         "sources",
         "createdAt",
         "venues",
-        "prices"
+        "prices",
+        "importantDates"
       ],
       "properties": {
         "id": {
@@ -152,6 +153,18 @@
           "type": "string",
           "format": "uri",
           "description": "Event page on consurf.net"
+        },
+        "theme": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "description": {
+          "type": [
+            "string",
+            "null"
+          ]
         },
         "address": {
           "type": [
@@ -208,7 +221,29 @@
           ],
           "minimum": 0
         },
+        "paradeCount": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0,
+          "description": "Fursuiters who took part in the parade"
+        },
+        "volunteerCount": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
         "vendorCount": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "artistCount": {
           "type": [
             "integer",
             "null"
@@ -262,6 +297,35 @@
           "items": {
             "$ref": "#/$defs/price"
           }
+        },
+        "importantDates": {
+          "type": "array",
+          "description": "Deadlines and milestones, e.g. registration opening",
+          "items": {
+            "$ref": "#/$defs/importantDate"
+          }
+        }
+      }
+    },
+    "importantDate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "description",
+        "datetime"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string"
+        },
+        "datetime": {
+          "type": "string",
+          "format": "date-time"
         }
       }
     },

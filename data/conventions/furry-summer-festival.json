@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgn006eiae0u9rofxau",
   "slug": "furry-summer-festival",
   "name": "Furry Summer Festival",
@@ -22,6 +22,8 @@
       "slug": "furry-summer-festival-2017",
       "name": "Furry Summer Festival",
       "url": "https://consurf.net/furry-summer-festival-2017",
+      "theme": null,
+      "description": null,
       "address": "Tianhe Road, Huanghuagang, 510080 Guangdong, China",
       "country": "CHN",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Asia/Shanghai",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,7 +44,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

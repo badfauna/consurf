@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgg0021iae0qp1lgqbd",
   "slug": "just-fur-the-weekend",
   "name": "Just Fur The Weekend",
@@ -22,6 +22,8 @@
       "slug": "just-fur-the-weekend-2016",
       "name": "Just Fur The Weekend",
       "url": "https://consurf.net/just-fur-the-weekend-2016",
+      "theme": null,
+      "description": "The first Just Fur The Weekend was held March 25 to 27, 2016, at the Holiday Inn Bristol-Filton, with photographer and podcaster Khaki (Alex Vance) as Guest of Honour. It had 154 registered attendees.",
       "address": "Holiday Inn Bristol Filton, Filton Road, Bristol, BS16 1QX, United Kingdom",
       "country": "GBR",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/London",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -41,13 +46,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2s00erian0wp22si76",
       "slug": "just-fur-the-weekend-2017",
       "name": "Just Fur The Weekend",
       "url": "https://consurf.net/just-fur-the-weekend-2017",
+      "theme": null,
+      "description": "Just Fur The Weekend 2017 was held April 14 to 16 at the Holiday Inn Bristol-Filton, themed \"Wonders of the Industrial Revolution\". It had 317 attendees, and the fursuit walk travelled by coach to Bristol's Clifton Suspension Bridge.",
       "address": "Holiday Inn Bristol Filton, Filton Road, Bristol, BS16 1QX, United Kingdom",
       "country": "GBR",
       "category": "ON_SITE",
@@ -57,7 +65,10 @@
       "timezone": "Europe/London",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -65,13 +76,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2u00haian0bc38cs0q",
       "slug": "just-fur-the-weekend-2018",
       "name": "Just Fur The Weekend",
       "url": "https://consurf.net/just-fur-the-weekend-2018",
+      "theme": null,
+      "description": "Just Fur The Weekend 2018 was held March 30 to April 1 at the Holiday Inn Bristol-Filton, themed \"Pier Pressure\" as a tribute to the seaside. The fursuit walk visited Clevedon Pier, and the convention had 203 attendees.",
       "address": "Holiday Inn Bristol Filton, Filton Road, Bristol, BS16 1QX, United Kingdom",
       "country": "GBR",
       "category": "ON_SITE",
@@ -81,7 +95,10 @@
       "timezone": "Europe/London",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -89,13 +106,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2x00k7ian0ob7nr9a9",
       "slug": "just-fur-the-weekend-2019",
       "name": "Just Fur The Weekend",
       "url": "https://consurf.net/just-fur-the-weekend-2019",
+      "theme": null,
+      "description": "Just Fur The Weekend 2019 was held April 19 to 21 at the Holiday Inn Bristol-Filton, themed \"It Came From The Silver Screen\" after B-movies. Artist, writer and animation director Alector Fencer was Guest of Honour. It had 233 attendees and raised £1,968.06 for the Raystede Centre for Animal Welfare.",
       "address": "Holiday Inn Bristol Filton, Filton Road, Bristol, BS16 1QX, United Kingdom",
       "country": "GBR",
       "category": "ON_SITE",
@@ -105,7 +125,10 @@
       "timezone": "Europe/London",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": "Raystede Centre for Animal Welfare",
       "onlinePlatforms": [],
@@ -115,13 +138,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3000nrian007nao9g0",
       "slug": "just-fur-the-weekend-2020",
       "name": "Just Fur The Weekend",
       "url": "https://consurf.net/just-fur-the-weekend-2020",
+      "theme": null,
+      "description": null,
       "address": "Holiday Inn Bristol Filton, Filton Road, Bristol, BS16 1QX, United Kingdom",
       "country": "GBR",
       "category": "ON_SITE",
@@ -131,7 +157,10 @@
       "timezone": "Europe/London",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -139,7 +168,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

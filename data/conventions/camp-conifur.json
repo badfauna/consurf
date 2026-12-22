@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmp4cntzj0042lf01vx9gx2e3",
   "slug": "camp-conifur",
   "name": "Camp Conifur",
@@ -22,6 +22,8 @@
       "slug": "camp-conifur-2026",
       "name": "Camp Conifur",
       "url": "https://consurf.net/camp-conifur-2026",
+      "theme": "2026",
+      "description": "Conifur is an upcoming summer camp experience for furries! Were looking to host a 2 night camping event in september, near Niagara.",
       "address": "Niagara Region, ON, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Toronto",
       "attendeeCount": 101,
       "fursuiterCount": 50,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -69,6 +74,13 @@
           "amount": 250,
           "currency": "CAD",
           "rateCutoff": null
+        }
+      ],
+      "importantDates": [
+        {
+          "id": "cmqgxf1jb008tlh01nn8mgjip",
+          "description": "Registration Opens",
+          "datetime": "2026-06-19T12:00:00.000Z"
         }
       ]
     }

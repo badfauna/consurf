@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmkt4k2mu0002qg01ud8mn3vt",
   "slug": "offf",
   "name": "Osaka Furry Fun Festa",
@@ -22,6 +22,8 @@
       "slug": "offf-2019",
       "name": "Osaka Furry Fun Festa",
       "url": "https://consurf.net/offf-2019",
+      "theme": "2019",
+      "description": "The first OFFF was held September 22 to 23, 2019, at Hotel Fukuracia Osaka Bay, with 612 participants.",
       "address": "Hotel Fukuracia Osaka Bay, Japan, 〒559-0034 Osaka, Suminoe Ward, Nankokita, 1 Chome−7−50 フクラシア大阪ベイ 1F",
       "country": "JPN",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Asia/Tokyo",
       "attendeeCount": 612,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-25T02:44:29.356Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmkt4ubqf000eqg01w4tsldof",
       "slug": "offf-2023",
       "name": "Osaka Furry Fun Festa",
       "url": "https://consurf.net/offf-2023",
+      "theme": "2023",
+      "description": "OFFF 2023 was held July 15 to 16 at Hotel Fukuracia Osaka Bay, with 542 attendees, 331 of them in fursuits, and raised donations for Osaka Tennoji Zoo.",
       "address": "Hotel Fukuracia Osaka Bay, Japan, 〒559-0034 Osaka, Suminoe Ward, Nankokita, 1 Chome−7−50 フクラシア大阪ベイ 1F",
       "country": "JPN",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "Asia/Tokyo",
       "attendeeCount": 574,
       "fursuiterCount": 331,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 880300,
       "charityName": "Osaka Tennoji Zoo",
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-01-25T02:41:49.287Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmkt4rir7000aqg01jrpvl3xo",
       "slug": "offf-2024",
       "name": "Osaka Furry Fun Festa",
       "url": "https://consurf.net/offf-2024",
+      "theme": "2024",
+      "description": "OFFF 2024 was held May 18 to 19 at ATC Hall, with Kansai Kemoket 9 held at the same location on May 19. It had 1,631 attendees, 772 of them fursuiters, and raised 2 million yen, 1 million each for the Osaka Prefecture Animal Protection Management Center and the Osaka Tennoji Zoo.",
       "address": "559-0024, Ōsaka, OS, Japan",
       "country": "JPN",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": "Asia/Tokyo",
       "attendeeCount": 1631,
       "fursuiterCount": 772,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": "Osaka Prefecture Animal Protection Management Center, Osaka Tennoji Zoo",
       "onlinePlatforms": [],
@@ -87,13 +104,16 @@
       "sources": [],
       "createdAt": "2026-01-25T02:39:38.419Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmkt4n8t00004qg01velt8y1c",
       "slug": "offf-2026",
       "name": "Osaka Furry Fun Festa",
       "url": "https://consurf.net/offf-2026",
+      "theme": "Strategy",
+      "description": "OFFF 2026 was held August 1 to 2 at INTEX Osaka. It had 1,970 attendees, 964 of them fursuiters.",
       "address": "Suminoe Ward, Osaka, 559-0034, Japan",
       "country": "JPN",
       "category": "ON_SITE",
@@ -103,7 +123,10 @@
       "timezone": "Asia/Tokyo",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -118,7 +141,8 @@
           "isMain": true
         }
       ],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

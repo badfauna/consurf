@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cml9ktfj6000flx01vmuhimxt",
   "slug": "baltifur",
   "name": "Baltifur",
@@ -22,6 +22,8 @@
       "slug": "baltifur-2025",
       "name": "Baltifur",
       "url": "https://consurf.net/baltifur-2025",
+      "theme": "2025",
+      "description": "🏠 All-inclusive stay in a comfortable cabin nestled in the stunning Latvian countryside.\r\n🎲 Enjoy a variety of board games with friends, old and new.\r\n🧴 Relax in the sauna, or unwind in the pool and jacuzzi.\r\n🎭 Participate in Fursuit charades for laughter and fun.\r\n🏆 Join engaging workshops, tournaments, and community activities.\r\n👥 Meet old friends and make plenty of new ones in a welcoming environment.",
       "address": "guest house \"Šķilas\", Liepāja — Lietuvas robeža (Rucava), Nīcas pagasts, LV-3473, Latvia",
       "country": "LVA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/Riga",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,7 +44,8 @@
       "sources": [],
       "createdAt": "2026-02-05T14:55:03.567Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

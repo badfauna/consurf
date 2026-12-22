@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgq0086iae0wuo1s9qw",
   "slug": "revolution-furfest-chile",
   "name": "Revolution FurFest Chile",
@@ -22,6 +22,8 @@
       "slug": "revolution-furfest-chile-2020",
       "name": "Revolution FurFest Chile",
       "url": "https://consurf.net/revolution-furfest-chile-2020",
+      "theme": null,
+      "description": null,
       "address": "Providencia, 832 0000 Santiago, Chile",
       "country": "CHL",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Santiago",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,7 +44,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

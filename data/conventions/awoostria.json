@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgf0011iae0askpzi1q",
   "slug": "awoostria",
   "name": "Awoostria",
@@ -22,6 +22,8 @@
       "slug": "awoostria-2024",
       "name": "Awoostria",
       "url": "https://consurf.net/awoostria-2024",
+      "theme": "The Mystery of the Blue Danube",
+      "description": "The first Awoostria convention was held July 25 to 28, 2024, at the Arcotel Wimberger Hotel in Vienna, themed \"The Mystery of the Blue Danube\". Guests of Honor were artist EmilyCreative and filmmakers Ash Coyote and Chip Fox, with guest performers Whsprs and Fons & Friends. It had 722 attendees and raised €5,262.38 for the Austrian Animal Protection Association.",
       "address": "Am Belvedere, 1100 Vienna, Austria",
       "country": "AUT",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/Vienna",
       "attendeeCount": 722,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 5262.38,
       "charityName": "The Austrian Animal Protection Association",
       "onlinePlatforms": [],
@@ -45,13 +50,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3e014qian0d3nkhd8d",
       "slug": "awoostria-2025",
       "name": "Awoostria",
       "url": "https://consurf.net/awoostria-2025",
+      "theme": "Rise of the Cults",
+      "description": "Awoostria 2025 was themed \"Rise of the Cults\", with fursuiter and streamer BetaEtaDelota as Guest of Honor. It had 1,057 attendees and raised €9,730 for Handicats Katzenhoffnung Steiermark.",
       "address": "ARCOTEL Wimberger, Neubaugürtel 34-36, 1070 Vienna, Austria",
       "country": "AUT",
       "category": "ON_SITE",
@@ -61,7 +69,10 @@
       "timezone": "Europe/Vienna",
       "attendeeCount": 1057,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 9730,
       "charityName": "Handicats Katzenhoffnung Steiermark",
       "onlinePlatforms": [],
@@ -71,13 +82,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3i0197ian0cukr7sk2",
       "slug": "awoostria-2026",
       "name": "Awoostria",
       "url": "https://consurf.net/awoostria-2026",
+      "theme": "Echoes of the Ancients",
+      "description": "Awoostria 2026 was themed \"Echoes of the Ancients\". Animator Chipflake, musician CoVahr and cartoonist Karpour were Guests of Honor, with Whsprs as guest performer. It had 1,702 attendees and raised more than €10,000 for Leon of Hope.",
       "address": "ARCOTEL Wimberger, Neubaugürtel 34-36, 1070 Vienna, Austria",
       "country": "AUT",
       "category": "ON_SITE",
@@ -87,7 +101,10 @@
       "timezone": "Europe/Vienna",
       "attendeeCount": 1702,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": "Leon of Hope",
       "onlinePlatforms": [],
@@ -102,13 +119,16 @@
       ],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmwqnyrzn0020nc0160ghy3uy",
       "slug": "awoostria-2027",
       "name": "Awoostria",
       "url": "https://consurf.net/awoostria-2027",
+      "theme": "Whispers of the Sea",
+      "description": "Awoostria now returns to Vienna for its 2027 edition: Whispers of the Sea. This European event will feature amongst your go-to convention activities: Maidcafe, Chaihouse, Concerts and a rooftop bar!",
       "address": "Hyatt Regency Vienna, Arsenalstraße 10, 1100 Vienna, Austria",
       "country": "AUT",
       "category": "ON_SITE",
@@ -118,7 +138,10 @@
       "timezone": "Europe/Vienna",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -129,7 +152,14 @@
       ],
       "createdAt": "2026-11-21T17:10:19.187Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": [
+        {
+          "id": "cmwqo2sb2002inc01vdf73xx1",
+          "description": "Registration opens",
+          "datetime": "2026-12-04T20:00:00.000Z"
+        }
+      ]
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgo006uiae02my4fhls",
   "slug": "goldenhorn",
   "name": "GoldenHorn",
@@ -22,6 +22,8 @@
       "slug": "goldenhorn-2023",
       "name": "GoldenHorn",
       "url": "https://consurf.net/goldenhorn-2023",
+      "theme": "Ancient Rome",
+      "description": "On the long stone path between Roma and Emona, all travellers stop in the Castrum ad Fluvium Frigidum - Fortress by the Cold River. There, on the edge of the Ajdovščina market, in the cool shade of the forest, the legendary Goldenhorn, the healer of animals, awaits anyone seeking peace, health and a good cup of wine. ''Join me'' he calls to you, inviting you to relax among the trees with all your fluffy friends. Because that's exactly what you need: some nature, some hugs and some fun. And we offer exactly that!",
       "address": "Youth Hostel Ajdovščina, Cesta IV. prekomorske 61a, Ajdovščina, Slovenia",
       "country": "SVN",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/Belgrade",
       "attendeeCount": 79,
       "fursuiterCount": 37,
+      "paradeCount": 0,
+      "volunteerCount": 13,
       "vendorCount": 6,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -58,6 +63,18 @@
           "currency": "EUR",
           "rateCutoff": null
         }
+      ],
+      "importantDates": [
+        {
+          "id": "cmqo07rqu00kflh01dkglw49y",
+          "description": "Registration open",
+          "datetime": "2023-03-10T17:00:00.000Z"
+        },
+        {
+          "id": "cmqo0868y00kjlh011nzqyg50",
+          "description": "Registration closed",
+          "datetime": "2023-09-10T23:59:00.000Z"
+        }
       ]
     },
     {
@@ -65,6 +82,8 @@
       "slug": "goldenhorn-2024",
       "name": "GoldenHorn",
       "url": "https://consurf.net/goldenhorn-2024",
+      "theme": "Furries Of The Seven Seas",
+      "description": "Ahoy, GoldenHorn adventurer! Welcome aboard our cruise, which will take us on a fun adventure across the Seven Seas. Whether you’re a pirate, a sea creature from the depths, or merely a wanderer of our ship, we’re thrilled to have you set sail with us.",
       "address": "Adria Ankaran, Ankaran, Slovenia",
       "country": "SVN",
       "category": "ON_SITE",
@@ -74,7 +93,10 @@
       "timezone": "Europe/Belgrade",
       "attendeeCount": 163,
       "fursuiterCount": 73,
+      "paradeCount": 68,
+      "volunteerCount": 20,
       "vendorCount": 8,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -101,6 +123,23 @@
           "currency": "EUR",
           "rateCutoff": null
         }
+      ],
+      "importantDates": [
+        {
+          "id": "cmqnlkdsc00iilh01jz7ifl2f",
+          "description": "Registration open",
+          "datetime": "2024-06-01T15:00:00.000Z"
+        },
+        {
+          "id": "cmqo068ae00k3lh01i4uh1qz4",
+          "description": "Room share creation deadline",
+          "datetime": "2024-10-13T23:59:00.000Z"
+        },
+        {
+          "id": "cmqo06hu700k7lh0170wj60hk",
+          "description": "Registration closed",
+          "datetime": "2024-11-09T12:00:00.000Z"
+        }
       ]
     },
     {
@@ -108,6 +147,8 @@
       "slug": "goldenhorn-2025",
       "name": "GoldenHorn",
       "url": "https://consurf.net/goldenhorn-2025",
+      "theme": "Country Life",
+      "description": "Howdy, partners and Goldy’s friends! Welcome to our Country Life! Whether you’re a cowboy, an animal from the barn or just the friendly next-door neighbour, we’re thrilled to have you with us.\r\nGoldenHorn is an annual furry convention in Slovenia organised by SloFurs.",
       "address": "Adria Ankaran, Ankaran, Slovenia",
       "country": "SVN",
       "category": "ON_SITE",
@@ -117,7 +158,10 @@
       "timezone": "Europe/Belgrade",
       "attendeeCount": 303,
       "fursuiterCount": 155,
+      "paradeCount": 150,
+      "volunteerCount": 37,
       "vendorCount": 14,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -146,6 +190,23 @@
           "currency": "EUR",
           "rateCutoff": null
         }
+      ],
+      "importantDates": [
+        {
+          "id": "cmqnknsiw00hqlh01s40x9wau",
+          "description": "Registration open",
+          "datetime": "2025-06-14T16:00:00.000Z"
+        },
+        {
+          "id": "cmqnkolqa00hylh01rjn30zjv",
+          "description": "Room share creation deadline",
+          "datetime": "2025-09-21T23:59:00.000Z"
+        },
+        {
+          "id": "cmqnko5um00hulh01mup4rfbu",
+          "description": "Registration closed",
+          "datetime": "2025-11-02T23:59:00.000Z"
+        }
       ]
     },
     {
@@ -153,6 +214,8 @@
       "slug": "goldenhorn-2026",
       "name": "GoldenHorn",
       "url": "https://consurf.net/goldenhorn-2026",
+      "theme": "Stories of The Old Ones",
+      "description": "The old gods remain…\r\nWhispering through our ancestors…\r\nWill you whisper back?\r\n\r\nGoldenHorn returns with both ancient vibes and a new location! All are welcome to join our autumn gathering... if you dare disturb the old ones...",
       "address": "Hotel Slovenija, Obala 35, Portorož / Portorose (naselje), 6320 Portorož / Portorose, Slovenia",
       "country": "SVN",
       "category": "ON_SITE",
@@ -162,7 +225,10 @@
       "timezone": "Europe/Ljubljana",
       "attendeeCount": 500,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -210,6 +276,28 @@
           "currency": "EUR",
           "rateCutoff": null
         }
+      ],
+      "importantDates": [
+        {
+          "id": "cmqi9j9g4009nlh01cbvava4w",
+          "description": "Registration Opens",
+          "datetime": "2026-06-20T16:00:00.000Z"
+        },
+        {
+          "id": "cmqnkloz100hilh01kzae80dp",
+          "description": "Room share creation deadline",
+          "datetime": "2026-09-30T23:59:00.000Z"
+        },
+        {
+          "id": "cmqnkm51x00hmlh01l703ujoj",
+          "description": "Sponsorship selection deadline",
+          "datetime": "2026-10-01T23:59:00.000Z"
+        },
+        {
+          "id": "cmqnkkvt800helh01crksihh7",
+          "description": "Registration Closes",
+          "datetime": "2026-10-17T23:59:00.000Z"
+        }
       ]
     },
     {
@@ -217,6 +305,8 @@
       "slug": "goldenhorn-2027",
       "name": "GoldenHorn",
       "url": "https://consurf.net/goldenhorn-2027",
+      "theme": "Realm of Echoes",
+      "description": "Deep beneath the karst, something stirs…\r\nIts voice carried on dripping stone…\r\n\r\nGoldenHorn descends into the Realm of Echoes, deep inside the karst, full of stalactites, shadows and secrets. All are welcome... just don't wander too far from the light...",
       "address": "Hotel Slovenija, Obala 35, Portorož / Portorose (naselje), 6320 Portorož / Portorose, Slovenia",
       "country": "SVN",
       "category": "ON_SITE",
@@ -226,7 +316,10 @@
       "timezone": "Europe/Ljubljana",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -236,7 +329,8 @@
       ],
       "createdAt": "2026-11-20T17:02:56.669Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

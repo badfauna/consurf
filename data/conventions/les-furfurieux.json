@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgo0076iae07c5cibmu",
   "slug": "les-furfurieux",
   "name": "Les Furfurieux",
@@ -22,6 +22,8 @@
       "slug": "les-furfurieux-2024",
       "name": "Les Furfurieux",
       "url": "https://consurf.net/les-furfurieux-2024",
+      "theme": null,
+      "description": null,
       "address": "Best Western Plus Metz Technopole, 1 Rue Félix Savart, 57070 Metz, France",
       "country": "FRA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/Paris",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3e013yian0shaa95rd",
       "slug": "les-furfurieux-2025",
       "name": "Les Furfurieux",
       "url": "https://consurf.net/les-furfurieux-2025",
+      "theme": null,
+      "description": null,
       "address": "Best Western Plus Metz Technopole, 1 Rue Félix Savart, 57070 Metz, France",
       "country": "FRA",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "Europe/Paris",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3j01akian0mdgyxsbp",
       "slug": "les-furfurieux-2026",
       "name": "Les Furfurieux",
       "url": "https://consurf.net/les-furfurieux-2026",
+      "theme": null,
+      "description": null,
       "address": "Best Western Plus Metz Technopole, 1 Rue Félix Savart, 57070 Metz, France",
       "country": "FRA",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": "Europe/Paris",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -87,7 +104,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

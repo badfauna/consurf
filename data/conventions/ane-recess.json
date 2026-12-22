@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmuhgyhhm001wp601skfx0d4q",
   "slug": "ane-recess",
   "name": "ANE: Recess!",
@@ -22,6 +22,8 @@
       "slug": "ane-recess-2027",
       "name": " ANE: Recess!",
       "url": "https://consurf.net/ane-recess-2027",
+      "theme": "2027",
+      "description": "The first ANE: Recess! is planned for August 13 to 15, 2027, in Newton, Massachusetts, with NEADS Service Animals as the convention charity.",
       "address": "Boston Marriott Newton, 2345 Commonwealth Avenue, Newton, MA 02466, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/New_York",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": "NEADS Service Animals",
       "onlinePlatforms": [],
@@ -39,7 +44,8 @@
       "sources": [],
       "createdAt": "2026-09-25T21:26:42.676Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

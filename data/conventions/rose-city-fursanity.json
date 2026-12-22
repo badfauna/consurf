@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgq008aiae05cc8vfyh",
   "slug": "rose-city-fursanity",
   "name": "Rose City Fursanity",
@@ -22,6 +22,8 @@
       "slug": "rose-city-fursanity-2018",
       "name": "Rose City Fursanity",
       "url": "https://consurf.net/rose-city-fursanity-2018",
+      "theme": null,
+      "description": "The first Rose City Fursanity was held April 20 to 22, 2018, at the Hollywood Theaters in Tyler, Texas, with a circus theme. It had at least 20 fursuiters, three dealers and a staff of five paid adults and four volunteers.",
       "address": "Tyler, TX, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": null,
       "fursuiterCount": 20,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,7 +44,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

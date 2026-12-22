@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgl004tiae03ubea38z",
   "slug": "antheria",
   "name": "Antheria",
@@ -22,6 +22,8 @@
       "slug": "antheria-2010",
       "name": "Antheria",
       "url": "https://consurf.net/antheria-2010",
+      "theme": null,
+      "description": "The first Antheria was held October 1 to 3, 2010, at the Best Western Sunrise in Redondo Beach, after a venue change from the Westin Los Angeles Airport. It was co-chaired by 2 the Ranting Gryphon and Jibba Foxcoon. Stan Sakai was Guest of Honor, Matthew Ebel and Mark Merlino were special guests, and performers included Bucktown Tiger, Uncle Kage and 2.",
       "address": "Redondo Beach, CA, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Los_Angeles",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -41,13 +46,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2l006lian0ie8zd68f",
       "slug": "antheria-2011",
       "name": "Antheria",
       "url": "https://consurf.net/antheria-2011",
+      "theme": null,
+      "description": "The second Antheria took place September 30 to October 2, 2011, at the Crowne Plaza in Redondo Beach, with animator Mike Kazaleh as Guest of Honor.",
       "address": "Redondo Beach, CA, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -57,7 +65,10 @@
       "timezone": "America/Los_Angeles",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -67,7 +78,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmlegdk23001ulx014fbua067",
   "slug": "seafur",
   "name": "SeaFur",
@@ -22,6 +22,8 @@
       "slug": "seafur-2026",
       "name": "SeaFur",
       "url": "https://consurf.net/seafur-2026",
+      "theme": "2026",
+      "description": "",
       "address": "Shanghai Kangqiao Marriott Hotel, Shanghai, China",
       "country": "CHN",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Asia/Shanghai",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-02-09T00:50:36.281Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmueag7bx0011p601d4tcr4o7",
       "slug": "seafur-2027",
       "name": "SeaFur",
       "url": "https://consurf.net/seafur-2027",
+      "theme": "Fireworks and Food Time",
+      "description": "",
       "address": "Shanghai, China",
       "country": "CHN",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "Asia/Shanghai",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,7 +74,8 @@
       "sources": [],
       "createdAt": "2026-09-23T15:59:18.813Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

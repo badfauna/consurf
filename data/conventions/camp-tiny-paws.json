@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgl0059iae0o03l72ql",
   "slug": "camp-tiny-paws",
   "name": "Camp Tiny Paws",
@@ -22,6 +22,8 @@
       "slug": "tiny-paws-con-2017",
       "name": "Tiny Paws Con",
       "url": "https://consurf.net/tiny-paws-con-2017",
+      "theme": null,
+      "description": null,
       "address": "Crowne Plaza Danbury, Old Ridgebury Road, Danbury, CT 96810, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 179,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 1237.1,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2v00igian0wooyjcdb",
       "slug": "camp-tiny-paws-2018",
       "name": "Camp Tiny Paws",
       "url": "https://consurf.net/camp-tiny-paws-2018",
+      "theme": null,
+      "description": "Camp Tiny Paws 2018 was held August 17 to 19 at the Crowne Plaza Danbury. Shadra, Boozy Badger and Patch O'Furr were Guests of Honor. It had 294 attendees and raised $1,622 for the Connecticut Humane Society.",
       "address": "Crowne Plaza Danbury, Old Ridgebury Road, Danbury, CT 96810, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 294,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 1622,
       "charityName": "Connecticut Humane Society",
       "onlinePlatforms": [],
@@ -67,13 +78,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2y00lcian0k44s0s7e",
       "slug": "camp-tiny-paws-2019",
       "name": "Camp Tiny Paws",
       "url": "https://consurf.net/camp-tiny-paws-2019",
+      "theme": null,
+      "description": "Camp Tiny Paws 2019 was held August 9 to 11 at the Crowne Plaza Danbury. CadmiumTea and Buddy Goodboy, Esq. were Guests of Honor, with Uncle Kage as special guest. It had 273 attendees and raised $2,200 for the Connecticut Humane Society.",
       "address": "Crowne Plaza Danbury, Old Ridgebury Road, Danbury, CT 96810, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -83,7 +97,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 273,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 2200,
       "charityName": "Connecticut Humane Society",
       "onlinePlatforms": [],
@@ -95,13 +112,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3100ouian0lxx7etai",
       "slug": "camp-tiny-paws-2020",
       "name": "Camp Tiny Paws",
       "url": "https://consurf.net/camp-tiny-paws-2020",
+      "theme": null,
+      "description": null,
       "address": "Crowne Plaza Danbury, Old Ridgebury Road, Danbury, CT 96810, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -111,7 +131,10 @@
       "timezone": "America/New_York",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -119,13 +142,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3300raian0dg1zw332",
       "slug": "camp-tiny-paws-2021",
       "name": "Camp Tiny Paws",
       "url": "https://consurf.net/camp-tiny-paws-2021",
+      "theme": null,
+      "description": "Camp Pannycake, the 2021 edition of Camp Tiny Paws, was held online August 13 to 15, with games, panels, art and DJ sets streamed on Twitch. JenKiwi and StormsLegacy were Guests of Honor.",
       "address": "Crowne Plaza Danbury, Old Ridgebury Road, Danbury, CT 96810, United States of America",
       "country": "USA",
       "category": "MOVED_ONLINE",
@@ -135,7 +161,10 @@
       "timezone": "America/New_York",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -146,7 +175,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

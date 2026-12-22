@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmhnwt2740000ia94a902f2d0",
   "slug": "anthrofest",
   "name": "Anthrofest",
@@ -22,6 +22,8 @@
       "slug": "anthrofest-2006",
       "name": "Anthrofest",
       "url": "https://consurf.net/anthrofest-2006",
+      "theme": null,
+      "description": "The first Anthrofest was held August 11 to 13, 2006, at the Doubletree Plaza Hotel in Montreal, with about 100 attendees. Firestorm Six was the Artist of Recognition and Noble Wolf the Fursuiter of Recognition, and 13 fursuiters took part in the fursuit parade.",
       "address": "Montreal, QC, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Toronto",
       "attendeeCount": 100,
       "fursuiterCount": null,
+      "paradeCount": 13,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -42,13 +47,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3q01j1ian0cohicy2j",
       "slug": "anthrofest-2007",
       "name": "Anthrofest",
       "url": "https://consurf.net/anthrofest-2007",
+      "theme": null,
+      "description": "The second Anthrofest took place July 27 to 29, 2007, again at the Doubletree Plaza Hotel, with 111 attendees, including an unusually high 20 fursuiters thanks to events focused on fursuiting. Palladinthug was the Artist of Recognition and Furbo the Costumer of Recognition. The event was covered by the Montreal Gazette.",
       "address": "Montreal, QC, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -58,7 +66,10 @@
       "timezone": "America/Toronto",
       "attendeeCount": 111,
       "fursuiterCount": null,
+      "paradeCount": 20,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -69,7 +80,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

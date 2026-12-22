@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgq007wiae0y32fh78i",
   "slug": "pawska",
   "name": "Pawska",
@@ -22,6 +22,8 @@
       "slug": "pawska-2025",
       "name": "Pawska",
       "url": "https://consurf.net/pawska-2025",
+      "theme": null,
+      "description": "The first Pawska was held November 28 to 30, 2025, at Hotel Amber in Gdańsk, filling the hotel's full capacity of 113 beds.",
       "address": "Amber, Kołobrzeska, 80-390 Gdańsk, Poland",
       "country": "POL",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/Warsaw",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmlv21n39000fqj01k2ck45wc",
       "slug": "pawska-2026",
       "name": "Pawska",
       "url": "https://consurf.net/pawska-2026",
+      "theme": "Night of the Werewolves",
+      "description": "The second Pawska is planned for late November 2026 at Hotel Amber in Gdańsk.",
       "address": "Powstańców Warszawskich 45, 80-165 Gdansk, Poland",
       "country": "POL",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "Europe/Warsaw",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,7 +74,8 @@
       "sources": [],
       "createdAt": "2026-02-20T15:38:46.437Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

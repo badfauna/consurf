@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgo0078iae0g0ider7u",
   "slug": "lone-star-fur-con",
   "name": "Lone Star Fur Con",
@@ -22,6 +22,8 @@
       "slug": "lone-star-fur-con-2025",
       "name": "Lone Star Fur Con",
       "url": "https://consurf.net/lone-star-fur-con-2025",
+      "theme": "The Wild Furry West",
+      "description": "The first Lone Star Fur Con was held February 28 to March 2, 2025, at the Holiday Inn Austin Midtown, themed \"Wild, Wild West\", with Semira as Guest of Honor. It had 880 attendees and raised $4,198 for Queertopia.",
       "address": "Middle Fiskville Road, Austin, TX 78752, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": 880,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 4198,
       "charityName": "Queertopia",
       "onlinePlatforms": [],
@@ -41,13 +46,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3k01bhian0zi3xvsij",
       "slug": "lone-star-fur-con-2026",
       "name": "Lone Star Fur Con",
       "url": "https://consurf.net/lone-star-fur-con-2026",
+      "theme": "On Clockwork’s Wings",
+      "description": "Lone Star Fur Con 2026 was held February 20 to 22 at the Holiday Inn Austin Midtown, themed \"On Clockwork Wings\", with Neffertity as Guest of Honor. It had 1,179 attendees, 34 percent more than the year before, with 226 fursuiters in the parade, and raised $4,000 for Queertopia.",
       "address": "Middle Fiskville Road, Austin, TX 78752, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -57,7 +65,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": 1179,
       "fursuiterCount": 226,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 4000,
       "charityName": "Queertopia",
       "onlinePlatforms": [],
@@ -86,13 +97,16 @@
           "isMain": false
         }
       ],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmm5ce5j00001mo01popfqghu",
       "slug": "lone-star-fur-con-2027",
       "name": "Lone Star Fur Con",
       "url": "https://consurf.net/lone-star-fur-con-2027",
+      "theme": "2027",
+      "description": "",
       "address": "Hilton Austin Airport, 9515 Hotel Drive, Austin, TX 78719",
       "country": "USA",
       "category": "ON_SITE",
@@ -102,7 +116,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -110,7 +127,8 @@
       "sources": [],
       "createdAt": "2026-02-27T20:26:08.124Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

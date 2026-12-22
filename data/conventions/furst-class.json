@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmlv2yupm000oqj016c7x6no9",
   "slug": "furst-class",
   "name": "Furst Class",
@@ -22,6 +22,8 @@
       "slug": "furst-class-2026",
       "name": "Furst Class",
       "url": "https://consurf.net/furst-class-2026",
+      "theme": "Paws Roastery",
+      "description": "The first Furst Class was scheduled for April 4 to 5, 2026, in Seoul, with the theme \"Paws Roastery\".",
       "address": "353 Yeonhui-ro, Hongeun 2(i)-dong, Seoul, 03653, South Korea",
       "country": "KOR",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Asia/Seoul",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-02-20T16:06:46.986Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmuox5chd0081p601zkv2qwl7",
       "slug": "furst-class-2026-11",
       "name": "Furst Class",
       "url": "https://consurf.net/furst-class-2026-11",
+      "theme": "Gambling Cat",
+      "description": "",
       "address": "114 Chungcheong-daero, Cheongwon-gu, Cheongju-si, 28151, South Korea",
       "country": "KOR",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "Asia/Seoul",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,7 +74,8 @@
       "sources": [],
       "createdAt": "2026-10-01T02:32:25.201Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

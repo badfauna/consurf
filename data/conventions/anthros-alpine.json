@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgl004wiae0cfc5d1p7",
   "slug": "anthros-alpine",
   "name": "Anthros & Alpine",
@@ -22,6 +22,8 @@
       "slug": "anthros-alpine-2026",
       "name": "Anthros & Alpine",
       "url": "https://consurf.net/anthros-alpine-2026",
+      "theme": "2026",
+      "description": "Anthros & Alpine is a winter convention held in Norefjell, boasting Scandinavia’s largest elevation difference with a vertical drop of 1,010 meters from summit to base.\r\n\r\nWe invite you to join us for a thrilling mix of alpine activities, social dinners, late-night karaoke, games, and a vibrant atmosphere.",
       "address": "Sole Hotell, 3536 Noresund, Norway",
       "country": "NOR",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/Berlin",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmtufyl9v0007p601antdz5bl",
       "slug": "anthros-alpine-2027",
       "name": "Anthros & Alpine",
       "url": "https://consurf.net/anthros-alpine-2027",
+      "theme": "2027",
+      "description": "Join us for an unforgettable trip to the Norwegian mountains, filled with fun winter activities and cozy moments at the hotel!\r\n\r\nIf you're new to skiing/snowboarding don't worry, you can both rent skiing equipment and join our free skiing lesson. Or just want to join for the vibes? We now offer \"no ski pass\" tickets.",
       "address": "Krøderfjordveien 1610, 3536 Noresund, Norway",
       "country": "NOR",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "Europe/Oslo",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -82,7 +93,8 @@
           "currency": "NOK",
           "rateCutoff": null
         }
-      ]
+      ],
+      "importantDates": []
     }
   ]
 }

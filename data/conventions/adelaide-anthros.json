@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmpicew28000omk01er9u4wok",
   "slug": "adelaide-anthros",
   "name": "Adelaide Anthros",
@@ -22,6 +22,8 @@
       "slug": "adelaide-anthros-2026",
       "name": "Adelaide Anthros",
       "url": "https://consurf.net/adelaide-anthros-2026",
+      "theme": "2026",
+      "description": "",
       "address": "16 Holdfast Promenade, Glenelg SA 5045, Australia",
       "country": "AUS",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Australia/Adelaide",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -64,7 +69,8 @@
           "currency": "AUD",
           "rateCutoff": null
         }
-      ]
+      ],
+      "importantDates": []
     }
   ]
 }

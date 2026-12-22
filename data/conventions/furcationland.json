@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgj003oiae04ydj6v7n",
   "slug": "furcationland",
   "name": "Furcationland",
@@ -22,6 +22,8 @@
       "slug": "furcationland-2023",
       "name": "Furcationland",
       "url": "https://consurf.net/furcationland-2023",
+      "theme": "Spring into Furcationland",
+      "description": "The first Furcationland was held April 14 to 16, 2023, at the Holiday Inn Portland-By The Bay, themed \"Spring Into Maine!\". Fursuiter Lagoona and photographer and YouTuber Barton Fox were Guests of Honor. It had 822 attendees, with 225 fursuiters in the parade, and raised $7,136.66 for the Short Folks For Hope Foundation.",
       "address": "Holiday Inn Portland By The Bay, 88 Spring Street, Portland, ME 04101, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 822,
       "fursuiterCount": 0,
+      "paradeCount": 225,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 7135.77,
       "charityName": "Short Folks For Hope Foundation",
       "onlinePlatforms": [],
@@ -42,13 +47,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3a0101ian0t18idg28",
       "slug": "furcationland-2024",
       "name": "Furcationland",
       "url": "https://consurf.net/furcationland-2024",
+      "theme": "Fireside Tails",
+      "description": "Furcationland 2024 was held April 11 to 14, themed \"Fireside Tails\". Artist Fleur and Chise, a vaccine scientist and furry fan, were Guests of Honor. It had 1,210 attendees and raised $9,609.58 for the Short Folks For Hope Foundation.",
       "address": "Holiday Inn Portland By The Bay, 88 Spring Street, Portland, ME, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -58,7 +66,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 1210,
       "fursuiterCount": 0,
+      "paradeCount": 398,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 9609.58,
       "charityName": "Short Folks For Hope Foundation",
       "onlinePlatforms": [],
@@ -69,13 +80,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3d013jian0609om0bu",
       "slug": "furcationland-2025",
       "name": "Furcationland",
       "url": "https://consurf.net/furcationland-2025",
+      "theme": "Fuzzytown Fair",
+      "description": "Furcationland 2025 was held April 10 to 13, themed \"Fuzzytown Fair\". Artist PrismPaws and musician Gojii were Guests of Honor. It had 1,677 attendees and raised $11,097.81 for the Short Folks For Hope Foundation.",
       "address": "Holiday Inn Portland By The Bay, 88 Spring Street, Portland, ME, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -85,7 +99,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 1677,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 11097.81,
       "charityName": "Short Folks For Hope Foundation",
       "onlinePlatforms": [],
@@ -96,13 +113,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3k01beian0zk2tahsc",
       "slug": "furcationland-2026",
       "name": "Furcationland",
       "url": "https://consurf.net/furcationland-2026",
+      "theme": "Harbor Howl",
+      "description": "Furcationland 2026 was held April 9 to 12, themed \"Harbor Howl\". Illustrators Bird Warde and Bearic were Guests of Honor. It had 1,903 attendees and raised $10,584.81 for the Short Folks For Hope Foundation.",
       "address": "Holiday Inn Portland By The Bay, 88 Spring Street, Portland, ME 04101, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -112,7 +132,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 1903,
       "fursuiterCount": 523,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 10584.81,
       "charityName": "Short Folks For Hope Foundation",
       "onlinePlatforms": [],
@@ -160,13 +183,16 @@
           "currency": "USD",
           "rateCutoff": "2026-03-31T00:00:00.000Z"
         }
-      ]
+      ],
+      "importantDates": []
     },
     {
       "id": "cmrarhh84000nlh0175pipjmo",
       "slug": "furcationland-2027",
       "name": "Furcationland",
       "url": "https://consurf.net/furcationland-2027",
+      "theme": "Lights, Camera, Action!",
+      "description": "Furcationland 2027 is scheduled for April 8 to 11 at the Holiday Inn Portland-By The Bay, with the theme \"Lights, Camera, Action!\".",
       "address": "Holiday Inn Portland By The Bay, 88 Spring Street, Portland, ME 04101, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -176,7 +202,10 @@
       "timezone": "America/New_York",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -184,7 +213,8 @@
       "sources": [],
       "createdAt": "2026-07-07T14:46:00.052Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

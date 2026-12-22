@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgk004giae07fwmgspd",
   "slug": "southern-paws",
   "name": "Southern Paws",
@@ -22,6 +22,8 @@
       "slug": "southern-paws-2019",
       "name": "Southern Paws",
       "url": "https://consurf.net/southern-paws-2019",
+      "theme": null,
+      "description": "The first Southern Paws was held August 9 to 11, 2019, at the Waipara Adventure Centre, themed \"Medieval\", with slightly over 70 attendees.",
       "address": "Waipara Adventure Centre, 143 Darnley Road, Glasnevin 7483, New Zealand",
       "country": "NZL",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Pacific/Auckland",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3200qoian0bioju855",
       "slug": "southern-paws-2021",
       "name": "Southern Paws",
       "url": "https://consurf.net/southern-paws-2021",
+      "theme": null,
+      "description": "The second Southern Paws was held from April 30 to May 3, 2021, at the Waipara Adventure Centre, themed \"Space Westerns\".",
       "address": "Waipara Adventure Centre, 143 Darnley Road, Glasnevin 7483, New Zealand",
       "country": "NZL",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "Pacific/Auckland",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3700wpian0vio8edhb",
       "slug": "southern-paws-2023",
       "name": "Southern Paws",
       "url": "https://consurf.net/southern-paws-2023",
+      "theme": null,
+      "description": "Southern Paws 2023 was themed \"Snouts and Sorcery\".",
       "address": "Waipara Adventure Centre, 143 Darnley Road, Glasnevin 7483, New Zealand",
       "country": "NZL",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": "Pacific/Auckland",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -87,7 +104,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

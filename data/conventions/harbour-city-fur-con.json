@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgo006xiae0hk8l98t4",
   "slug": "harbour-city-fur-con",
   "name": "Harbour City Fur Con",
@@ -22,6 +22,8 @@
       "slug": "harbour-city-fur-con-2017",
       "name": "Harbour City Fur Con",
       "url": "https://consurf.net/harbour-city-fur-con-2017",
+      "theme": "Vaporwave",
+      "description": "The first Harbour City Fur Con was held July 21 to 23, 2017, at the Vibe Hotel in Sydney, themed \"Vaporwave\". Aycee, Tacklebox and Sparky Can Do! were Guests of Honor.",
       "address": "Vibe Hotel Sydney, Haymarket NSW 2000, Australia",
       "country": "AUS",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Australia/Sydney",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -43,13 +48,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2v00i4ian0rjc717o7",
       "slug": "harbour-city-fur-con-2018",
       "name": "Harbour City Fur Con",
       "url": "https://consurf.net/harbour-city-fur-con-2018",
+      "theme": "Neo-Tokyo",
+      "description": "Harbour City Fur Con 2018 was held in Sydney, themed \"Neo-Tokyo\".",
       "address": "Vibe Hotel Sydney, Haymarket NSW 2000, Australia",
       "country": "AUS",
       "category": "ON_SITE",
@@ -59,7 +67,10 @@
       "timezone": "Australia/Sydney",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -67,13 +78,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2y00l2ian0mrn7sduq",
       "slug": "harbour-city-fur-con-2019",
       "name": "Harbour City Fur Con",
       "url": "https://consurf.net/harbour-city-fur-con-2019",
+      "theme": "Space Dreams",
+      "description": "Harbour City Fur Con 2019, the final edition, was themed \"Space Dreams\", with Don't Hug Cacti as Guest of Honor.",
       "address": "Sydney, NSW, Australia",
       "country": "AUS",
       "category": "ON_SITE",
@@ -83,7 +97,10 @@
       "timezone": "Australia/Sydney",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -93,7 +110,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

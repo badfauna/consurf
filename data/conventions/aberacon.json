@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgk004oiae0o1vjiqto",
   "slug": "aberacon",
   "name": "Aberacon",
@@ -22,6 +22,8 @@
       "slug": "aberacon-2024",
       "name": "Aberacon",
       "url": "https://consurf.net/aberacon-2024",
+      "theme": "2024",
+      "description": "The first Aberacon was a free, single-day pilot convention held on August 24, 2024, in Port Talbot. It had about 70 attendees and no Guest of Honor.",
       "address": "Port Talbot, NTL, WLS, United Kingdom",
       "country": "GBR",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/London",
       "attendeeCount": 70,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3e0153ian050cvf90i",
       "slug": "aberacon-2025",
       "name": "Aberacon",
       "url": "https://consurf.net/aberacon-2025",
+      "theme": "Wild West of Wales",
+      "description": "Aberacon 2025 was held August 23 to 24 as the convention's first full paid event, with a fursuit walk and opening and closing ceremonies. Themed \"Wild West of Wales\", it welcomed artist BlooDoodles as Guest of Honor and about 120 attendees, and raised £735.01 for the Maesteg Animal Welfare Society.",
       "address": "The Princess Margaret Way, Port Talbot, SA12 6QP, United Kingdom",
       "country": "GBR",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "Europe/London",
       "attendeeCount": 120,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 735.01,
       "charityName": "Maesteg Animal Welfare Society",
       "onlinePlatforms": [],
@@ -65,13 +76,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmmf968ka00apmo01l6gi5n33",
       "slug": "aberacon-2026",
       "name": "Aberacon",
       "url": "https://consurf.net/aberacon-2026",
+      "theme": "MabiDOGion: Welsh Mythology",
+      "description": "Welcome to Glywysing! A wild land in the west, where bards roam, singing of dragons, and dragons roam, singing of bards. Where King Arthur’s knights hunt a magical boar, and the hounds of Annwn hunt souls.",
       "address": "Port Talbot, Neath Port Talbot, WLS, United Kingdom",
       "country": "GBR",
       "category": "ON_SITE",
@@ -81,7 +95,10 @@
       "timezone": "Europe/London",
       "attendeeCount": 174,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 2179.01,
       "charityName": "Maesteg Animal Welfare Society",
       "onlinePlatforms": [],
@@ -117,13 +134,16 @@
           "currency": "GBP",
           "rateCutoff": null
         }
-      ]
+      ],
+      "importantDates": []
     },
     {
       "id": "cmtpvl9fp007ip601eajapx7q",
       "slug": "aberacon-2027",
       "name": "Aberacon",
       "url": "https://consurf.net/aberacon-2027",
+      "theme": "Live Long and Pros-purr/Byw’n Hir a Llwynog",
+      "description": "The 2027 edition has been announced with the theme \"Live Long and Pros-Purr\".",
       "address": "Port Talbot, Neath Port Talbot, WLS, United Kingdom",
       "country": "GBR",
       "category": "ON_SITE",
@@ -133,7 +153,10 @@
       "timezone": "Europe/London",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -141,7 +164,8 @@
       "sources": [],
       "createdAt": "2026-09-06T13:56:52.357Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

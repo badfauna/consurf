@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgg001yiae0btopvomt",
   "slug": "neonfur",
   "name": "NeonFur",
@@ -22,6 +22,8 @@
       "slug": "neonfur-2017",
       "name": "NeonFur",
       "url": "https://consurf.net/neonfur-2017",
+      "theme": "Kaiju Madness",
+      "description": "The first NeonFur was held October 6 to 8, 2017, at the Mantra Legends Hotel in Surfers Paradise. It had 162 attendees and raised AU$1,885 for Second Chance Animal Rescue.",
       "address": "Mantra Legends, 25 Laycock Street, Surfers Paradise QLD 4217, Australia",
       "country": "AUS",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Australia/Brisbane",
       "attendeeCount": 162,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 1885,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2w00j2ian08rk0ojaq",
       "slug": "neonfur-2018",
       "name": "NeonFur",
       "url": "https://consurf.net/neonfur-2018",
+      "theme": "Neon Halloween",
+      "description": "NeonFur 2018 was held October 12 to 14 at the Watermark Hotel and Spa in Surfers Paradise, themed \"Neon Halloween\". It had 286 attendees and raised $2,030 for charity.",
       "address": "Watermark Hotel & Spa, 31 Hamilton Avenue, Surfers Paradise QLD 4217, Australia",
       "country": "AUS",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "Australia/Brisbane",
       "attendeeCount": 286,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 2030,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2z00mnian0koayx4sk",
       "slug": "neonfur-2019",
       "name": "NeonFur",
       "url": "https://consurf.net/neonfur-2019",
+      "theme": null,
+      "description": "NeonFur: Kaiju Madness was held November 8 to 10, 2019, at the Greenmount Hotel in Coolangatta.",
       "address": "Greenmount Beach, Coolangatta, Gold Coast, Australia",
       "country": "AUS",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": "Australia/Brisbane",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -87,13 +104,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3200pxian0t9ro4wbd",
       "slug": "neonfur-2020",
       "name": "NeonFur",
       "url": "https://consurf.net/neonfur-2020",
+      "theme": null,
+      "description": null,
       "address": "Greenmount Beach, Coolangatta, Gold Coast, Australia",
       "country": "AUS",
       "category": "ON_SITE",
@@ -103,7 +123,10 @@
       "timezone": "Australia/Brisbane",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -111,7 +134,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

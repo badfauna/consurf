@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmkj85khl0000p401o9yw9mdb",
   "slug": "howlcon",
   "name": "HowlCon",
@@ -22,6 +22,8 @@
       "slug": "howlcon-2026",
       "name": "HowlCon",
       "url": "https://consurf.net/howlcon-2026",
+      "theme": "Oro & Sangue",
+      "description": "HowlCon debuts at the Hotel Corregidor, located in the heart of Buenos Aires.\r\n\r\nIt has a gym, parking, a view of Plaza San Martín, and, best of all: it's 95% furry.",
       "address": "Calle 6, B1900 CHM La Plata, Argentina",
       "country": "ARG",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Argentina/Buenos_Aires",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -46,7 +51,8 @@
           "isMain": true
         }
       ],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

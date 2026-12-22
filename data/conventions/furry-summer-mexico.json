@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgk004kiae094ef9yue",
   "slug": "furry-summer-mexico",
   "name": "Furry Summer Mexico",
@@ -22,6 +22,8 @@
       "slug": "furry-summer-mexico-2014",
       "name": "Furry Summer Mexico",
       "url": "https://consurf.net/furry-summer-mexico-2014",
+      "theme": null,
+      "description": "The first Furry Summer Mexico was held August 1 to 3, 2014, as an extended furmeet of about 50 people, at least 12 of them in fursuit, organized through DFur's Facebook page with several regional groups. Stops included karaoke at the Glorieta de los Insurgentes, an open-air art exhibition at Parque Hundido, ice skating at Forum Buenavista, cycling along Reforma, a visit to the Museo de Antropología and a fursuit parade at Plaza Río de Janeiro.",
       "address": "Mexico City, CMX, Mexico",
       "country": "MEX",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Mexico_City",
       "attendeeCount": 50,
       "fursuiterCount": 12,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3q01iwian0ns7z6rn0",
       "slug": "furry-summer-mexico-2015",
       "name": "Furry Summer Mexico",
       "url": "https://consurf.net/furry-summer-mexico-2015",
+      "theme": "Steampunk Pirates",
+      "description": "Furry Summer 2015, \"Steampunk Pirates\", was held July 17 to 19 at the Centro de Espectaculos Plaza in Mexico City and drew far more people than the year before.",
       "address": "Mexico City, CMX, Mexico",
       "country": "MEX",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "America/Mexico_City",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3q01ixian07x7qenz9",
       "slug": "furry-summer-mexico-2016",
       "name": "Furry Summer Mexico",
       "url": "https://consurf.net/furry-summer-mexico-2016",
+      "theme": "Furry Army",
+      "description": null,
       "address": "Mexico City, CMX, Mexico",
       "country": "MEX",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": "America/Mexico_City",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -87,13 +104,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3q01iyian06tjzxn4n",
       "slug": "furry-summer-mexico-2017",
       "name": "Furry Summer Mexico",
       "url": "https://consurf.net/furry-summer-mexico-2017",
+      "theme": "Club de Verano",
+      "description": null,
       "address": "Mexico City, CMX, Mexico",
       "country": "MEX",
       "category": "ON_SITE",
@@ -103,7 +123,10 @@
       "timezone": "America/Mexico_City",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -111,13 +134,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3q01izian0jnj91rgc",
       "slug": "furry-summer-mexico-2018",
       "name": "Furry Summer Mexico",
       "url": "https://consurf.net/furry-summer-mexico-2018",
+      "theme": "Retro Furs",
+      "description": null,
       "address": "Mexico City, CMX, Mexico",
       "country": "MEX",
       "category": "ON_SITE",
@@ -127,7 +153,10 @@
       "timezone": "America/Mexico_City",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -135,7 +164,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

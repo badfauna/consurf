@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmkt61wvk001jqg013bxm94w6",
   "slug": "siampaws",
   "name": "SiamPaws",
@@ -22,6 +22,8 @@
       "slug": "siampaws-2025",
       "name": "SiamPaws",
       "url": "https://consurf.net/siampaws-2025",
+      "theme": "Siam Tropical",
+      "description": "The first SiamPaws was held June 7 to 8, 2025, in Bangkok, themed \"Siam Tropical\", with Alexander Matches as Guest of Honor. It had 439 attendees and raised ฿71,220 for the Watchdog Thailand Foundation.",
       "address": "Ratchadaphisek Road, Din Daeng District, 10400, Thailand",
       "country": "THA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Asia/Jakarta",
       "attendeeCount": 454,
       "fursuiterCount": 167,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 71220,
       "charityName": "Watchdog Thailand Foundation",
       "onlinePlatforms": [],
@@ -41,13 +46,16 @@
       "sources": [],
       "createdAt": "2026-01-25T03:18:16.384Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmkt678lz001pqg01067o5nqt",
       "slug": "siampaws-2026",
       "name": "SiamPaws",
       "url": "https://consurf.net/siampaws-2026",
+      "theme": "Once Upaws a Time, Long Long Ago!",
+      "description": "Welcome to the magical land of \"Once Upaws a Time, Long Long Ago!\" Bright and lovely in the realm of everyone's imagination. Beware, little ones fond of sweets, for the Big Bad Wolf comes with the mysterious Little Red Riding Hood, ready to shake up the sweet house of fun at SiamPaws!",
       "address": "Ratchadaphisek Road, Din Daeng District, 10400, Thailand",
       "country": "THA",
       "category": "ON_SITE",
@@ -57,7 +65,10 @@
       "timezone": "Asia/Jakarta",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -65,13 +76,16 @@
       "sources": [],
       "createdAt": "2026-01-25T03:19:51.383Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmuea0f5y0003p601v66dfk6t",
       "slug": "siampaws-2027",
       "name": "SiamPaws",
       "url": "https://consurf.net/siampaws-2027",
+      "theme": "Motion Unleashed",
+      "description": "The whistle has blown! Stretch those paws, fluff up that tail and charge onto the field with us — run, jump, spike, swing for the fences and cheer until the fur flies. Come let loose with us at SiamPaws!",
       "address": "99/1, Ratchadaphisek Road, Din Daeng District, 10400, Thailand",
       "country": "THA",
       "category": "ON_SITE",
@@ -81,7 +95,10 @@
       "timezone": "Asia/Bangkok",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -113,6 +130,13 @@
           "amount": 16900,
           "currency": "THB",
           "rateCutoff": null
+        }
+      ],
+      "importantDates": [
+        {
+          "id": "cmuea366q000np6010adgzwer",
+          "description": "Ticket Sales Closes",
+          "datetime": "2027-06-11T23:59:00.000Z"
         }
       ]
     }

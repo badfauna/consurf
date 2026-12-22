@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmn4rmwx2005tti01dtmmg97s",
   "slug": "wfw",
   "name": "Wild Furloween West",
@@ -22,6 +22,8 @@
       "slug": "wfw-2026",
       "name": "Wild Furloween West",
       "url": "https://consurf.net/wfw-2026",
+      "theme": "2026",
+      "description": "Howdy, and welcome to Wild Furloween West (WFW)—your new furry Halloween hoedown festival. We are DFW's premiere furry Halloween event. Enjoy a fun-filled spooktacular weekend celebrating anthropomorphic art, culture, and community, served up Texas-style. Come watch as thrilling costumes and critters amass like the next zombie apocalypse, artists demonstrate their wicked creativity skills, and good folks all coming together for a howlin’ good time. Along the way, we wrangle up support for animal welfare charities and keep things friendly, inclusive, and fun for everyone. So grab your boots, your tails, and your best Halloween spirit. The nights are going to be hauntingly frightening.",
       "address": "DoubleTree by Hilton Fort Worth South Hotel & Conference Center, 100 Altamesa Boulevard East, Fort Worth, TX 76134, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": 881,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -41,7 +46,8 @@
       ],
       "createdAt": "2026-03-24T15:26:10.406Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

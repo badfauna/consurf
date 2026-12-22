@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgh002oiae0ohnr2lzi",
   "slug": "northwest-campcon",
   "name": "NorthWest CampCon",
@@ -22,6 +22,8 @@
       "slug": "northwest-campcon-2013",
       "name": "NorthWest CampCon",
       "url": "https://consurf.net/northwest-campcon-2013",
+      "theme": null,
+      "description": "The first NorthWest CampCon was held July 11 to 14, 2013, at Lake Cle Elum, with over 50 attendees.",
       "address": "Cle Elum (Cle Elum), WA, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Los_Angeles",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2o009zian0bz6e3jv4",
       "slug": "northwest-campcon-2014",
       "name": "NorthWest CampCon",
       "url": "https://consurf.net/northwest-campcon-2014",
+      "theme": null,
+      "description": "NorthWest CampCon 2014 was scheduled for July 17 to 20 at Lake Cle Elum.",
       "address": "Cle Elum (Cle Elum), WA, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "America/Los_Angeles",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,7 +74,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmmksy9of004ioa0110jk6762",
   "slug": "tails-of-summer",
   "name": "Tails of Summer",
@@ -22,6 +22,8 @@
       "slug": "tails-of-summer-2026",
       "name": "Tails of Summer",
       "url": "https://consurf.net/tails-of-summer-2026",
+      "theme": "2026",
+      "description": "The first Tails of Summer was held August 8 to 9, 2026, at the Executive Hotel Vancouver Airport in Richmond, with The Creature Collective as featured vendor. It had 752 attendees and supported Qmunity.",
       "address": "7311 Westminster Highway, Richmond, BC V6X 3K3, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Vancouver",
       "attendeeCount": 752,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": "Qmunity",
       "onlinePlatforms": [],
@@ -100,6 +105,13 @@
           "amount": 70,
           "currency": "CAD",
           "rateCutoff": "2026-07-24T00:00:00.000Z"
+        }
+      ],
+      "importantDates": [
+        {
+          "id": "cmqfmkq3o006tlh013t9ss4xf",
+          "description": "Pre-registration Closes",
+          "datetime": "2026-07-27T00:00:00.000Z"
         }
       ]
     }

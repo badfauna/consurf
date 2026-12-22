@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgf001fiae0lk2o413d",
   "slug": "fur-eh",
   "name": "Fur-Eh!",
@@ -22,6 +22,8 @@
       "slug": "fur-eh-2012",
       "name": "Fur-Eh!",
       "url": "https://consurf.net/fur-eh-2012",
+      "theme": null,
+      "description": "The first Fur-Eh! was held May 4 to 6, 2012, at the Hilton Garden Inn in Edmonton, with Silent Ravyn as Guest of Honor and 200 attendees.",
       "address": "Edmonton, AB, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Edmonton",
       "attendeeCount": 200,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -43,13 +48,16 @@
       ],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3i019dian0sn4fsnt7",
       "slug": "fur-eh-2013",
       "name": "Fur-Eh!",
       "url": "https://consurf.net/fur-eh-2013",
+      "theme": "The Great Canadian Road Trip",
+      "description": "Fur-Eh! 2013 was held May 3 to 5 at the Hilton Garden Inn, themed \"The Great Canadian Road Trip\", with Strawberry Neko as Guest of Honour. It had 273 attendees, with over 70 fursuiters.",
       "address": "Edmonton, AB, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -59,7 +67,10 @@
       "timezone": "America/Edmonton",
       "attendeeCount": 273,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -71,13 +82,16 @@
       ],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3i019eian0irm9xy49",
       "slug": "fur-eh-2014",
       "name": "Fur-Eh!",
       "url": "https://consurf.net/fur-eh-2014",
+      "theme": "Pirates of the North Saskatchewan River",
+      "description": "Fur-Eh! 2014 was held May 2 to 4 at the Sawridge Inn and Conference Centre, themed \"Pirates of the North Saskatchewan River\", with Shinigamigirl as Guest of Honour. It had 351 attendees, including 72 fursuiters in the parade.",
       "address": "Edmonton, AB, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -87,7 +101,10 @@
       "timezone": "America/Edmonton",
       "attendeeCount": 351,
       "fursuiterCount": null,
+      "paradeCount": 72,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -99,13 +116,16 @@
       ],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2p00b5ian0gu75kljj",
       "slug": "fur-eh-2015",
       "name": "Fur-Eh!",
       "url": "https://consurf.net/fur-eh-2015",
+      "theme": "Weird Wild West! Steampunk meets the wild frontier!",
+      "description": "Fur-Eh! 2015 was held May 8 to 10 at the Ramada Inn & Conference Center on Kingsway Avenue in Edmonton, the convention's new venue that year, with the theme \"Weird Wild West! Steampunk meets the wild frontier!\". Strype was Guest of Honour, and 471 people attended.",
       "address": "Edmonton, AB, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -115,7 +135,10 @@
       "timezone": "America/Edmonton",
       "attendeeCount": 471,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -127,13 +150,16 @@
       ],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2q00cwian0d3iswxby",
       "slug": "fur-eh-2016",
       "name": "Fur-Eh!",
       "url": "https://consurf.net/fur-eh-2016",
+      "theme": "Who Killed the Con Chair? A Furry Murder Mystery",
+      "description": "Fur-Eh! 2016 was held May 6 to 8 at the Ramada hotel on Kingsway Avenue in Edmonton, with the murder-mystery theme \"Who Killed the Con Chair? A Furry Murder Mystery\". Redcoat Cat was Guest of Honour. Attendance rose to 625, 134 fursuiters joined the parade, and the convention's first charity drive raised $3,242 for the Underdogs Rescue Society.",
       "address": "Edmonton, AB, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -143,7 +169,10 @@
       "timezone": "America/Edmonton",
       "attendeeCount": 625,
       "fursuiterCount": null,
+      "paradeCount": 134,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 3242,
       "charityName": "Underdogs Rescue Society",
       "onlinePlatforms": [],
@@ -155,13 +184,16 @@
       ],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2s00f5ian02b1twx7g",
       "slug": "fur-eh-2017",
       "name": "Fur-Eh!",
       "url": "https://consurf.net/fur-eh-2017",
+      "theme": "Harry Otter and the Furbidden Amulet",
+      "description": "Fur-Eh! 2017 was held June 15 to 18, moved from its planned early-June dates to avoid a clash with Biggest Little Fur Con, themed \"Harry Otter and the Furbidden Amulet\", with Davecko as Guest of Honour. It had 734 attendees and raised $3,946.95 for the Underdogs Rescue Society.",
       "address": "Edmonton, AB, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -171,7 +203,10 @@
       "timezone": "America/Edmonton",
       "attendeeCount": 734,
       "fursuiterCount": null,
+      "paradeCount": 135,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 3946.95,
       "charityName": "Underdogs Rescue Society",
       "onlinePlatforms": [],
@@ -183,13 +218,16 @@
       ],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2v00htian0pjymoxo9",
       "slug": "fur-eh-2018",
       "name": "Fur-Eh!",
       "url": "https://consurf.net/fur-eh-2018",
+      "theme": "Paws Vegas",
+      "description": "Fur-Eh! 2018 was held June 14 to 17 at the Edmonton Inn and Conference Centre, themed \"Paws Vegas\", with Demicoeur as Guest of Honour. It had 743 attendees, including 157 in the fursuit parade, and raised $7,801 for the Underdogs Rescue Society.",
       "address": "Edmonton Inn & Conference Centre, 11834 Kingsway Ave NW, Edmonton, AB, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -199,7 +237,10 @@
       "timezone": "America/Edmonton",
       "attendeeCount": 743,
       "fursuiterCount": null,
+      "paradeCount": 157,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 7801,
       "charityName": "Underdogs Rescue Society",
       "onlinePlatforms": [],
@@ -211,13 +252,16 @@
       ],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2x00klian0yzdfwezt",
       "slug": "fur-eh-2019",
       "name": "Fur-Eh!",
       "url": "https://consurf.net/fur-eh-2019",
+      "theme": "Unifursal Studios",
+      "description": "Fur-Eh! 2019 was held June 13 to 16 at the Edmonton Inn & Conference Centre, with the theme \"Unifursal Studios\" and Edmonton artist Eerie Eden as Guest of Honour. Attendance reached a new high of 867, up from 743 the year before, and the convention raised $11,600 for the Underdogs Rescue Society.",
       "address": "Edmonton Inn & Conference Centre, 11834 Kingsway Ave NW, Edmonton, AB, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -227,7 +271,10 @@
       "timezone": "America/Edmonton",
       "attendeeCount": 867,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 11600,
       "charityName": "Underdogs Rescue Society",
       "onlinePlatforms": [],
@@ -239,13 +286,16 @@
       ],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3000o6ian0ihqyx2gd",
       "slug": "fur-eh-2020",
       "name": "Fur-Eh!",
       "url": "https://consurf.net/fur-eh-2020",
+      "theme": null,
+      "description": null,
       "address": "Edmonton Inn & Conference Centre, 11834 Kingsway Ave NW, Edmonton, AB, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -255,7 +305,10 @@
       "timezone": "America/Edmonton",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -263,13 +316,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3300qzian0tmrynmlt",
       "slug": "fur-eh-2021",
       "name": "Fur-Eh!",
       "url": "https://consurf.net/fur-eh-2021",
+      "theme": null,
+      "description": null,
       "address": "Edmonton Inn & Conference Centre, 11834 Kingsway Ave NW, Edmonton, AB, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -279,7 +335,10 @@
       "timezone": "America/Edmonton",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -287,13 +346,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3500u1ian0id3h650v",
       "slug": "fur-eh-2022",
       "name": "Fur-Eh!",
       "url": "https://consurf.net/fur-eh-2022",
+      "theme": "Mardi Paws",
+      "description": "Fur-Eh! 2022 was held July 14 to 17 at the Edmonton Inn & Conference Centre, ten years after the first convention, using the \"Mardi Paws\" theme first planned for the cancelled 2020 and 2021 editions. Illustrator Nicnak was Guest of Honour, and the convention raised $13,172.55 for the Greater Edmonton Animal Rescue Society.",
       "address": "Edmonton Inn & Conference Centre, 11834 Kingsway Ave NW, Edmonton, AB, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -303,7 +365,10 @@
       "timezone": "America/Edmonton",
       "attendeeCount": 1222,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 13172.55,
       "charityName": "Greater Edmonton Animal Rescue Society (GEARS)",
       "onlinePlatforms": [],
@@ -315,13 +380,16 @@
       ],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3800x8ian0oam2ndwc",
       "slug": "fur-eh-2023",
       "name": "Fur-Eh!",
       "url": "https://consurf.net/fur-eh-2023",
+      "theme": "Broadway Tails",
+      "description": "Fur-Eh! 2023 was held July 6 to 9, themed \"Broadway Tails\", with a musical production. Artist Apoxon and musician Tarrin Rudders were Guests of Honour, with fursuit maker Temperance also featured. It had 1,594 attendees and raised $16,746.23 for the Greater Edmonton Animal Rescue Society.",
       "address": "Edmonton Inn & Conference Centre, 11834 Kingsway Ave NW, Edmonton, AB, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -331,7 +399,10 @@
       "timezone": "America/Edmonton",
       "attendeeCount": 1594,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 16746.23,
       "charityName": "Greater Edmonton Animal Rescue Society (GEARS)",
       "onlinePlatforms": [],
@@ -344,13 +415,16 @@
       ],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3b010oian0ekijdm54",
       "slug": "fur-eh-2024",
       "name": "Fur-Eh!",
       "url": "https://consurf.net/fur-eh-2024",
+      "theme": "World Anthro Games",
+      "description": "Fur-Eh! 2024 was held July 18 to 21 at the Wyndham Edmonton Hotel and Conference Centre, themed \"World Anthro Games\". Anyare and Beetlecat were Guests of Honour. Attendance grew to 1,964, and $19,000 was raised for the Greater Edmonton Animal Rescue Society.",
       "address": "Wyndham Edmonton Hotel and Conference Centre, 4440 Gateway Boulevard NW, Edmonton, AB T6H 5C2, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -360,7 +434,10 @@
       "timezone": "America/Edmonton",
       "attendeeCount": 1964,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 19000,
       "charityName": "Greater Edmonton Animal Rescue Society (GEARS)",
       "onlinePlatforms": [],
@@ -373,13 +450,16 @@
       ],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3e014lian00ei4nzeo",
       "slug": "fur-eh-2025",
       "name": "Fur-Eh!",
       "url": "https://consurf.net/fur-eh-2025",
+      "theme": "Retro Barkade",
+      "description": "Fur-Eh! 2025 was held July 17 to 20 at the Wyndham Edmonton Hotel and Conference Centre and the Delta Hotels Edmonton South, themed \"Retro Barkade\". VTuber CorgiCam and artist Ookami Kemono were Guests of Honour. It had 2,120 attendees and raised $25,000 for the Greater Edmonton Animal Rescue Society.",
       "address": "Wyndham Edmonton Hotel and Conference Centre, 4440 Gateway Boulevard NW, Edmonton, AB T6H 5C2, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -389,7 +469,10 @@
       "timezone": "America/Edmonton",
       "attendeeCount": 2120,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 25000,
       "charityName": "Greater Edmonton Animal Rescue Society (GEARS)",
       "onlinePlatforms": [],
@@ -402,13 +485,16 @@
       ],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3h017iian0om6au9z9",
       "slug": "fur-eh-2026",
       "name": "Fur-Eh!",
       "url": "https://consurf.net/fur-eh-2026",
+      "theme": "The Lord of the Wings: The Fangs of Meowdor",
+      "description": "Fur-Eh! 2026 was held July 16 to 19 at the Wyndham Edmonton Hotel and Conference Centre, with the Delta Hotels Edmonton South as a second hotel, under the fantasy theme \"The Lord of the Wings: The Fangs of Meowdor\". Ollie Canal and Temperance were Guests of Honour. The convention had 2,497 attendees and raised $20,000 for charity.",
       "address": "Edmonton, AB, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -418,7 +504,10 @@
       "timezone": "America/Edmonton",
       "attendeeCount": 2497,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 20000,
       "charityName": null,
       "onlinePlatforms": [],
@@ -475,6 +564,33 @@
           "currency": "CAD",
           "rateCutoff": null
         }
+      ],
+      "importantDates": [
+        {
+          "id": "cmn3lia4p003cti01qv34br8z",
+          "description": "Panel Submission Deadline",
+          "datetime": "2026-05-07T12:59:00.000Z"
+        },
+        {
+          "id": "cmn3l9qo5002wti01yxlgtl67",
+          "description": "DJ Application Deadline",
+          "datetime": "2026-06-15T23:59:00.000Z"
+        },
+        {
+          "id": "cmn3lcozg0030ti01chgs5xhi",
+          "description": "Dance Competition Deadline (Application)",
+          "datetime": "2026-06-26T12:59:00.000Z"
+        },
+        {
+          "id": "cmn3lgewc0038ti01c9v7tozp",
+          "description": "Floor Wars Application Dealine",
+          "datetime": "2026-06-26T12:59:00.000Z"
+        },
+        {
+          "id": "cmn3ldi9g0034ti012w3nzhzk",
+          "description": "Dance Competition Deadline (Media Submission)",
+          "datetime": "2026-07-10T12:59:00.000Z"
+        }
       ]
     },
     {
@@ -482,6 +598,8 @@
       "slug": "fur-eh-2027",
       "name": "Fur-Eh!",
       "url": "https://consurf.net/fur-eh-2027",
+      "theme": "FURBALLS: The Furry Con",
+      "description": "Fur-Eh! 2027 has been announced with the theme \"FURBALLS\" and fursuit maker Fox in the Bush as Guest of Honour.",
       "address": "Wyndham Edmonton Hotel and Conference Centre, 4440 Gateway Blvd, Edmonton, AB T6H 5C2, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -491,7 +609,10 @@
       "timezone": "America/Edmonton",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -503,7 +624,8 @@
       ],
       "createdAt": "2026-07-20T23:41:59.113Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

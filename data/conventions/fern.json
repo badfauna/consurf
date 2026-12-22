@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmmusg29f0074oa01yg49778f",
   "slug": "fern",
   "name": "Furry Enthusiast's Rendezvous in New Mexico",
@@ -22,6 +22,8 @@
       "slug": "fern-2026",
       "name": "Furry Enthusiast's Rendezvous in New Mexico",
       "url": "https://consurf.net/fern-2026",
+      "theme": "Peril at the Parlor",
+      "description": "FERN stands for Furry Enthusiasts' Rendezvous in New Mexico, and it is a furry-specific summit located just a two hour-drive west of Albuquerque! We have special access to our hotel property, which allows attendees to host room parties and engage in late-night frolicking without the fear of disturbing others and receiving noise complaints!",
       "address": "Best Western Gallup West, 111 Twin Buttes Road, Gallup, NM 87301, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Denver",
       "attendeeCount": 156,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 5,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -61,7 +66,8 @@
           "currency": "USD",
           "rateCutoff": null
         }
-      ]
+      ],
+      "importantDates": []
     }
   ]
 }

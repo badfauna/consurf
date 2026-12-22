@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgf001aiae0i8c87r95",
   "slug": "pawai",
   "name": "Party Along With Anthro Indonesia",
@@ -22,6 +22,8 @@
       "slug": "pawai-2018",
       "name": "PAWAI",
       "url": "https://consurf.net/pawai-2018",
+      "theme": "Kampung PAWAI",
+      "description": "PAWAI 2018, the first, was held August 11 at Ruang Kita Tebet in South Jakarta, themed \"Kampung PAWAI\" (PAWAI Village), with fursuit maker Daza and artist Kecap Asin as Guests of Honour. It featured an opening ceremony, art and fursuit workshops, and about 90 attendees.",
       "address": "South Jakarta, Java, Indonesia",
       "country": "IDN",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Asia/Jakarta",
       "attendeeCount": 90,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -42,13 +47,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3p01hfian0zxdb5bqt",
       "slug": "pawai-2019",
       "name": "PAWAI",
       "url": "https://consurf.net/pawai-2019",
+      "theme": "Urban Jungle",
+      "description": "PAWAI 2019 was held July 27 at YELLO Manggarai Jakarta, themed \"Urban Jungle\", with Bandung artists Koku Boku Boo and MinTea as Guests of Honour. It featured two community panels, a Guest of Honor panel, a group photo and fursuit games, with around 120 attendees.",
       "address": "YELLO Manggarai Jakarta, Jakarta, Indonesia",
       "country": "IDN",
       "category": "ON_SITE",
@@ -58,7 +66,10 @@
       "timezone": "Asia/Jakarta",
       "attendeeCount": 120,
       "fursuiterCount": 36,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -69,13 +80,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3p01hgian0fzjayvj3",
       "slug": "pawai-2023",
       "name": "PAWAI",
       "url": "https://consurf.net/pawai-2023",
+      "theme": "Secret Garden",
+      "description": "PAWAI 2023 was themed \"Secret Garden\", with Ocaritna and Joseph A.K as Guests of Honour. It had 240 attendees, and the convention then went on hiatus.",
       "address": "Malaka Hotel, Jalan Terusan Halimun 36, Bandung City 40263, JR, Indonesia",
       "country": "IDN",
       "category": "ON_SITE",
@@ -85,7 +99,10 @@
       "timezone": "Asia/Jakarta",
       "attendeeCount": 240,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -96,13 +113,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3p01hhian0kfpg5txm",
       "slug": "pawai-2026",
       "name": "PAWAI",
       "url": "https://consurf.net/pawai-2026",
+      "theme": "Gods Paradise",
+      "description": "A long awaited furry event, nestled in the island paradise Bali, Indonesia",
       "address": "Grand Istana Rama, Jalan Pantai Kuta, Kuta 80361, Bali, Indonesia",
       "country": "IDN",
       "category": "ON_SITE",
@@ -112,7 +132,10 @@
       "timezone": "Asia/Makassar",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -148,6 +171,13 @@
           "amount": 832000,
           "currency": "IDR",
           "rateCutoff": null
+        }
+      ],
+      "importantDates": [
+        {
+          "id": "cmqk30dt200eplh01a5s91a04",
+          "description": "Ticket Sales Closes",
+          "datetime": "2026-06-30T23:33:00.000Z"
         }
       ]
     }

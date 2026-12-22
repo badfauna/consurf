@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmho76ts0000gia948upb710f",
   "slug": "fuzzyoasisparty",
   "name": "FuzzyOasisParty",
@@ -22,6 +22,8 @@
       "slug": "fuzzyoasisparty-2021",
       "name": "FuzzyOasisParty",
       "url": "https://consurf.net/fuzzyoasisparty-2021",
+      "theme": null,
+      "description": "The first FuzzyOasisParty was held August 7 to 8, 2021, at the Yating Haiwan International Hotel, a seaside hotel in Yantian District, Shenzhen.",
       "address": "Shenzhen, Guangdong, China",
       "country": "CHN",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Asia/Shanghai",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,7 +44,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

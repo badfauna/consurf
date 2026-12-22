@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgl004piae0hqp9jzzu",
   "slug": "ainmhicon",
   "name": "Ainmhícon",
@@ -22,6 +22,8 @@
       "slug": "ainmhicon-2026",
       "name": "Ainmhícon",
       "url": "https://consurf.net/ainmhicon-2026",
+      "theme": null,
+      "description": "The first Ainmhícon was held April 11 to 12, 2026, at the Clayton Hotel Liffey Valley in Dublin, with the loose theme \"Craic agus Ceol\", meaning fun and music. It sold 379 tickets, 154 of them to fursuiters, and raised €13,035.17 for Seal Rescue Ireland.",
       "address": "Clayton Hotel Liffey Valley, Dublin, Ireland",
       "country": "IRL",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/London",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": "Seal Rescue Ireland",
       "onlinePlatforms": [],
@@ -39,13 +44,47 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [
+        {
+          "priceType": "Founder",
+          "amount": 250,
+          "currency": "EUR",
+          "rateCutoff": null
+        },
+        {
+          "priceType": "Sponsor (day)",
+          "amount": 80,
+          "currency": "EUR",
+          "rateCutoff": null
+        },
+        {
+          "priceType": "Sponsor (weekend)",
+          "amount": 150,
+          "currency": "EUR",
+          "rateCutoff": null
+        },
+        {
+          "priceType": "Standard (Weekend)",
+          "amount": 70,
+          "currency": "EUR",
+          "rateCutoff": null
+        },
+        {
+          "priceType": "Standard (day)",
+          "amount": 40,
+          "currency": "EUR",
+          "rateCutoff": null
+        }
+      ],
+      "importantDates": []
     },
     {
       "id": "cmsi5iny60040p601h4r83ct6",
       "slug": "ainmhicon-2027",
       "name": "Ainmhícon",
       "url": "https://consurf.net/ainmhicon-2027",
+      "theme": "Rising Roots",
+      "description": "The second Ainmhícon has been announced with the theme \"Rising Roots\".",
       "address": "Clayton Hotel Liffey Valley, Dublin, Ireland",
       "country": "IRL",
       "category": "ON_SITE",
@@ -55,7 +94,10 @@
       "timezone": "Europe/London",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,7 +105,39 @@
       "sources": [],
       "createdAt": "2026-08-06T23:32:55.614Z",
       "venues": [],
-      "prices": []
+      "prices": [
+        {
+          "priceType": "Sponsor",
+          "amount": 175,
+          "currency": "EUR",
+          "rateCutoff": null
+        },
+        {
+          "priceType": "Sponsor (day pass)",
+          "amount": 105,
+          "currency": "EUR",
+          "rateCutoff": null
+        },
+        {
+          "priceType": "Standard",
+          "amount": 95,
+          "currency": "EUR",
+          "rateCutoff": null
+        },
+        {
+          "priceType": "Standard (day pass)",
+          "amount": 50,
+          "currency": "EUR",
+          "rateCutoff": null
+        },
+        {
+          "priceType": "Super Sponsor",
+          "amount": 275,
+          "currency": "EUR",
+          "rateCutoff": null
+        }
+      ],
+      "importantDates": []
     }
   ]
 }

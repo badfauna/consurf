@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgj003miae0qlcvcm0z",
   "slug": "confurtiva",
   "name": "ConFurtiva",
@@ -22,6 +22,8 @@
       "slug": "confurtiva-2008",
       "name": "Confurtiva",
       "url": "https://consurf.net/confurtiva-2008",
+      "theme": null,
+      "description": "The first ConFurtiva was held November 22 to 23, 2008, in Xochitepec, near Cuernavaca, Mexico, as a limited-admission convention with a maximum of 70 attendees. A group photo shows 26 attendees. Registration was done by email or fax, with three packages priced from MX$720 to MX$910.",
       "address": "Quinta El Zopilote, Xochitepec, MOR, Mexico",
       "country": "MEX",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Mexico_City",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2y00laian0flwm24fg",
       "slug": "confurtiva-2019",
       "name": "Confurtiva",
       "url": "https://consurf.net/confurtiva-2019",
+      "theme": null,
+      "description": "ConFurtiva returned on August 3 to 4, 2019, at the Ritz hotel in the historic downtown of Mexico City, with nearly 150 attendees, a dealers' den and an artists' alley.",
       "address": "Hotel Ritz, Calle Francisco I. Madero 30, 06060 Mexico City, Mexico",
       "country": "MEX",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "America/Mexico_City",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3100ooian0hcaycqfv",
       "slug": "confurtiva-2020",
       "name": "Confurtiva",
       "url": "https://consurf.net/confurtiva-2020",
+      "theme": null,
+      "description": "ConFurtiva 2020 was held online on September 19 to 20 with a \"comics and superheroes\" theme, featuring Mexican artists as guests of honor and panels on varied topics.",
       "address": "Hotel Geneve Mexico City, Calle Londres 130, 06600 Mexico City, Mexico",
       "country": "MEX",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": "America/Mexico_City",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -87,7 +104,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

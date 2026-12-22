@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgl0050iae0wakidsar",
   "slug": "barkada-furfest",
   "name": "Barkada Furfest",
@@ -22,6 +22,8 @@
       "slug": "barkada-furfest-2025",
       "name": "Barkada Furfest",
       "url": "https://consurf.net/barkada-furfest-2025",
+      "theme": "Camping",
+      "description": "The first Barkada FurFest was held September 6 to 7, 2025, at the Sequoia Hotel Manila Bay in Parañaque City, with a camping-trip theme, \"Tails By The Campfire\". Fursuiter and dancer Gintan and artist steviefeesh (Stevie Choo) were Guests of Honor. There were 272 attendees.",
       "address": "Sequoia Hotel, 91-93 Mother Ignacia Avenue, Quezon City, 1103 Metro Manila, Philippines",
       "country": "PHL",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Asia/Manila",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -42,13 +47,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cml6t116v0005lx01ajeyyj8v",
       "slug": "barkada-furfest-2026",
       "name": "Barkada Furfest",
       "url": "https://consurf.net/barkada-furfest-2026",
+      "theme": "Birthday Bash Pizzeria",
+      "description": "The second Barkada FurFest was scheduled for September 5 to 6, 2026, with the theme \"Birthday Bash Pizzeria\". Artist Koku Boku Boo and DJ and VTuber Sorami were named Guests of Honor, and the charity partner was ABConservation Foundation Inc.",
       "address": "Sequoia Hotel, 91-93 Mother Ignacia Avenue, Quezon City, 1103 Metro Manila, Philippines",
       "country": "PHL",
       "category": "ON_SITE",
@@ -58,7 +66,10 @@
       "timezone": "Asia/Manila",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": "ABConservation Foundation Inc",
       "onlinePlatforms": [],
@@ -69,7 +80,8 @@
       "sources": [],
       "createdAt": "2026-02-03T16:19:53.285Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

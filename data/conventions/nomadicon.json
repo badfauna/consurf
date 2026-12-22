@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgp007niae0b41w5z2l",
   "slug": "nomadicon",
   "name": "NomadiCon",
@@ -22,6 +22,8 @@
       "slug": "nomadicon-2023",
       "name": "NomadiCon",
       "url": "https://consurf.net/nomadicon-2023",
+      "theme": null,
+      "description": "The first NomadiCon was held May 26 to 28, 2023, at the Millennium Maxwell House in Nashville, after being rescheduled from January. Comedian Alkali Bismuth was Guest of Honor, and the convention had 394 attendees.",
       "address": "Grand Hyatt Nashville, 1000 Broadway, Nashville, TN 37203, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -41,13 +46,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3800wwian04zu9jcz4",
       "slug": "nomadicon-2023-05",
       "name": "NomadiCon",
       "url": "https://consurf.net/nomadicon-2023-05",
+      "theme": null,
+      "description": null,
       "address": "Millennium Maxwell House Hotel Nashville, 2025 Rosa L Parks Boulevard, Nashville, TN 37228, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -57,7 +65,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": 394,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -65,7 +76,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

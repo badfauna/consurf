@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgq008hiae0ruhnhlu6",
   "slug": "spooktacufur",
   "name": "Spooktacufur",
@@ -22,6 +22,8 @@
       "slug": "spooktacufur-2024",
       "name": "Spooktacufur",
       "url": "https://consurf.net/spooktacufur-2024",
+      "theme": null,
+      "description": "The first Spooktacufur was held October 26, 2024, at the Sugar Space Arts Warehouse in Salt Lake City, with an artist alley, a fursuit parade, panels and costume contests. It had 270 attendees, 15 vendors and a live owl named Agatha.",
       "address": "Sugar Space Arts Warehouse, 132 800 West, Salt Lake City, UT 84180, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Denver",
       "attendeeCount": 270,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3f0164ian08qw36zzc",
       "slug": "spooktacufur-2025",
       "name": "Spooktacufur",
       "url": "https://consurf.net/spooktacufur-2025",
+      "theme": "2025",
+      "description": "Spooktacufur 2025 was held October 25 at the Embassy Suites West Valley, chosen to fit more attendees than the original venue. It had an artist alley with 19 vendors, a fursuit parade, a game show, panels, craft workshops including tail making, a costume contest and a presentation from HawkWatch International, with a charity auction for HawkWatch and a food drive for the Utah Food Bank. Tickets sold out at 500 attendees including staff and vendors.",
       "address": "Embassy Suites by Hilton Salt Lake West Valley City, 3524 Weigh Station Road, West Valley City, UT 84119, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "America/Denver",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": "HawkWatch International",
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmoat2v3t003ykp01o6azuec6",
       "slug": "spooktacufur-2026",
       "name": "Spooktacufur",
       "url": "https://consurf.net/spooktacufur-2026",
+      "theme": "Hotel of Horror",
+      "description": "Spooktacufur 2026 was scheduled for October 24 at the Hilton Salt Lake City Center, themed \"Hotel of Horror\" after The Twilight Zone and the Tower of Terror.",
       "address": "Trofi, 255 West Temple, Salt Lake City, UT 84101, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": "America/Denver",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -100,7 +117,8 @@
           "currency": "USD",
           "rateCutoff": null
         }
-      ]
+      ],
+      "importantDates": []
     }
   ]
 }

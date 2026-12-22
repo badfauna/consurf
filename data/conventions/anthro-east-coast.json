@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgl004uiae0ta0b2xtk",
   "slug": "anthro-east-coast",
   "name": "Anthro East Coast",
@@ -22,6 +22,8 @@
       "slug": "anthro-east-coast-2018",
       "name": "Anthro East Coast",
       "url": "https://consurf.net/anthro-east-coast-2018",
+      "theme": "Backyard BBQ",
+      "description": "Anthro East Coast 2018 used a \"Backyard BBQ\" theme and featured fursuit games and a dealers' den. The indoor day drew 128 attendees, and more than 150 came to the barbecue on the second day.",
       "address": "Dalhousie Student Union, 6136 University Avenue, Halifax, NS B3H 4J2, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Halifax",
       "attendeeCount": 150,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2y00liian0h2khles3",
       "slug": "anthro-east-coast-2019",
       "name": "Anthro East Coast",
       "url": "https://consurf.net/anthro-east-coast-2019",
+      "theme": "The Wild Wild West",
+      "description": "Anthro East Coast 2019 was themed \"The Wild Wild West\". Furry artists Moth_sprout and Gremm_lin were the special guests. The indoor day drew 187 attendees and the barbecue 135, and the chosen charity was the ALS Society of New Brunswick and Nova Scotia.",
       "address": "Dalhousie Student Union, 6136 University Avenue, Halifax, NS B3H 4J2, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "America/Halifax",
       "attendeeCount": 187,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": "ALS Society of New Brunswick and Nova Scotia",
       "onlinePlatforms": [],
@@ -66,13 +77,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3100oxian0pewkcfmi",
       "slug": "anthro-east-coast-2020",
       "name": "Anthro East Coast",
       "url": "https://consurf.net/anthro-east-coast-2020",
+      "theme": null,
+      "description": "Anthro East Coast 2020 was held August 15 to 16, 2020, at the Dalhousie University Student Union Building in Halifax.",
       "address": "Dalhousie Student Union, 6136 University Avenue, Halifax, NS B3H 4J2, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -82,7 +96,10 @@
       "timezone": "America/Halifax",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -90,13 +107,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3300rfian0l5r3jeqo",
       "slug": "anthro-east-coast-2021",
       "name": "Anthro East Coast",
       "url": "https://consurf.net/anthro-east-coast-2021",
+      "theme": null,
+      "description": null,
       "address": "Dalhousie Student Union, 6136 University Avenue, Halifax, NS B3H 4J2, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -106,7 +126,10 @@
       "timezone": "America/Halifax",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -114,7 +137,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgf0017iae0womhmlt2",
   "slug": "canfurence",
   "name": "CanFURence",
@@ -22,6 +22,8 @@
       "slug": "canfurence-2016",
       "name": "CanFURence",
       "url": "https://consurf.net/canfurence-2016",
+      "theme": "Canada as a Furred Nation",
+      "description": "The first CanFURence was held November 11 to 13, 2016, at the ALT Hotel Ottawa, with the theme \"Canada as a Furred Nation\", imagining the country populated by furries. Heather Bruton was Guest of Honour. There were 321 attendees, with about 83 fursuits in the parade, and $5,675.30 was raised for the Ottawa Stray Cat Rescue.",
       "address": "Alt Hotel Ottawa, 185 Slater Street, Ottawa, ON K1P 0C8, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Toronto",
       "attendeeCount": 321,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 5675.3,
       "charityName": "Ottawa Stray Cat Rescue",
       "onlinePlatforms": [],
@@ -41,13 +46,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2u00glian0jf9iy7uk",
       "slug": "canfurence-2017",
       "name": "CanFURence",
       "url": "https://consurf.net/canfurence-2017",
+      "theme": "Furry Adventure",
+      "description": "CanFURence 2017 took place November 10 to 12 at the ALT Hotel Ottawa, themed \"Furry Adventure\", with artist Anyare as Guest of Honour. It had 373 attendees, including 111 fursuiters, and raised $5,071 for the Ottawa Stray Cat Rescue.",
       "address": "Alt Hotel Ottawa, 185 Slater Street, Ottawa, ON K1P 0C8, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -57,7 +65,10 @@
       "timezone": "America/Toronto",
       "attendeeCount": 373,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 5071,
       "charityName": "Ottawa Stray Cat Rescue",
       "onlinePlatforms": [],
@@ -67,13 +78,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2v00i7ian00yxpud6v",
       "slug": "canfurence-2018",
       "name": "CanFURence",
       "url": "https://consurf.net/canfurence-2018",
+      "theme": "Furry Cabaret",
+      "description": "CanFURence 2018 took place August 3 to 5 at The Brookstreet Hotel in Ottawa, themed \"Furry Cabaret\", with AirGuiTaR as Guest of Honour. It had 457 attendees, including 105 fursuiters, and raised $10,000.61 for Courageous Companions.",
       "address": "Brookstreet Hotel, 525 Legget Drive, Ottawa, ON K2K 3G4, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -83,7 +97,10 @@
       "timezone": "America/Toronto",
       "attendeeCount": 457,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 10000.61,
       "charityName": "Courageous Companions",
       "onlinePlatforms": [],
@@ -93,13 +110,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2y00l7ian0e5wus09k",
       "slug": "canfurence-2019",
       "name": "CanFURence",
       "url": "https://consurf.net/canfurence-2019",
+      "theme": "Furry Mystery",
+      "description": "CanFURence 2019 was held August 2 to 4 at The Brookstreet Hotel, themed \"Furry Mystery\", with Betsy Beaver as Guest of Honour. It had 568 attendees, with 185 fursuiters in the parade, and raised $9,055.70 for Courageous Companions.",
       "address": "Brookstreet Hotel, 525 Legget Drive, Ottawa, ON K2K 3G4, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -109,7 +129,10 @@
       "timezone": "America/Toronto",
       "attendeeCount": 568,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 9055.7,
       "charityName": "Courageous Companions",
       "onlinePlatforms": [],
@@ -119,13 +142,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3100onian0ljtlms7a",
       "slug": "canfurence-2020",
       "name": "CanFURence",
       "url": "https://consurf.net/canfurence-2020",
+      "theme": "Steampunk by rail",
+      "description": null,
       "address": "The Westin Ottawa, 11 Colonel By Drive, Ottawa, ON K1N 9H4, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -135,7 +161,10 @@
       "timezone": "America/Toronto",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -143,13 +172,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3400shian08m8opki6",
       "slug": "canfurence-2021",
       "name": "CanFURence",
       "url": "https://consurf.net/canfurence-2021",
+      "theme": "Back In Town",
+      "description": "CanFURence 2021 was held November 12 to 14 at the Delta Hotels Ottawa City Centre, themed \"Back In Town\", with an attendee limit of 500. It raised $11,210 for Courageous Companions.",
       "address": "Delta Ottawa City Centre, Centretown, Ottawa, ON, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -159,7 +191,10 @@
       "timezone": "America/Toronto",
       "attendeeCount": 500,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": "Courageous Companions",
       "onlinePlatforms": [],
@@ -167,13 +202,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3500uaian0t9iywc4g",
       "slug": "canfurence-2022",
       "name": "CanFURence",
       "url": "https://consurf.net/canfurence-2022",
+      "theme": "Steampunk by rail",
+      "description": "CanFURence 2022 was held July 29 to 31 at the Delta Hotels Ottawa City Centre, resuming the \"Steampunk by rail\" theme chosen for 2020. Nicnak and Dodge were Guests of Honour. It had 863 attendees, with 255 fursuiters in the parade, and raised $11,225 for the Ottawa Paw Pantry.",
       "address": "Delta Ottawa City Centre, Centretown, Ottawa, ON, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -183,7 +221,10 @@
       "timezone": "America/Toronto",
       "attendeeCount": 863,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 11225,
       "charityName": "Ottawa Paw Pantry",
       "onlinePlatforms": [],
@@ -194,13 +235,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3800xlian0xca9hu4p",
       "slug": "canfurence-2023",
       "name": "CanFURence",
       "url": "https://consurf.net/canfurence-2023",
+      "theme": "Fire and Ice",
+      "description": "CanFURence 2023 was held August 4 to 6 at the Delta Hotels Ottawa City Centre, themed \"Fire and Ice\". Ookami Kemono, Soryane and Feli of Dark Bunny Sauces were Guests of Honour. It had 1,107 attendees, including 359 fursuiters, and raised $11,638.30 for the Ottawa Paw Pantry.",
       "address": "Delta Ottawa City Centre, Centretown, Ottawa, ON, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -210,7 +254,10 @@
       "timezone": "America/Toronto",
       "attendeeCount": 1107,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 11638.3,
       "charityName": "Ottawa Paw Pantry",
       "onlinePlatforms": [],
@@ -222,13 +269,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3b010yian0dddre2h9",
       "slug": "canfurence-2024",
       "name": "CanFURence",
       "url": "https://consurf.net/canfurence-2024",
+      "theme": "As Seen on TV!",
+      "description": "CanFURence 2024 was held August 2 to 4 at the Delta Hotels Ottawa City Centre, themed \"As Seen on TV!\", with Grace Kraft and Aver the Dorbley as Guests of Honour. It had 1,137 attendees and raised $9,747.71 for the Ottawa Paw Pantry.",
       "address": "Delta Ottawa City Centre, Centretown, Ottawa, ON, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -238,7 +288,10 @@
       "timezone": "America/Toronto",
       "attendeeCount": 1137,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 9747.7,
       "charityName": "Ottawa Paw Pantry",
       "onlinePlatforms": [],
@@ -249,13 +302,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3e014uian00xaq332w",
       "slug": "canfurence-2025",
       "name": "CanFURence",
       "url": "https://consurf.net/canfurence-2025",
+      "theme": "Furries of the Wastes",
+      "description": "CanFURence 2025 was held August 1 to 3 at the Delta Hotels Ottawa City Centre, themed \"Furries of the Wastes\", with IronRaptor and Anubis Tenebrous as Guests of Honour. It had 1,602 attendees and raised $13,209.69 for Holly's Haven Wildlife Rescue.",
       "address": "Delta Ottawa City Centre, Centretown, Ottawa, ON, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -265,7 +321,10 @@
       "timezone": "America/Toronto",
       "attendeeCount": 1602,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 13209.69,
       "charityName": "Holly's Haven Wildlife Rescue",
       "onlinePlatforms": [],
@@ -276,13 +335,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3h017jian0ii9p5va8",
       "slug": "canfurence-2026",
       "name": "CanFURence",
       "url": "https://consurf.net/canfurence-2026",
+      "theme": "MarOwOned",
+      "description": "It is our great pleasure to reveal to you all the details our amazing staff team has found about our new venue and dates for our exploration of our new island for CanFURence 9 MarOwOned!!\r\n\r\nWhile we are grateful for our many years at the Delta which has opened its doors to us for many years. The change in our venue provides us with TWO hotels attached to the convention space, 500 FREE underground parking spots, and so MUCH room to expand!!\r\n\r\nWe will be landing on our new island August 7th - 9th and settling into our new home, The Ottawa Conference and Events Centre!!!",
       "address": "Ottawa Conference & Event Centre, 200 Coventry Road, Ottawa, ON K1K 4S3, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -292,7 +354,10 @@
       "timezone": "America/Toronto",
       "attendeeCount": 1733,
       "fursuiterCount": 878,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 22000,
       "charityName": null,
       "onlinePlatforms": [],
@@ -385,6 +450,28 @@
           "amount": 200,
           "currency": "CAD",
           "rateCutoff": "2026-08-07T00:00:00.000Z"
+        }
+      ],
+      "importantDates": [
+        {
+          "id": "cmnznn0ok001wsb01hufc2rnz",
+          "description": "Benefactor Hotel Block Booking",
+          "datetime": "2026-04-17T00:00:00.000Z"
+        },
+        {
+          "id": "cmnznng5o0020sb018m4etxkc",
+          "description": "Patron Hotel Block Booking",
+          "datetime": "2026-04-19T00:00:00.000Z"
+        },
+        {
+          "id": "cmoj8qnz9003hmn01c7ljyu1r",
+          "description": "General Hotel Block Booking",
+          "datetime": "2026-04-28T19:00:00.000Z"
+        },
+        {
+          "id": "cmn3j0sbu002sti01ay5wabei",
+          "description": "\"Away\" Jersey Pre-Order Deadline",
+          "datetime": "2026-06-01T00:00:00.000Z"
         }
       ]
     }

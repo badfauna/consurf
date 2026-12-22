@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgf000xiae0bb2rcok2",
   "slug": "anthroexpo",
   "name": "AnthroExpo",
@@ -22,6 +22,8 @@
       "slug": "anthroexpo-2019",
       "name": "AnthroExpo",
       "url": "https://consurf.net/anthroexpo-2019",
+      "theme": null,
+      "description": null,
       "address": "Wyndham Garden Oklahoma City Airport, 2101 South Meridian Avenue, Oklahoma City, OK 73108, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2z00n4ian08aqz764x",
       "slug": "anthroexpo-2020",
       "name": "AnthroExpo",
       "url": "https://consurf.net/anthroexpo-2020",
+      "theme": "Retro Renegades",
+      "description": "The first AnthroExpo, themed \"Retro Renegades\", was held January 31 to February 2, 2020, at the Sheraton Oklahoma City Downtown. It drew 607 attendees, including 150 fursuiters, and raised $7,503.63 for WildCare Oklahoma, including a $1,500 company match from Our Way Oklahoma LLC. AuroraBloom and Sub-Level 03 were Guests of Honor.",
       "address": "Oklahoma City, OK, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": 607,
       "fursuiterCount": 150,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 18,
+      "artistCount": 19,
       "charityRaised": 7503.63,
       "charityName": "WildCare Oklahoma",
       "onlinePlatforms": [],
@@ -68,13 +79,16 @@
       ],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3200qdian05azb0cvt",
       "slug": "anthroexpo-2021",
       "name": "AnthroExpo",
       "url": "https://consurf.net/anthroexpo-2021",
+      "theme": "Shipwrecked",
+      "description": "AnthroExpo 2021, \"Shipwrecked\", was held online on April 10 and 11, 2021, after the in-person convention was postponed to January 2022 because of the COVID-19 pandemic. The cruise-themed event ran on Twitch, Minecraft and VRChat, with Coopertom as Guest of Honor, and raised $1,500 for the Asian Mental Health Collective.",
       "address": "Oklahoma City, OK, United States of America",
       "country": "USA",
       "category": "ONLINE",
@@ -84,7 +98,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": 772,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 1500,
       "charityName": "Asian Mental Health Collective",
       "onlinePlatforms": [],
@@ -94,13 +111,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3400stian0w73jfwf9",
       "slug": "anthroexpo-2022",
       "name": "AnthroExpo",
       "url": "https://consurf.net/anthroexpo-2022",
+      "theme": "CasinOWO Royale",
+      "description": "AnthroExpo 2022 returned in person with the casino theme \"CasinOWO Royale\", with SBGothik and Chise as Guests of Honor. It had 669 attendees and raised $7,777 for SISU Youth Services.",
       "address": "Sheraton Oklahoma City Downtown Hotel, 1 North Broadway Avenue, Oklahoma City, OK 73102, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -110,7 +130,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": 669,
       "fursuiterCount": 74,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 7777,
       "charityName": "SISU Youth Services",
       "onlinePlatforms": [],
@@ -121,13 +144,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3700w0ian0nhje3vlb",
       "slug": "anthroexpo-2023",
       "name": "AnthroExpo",
       "url": "https://consurf.net/anthroexpo-2023",
+      "theme": "Furry Scene",
+      "description": "AnthroExpo 2023 was themed \"Furry Scene\", with Golden Reliic and Omnom Nomnomnom as Guests of Honor. It had 896 attendees and raised $14,135 for Pivot OKC, its charity partner since this year.",
       "address": "Sheraton Oklahoma City Downtown Hotel, 1 North Broadway Avenue, Oklahoma City, OK 73102, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -137,7 +163,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": 896,
       "fursuiterCount": 114,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 14135,
       "charityName": "Pivot OKC",
       "onlinePlatforms": [],
@@ -148,13 +177,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3a00zhian0bwfsx95m",
       "slug": "anthroexpo-2024",
       "name": "AnthroExpo",
       "url": "https://consurf.net/anthroexpo-2024",
+      "theme": "8-Bit Heroes",
+      "description": "AnthroExpo 2024 was themed \"8-Bit Heroes\". Zero the Kangaroo, Odyssey Eurobeat and ChappieFrog were Guests of Honor. It had 1,094 attendees and raised $14,000 for Pivot OKC.",
       "address": "Embassy Suites, 2501 Conference Drive, Norman, OK 73069, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -164,7 +196,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": 1094,
       "fursuiterCount": 236,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 60,
+      "artistCount": 0,
       "charityRaised": 14000,
       "charityName": "Pivot OKC",
       "onlinePlatforms": [],
@@ -176,13 +211,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3d0131ian0wt9z0dw2",
       "slug": "anthroexpo-2025",
       "name": "AnthroExpo",
       "url": "https://consurf.net/anthroexpo-2025",
+      "theme": "Rebel Paw",
+      "description": "AnthroExpo 2025 was themed \"Rebel Paw\", with RadWah, HOWL OUT, Keagan, TokensArcade and Betu as Guests of Honor. It had 1,450 attendees and raised $17,801 for Pivot OKC.",
       "address": "Embassy Suites, 2501 Conference Drive, Norman, OK 73069, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -192,7 +230,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": 1450,
       "fursuiterCount": null,
+      "paradeCount": 329,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 17801,
       "charityName": "Pivot OKC",
       "onlinePlatforms": [],
@@ -206,13 +247,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3g016sian07xvumdl9",
       "slug": "anthroexpo-2026",
       "name": "AnthroExpo",
       "url": "https://consurf.net/anthroexpo-2026",
+      "theme": "Corporate Takeover",
+      "description": "AnthroExpo 2026 was themed \"Corporate Takeover\", with Zray, Sox and Token as Guests of Honor. It had 1,867 attendees, its largest turnout so far, with 580 fursuiters in the parade, and raised $18,000 for Sisu Youth Services.",
       "address": "Embassy Suites, 2501 Conference Drive, Norman, OK 73069, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -222,7 +266,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": 1867,
       "fursuiterCount": 0,
+      "paradeCount": 580,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 18000,
       "charityName": "Sisu Youth Services",
       "onlinePlatforms": [],
@@ -234,13 +281,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmli5c53n000xlj01y18ao6fi",
       "slug": "anthroexpo-2027",
       "name": "AnthroExpo",
       "url": "https://consurf.net/anthroexpo-2027",
+      "theme": "Maskfurade",
+      "description": "AnthroExpo 2027 has been announced with the theme \"Maskfurade\" and Tatujapa as Guest of Honor.",
       "address": "Embassy Suites, 2501 Conference Drive, Norman, OK 73069, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -250,7 +300,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": "Sisu Youth Services",
       "onlinePlatforms": [],
@@ -304,6 +357,23 @@
           "amount": 300,
           "currency": "USD",
           "rateCutoff": "2027-03-31T00:00:00.000Z"
+        }
+      ],
+      "importantDates": [
+        {
+          "id": "cmuzjc2tp0001oz01aejxj5a8",
+          "description": "Early bird registration opens",
+          "datetime": "2026-10-16T11:00:00.000Z"
+        },
+        {
+          "id": "cmuwrv8h0003rny01u1r2o95u",
+          "description": "Early bird pricing ends.",
+          "datetime": "2026-11-30T11:00:00.000Z"
+        },
+        {
+          "id": "cmuwrvvaf003vny01v2cd6ypq",
+          "description": "Pre-registration closes",
+          "datetime": "2027-03-31T11:00:00.000Z"
         }
       ]
     }

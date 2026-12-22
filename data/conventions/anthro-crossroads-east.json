@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgj003riae03pto7qb2",
   "slug": "anthro-crossroads-east",
   "name": "Anthro Crossroads East",
@@ -22,6 +22,8 @@
       "slug": "anthro-crossroads-east-2018",
       "name": "Anthro Crossroads East",
       "url": "https://consurf.net/anthro-crossroads-east-2018",
+      "theme": "Furs Take Flight",
+      "description": "The first Anthro Crossroads East was held January 26 to 28, 2018, at the Hampton Inn and Suites, Crabtree Valley, in Raleigh, themed \"Furs Take Flight\". It had 295 attendees, including 63 fursuiters, and raised $6,200 for CLAWS, Inc. of Chapel Hill.",
       "address": "Hampton Inn & Suites Raleigh/Crabtree Valley, Raleigh, NC",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 295,
       "fursuiterCount": 63,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 6200,
       "charityName": "CLAWS, Inc.",
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2w00jqian00j76lirt",
       "slug": "anthro-crossroads-east-2019",
       "name": "Anthro Crossroads East",
       "url": "https://consurf.net/anthro-crossroads-east-2019",
+      "theme": "Welcome to Crossroads Cove",
+      "description": "Anthro Crossroads East 2019 took place January 18 to 20 at the Embassy Suites by Hilton Raleigh-Durham Research Triangle in Cary, North Carolina, themed \"Welcome to Crossroads Cove\". It had 282 attendees, including 92 fursuiters, and raised $3,360.70 for Second Chance Pet Adoptions of Raleigh.",
       "address": "Embassy Suites Raleigh-Durham Research Triangle, Cary, NC, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 282,
       "fursuiterCount": 92,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 3360.7,
       "charityName": "Second Chance Pet Adoptions of Raleigh",
       "onlinePlatforms": [],
@@ -63,7 +74,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

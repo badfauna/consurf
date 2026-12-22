@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmkj8k4yx0007p4017u15h6pc",
   "slug": "borneo-anthro-hub",
   "name": "Borneo Anthro Hub",
@@ -22,6 +22,8 @@
       "slug": "borneo-anthro-club-2026",
       "name": "Borneo Anthro Hub",
       "url": "https://consurf.net/borneo-anthro-club-2026",
+      "theme": "Adventure Below the Wind",
+      "description": "",
       "address": "Jalan Tun Razak, 88675 Kota Kinabalu, Sabah, Malaysia",
       "country": "MYS",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Asia/Kuching",
       "attendeeCount": 236,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 11460.76,
       "charityName": null,
       "onlinePlatforms": [],
@@ -46,13 +51,16 @@
           "isMain": true
         }
       ],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmveetljo001cp201arq8uqjg",
       "slug": "borneo-anthro-hub-2027",
       "name": "Borneo Anthro Hub",
       "url": "https://consurf.net/borneo-anthro-hub-2027",
+      "theme": "Tinyverse Garden",
+      "description": "",
       "address": "Jalan Tun Razak, 88675 Kota Kinabalu, Sabah, Malaysia",
       "country": "MYS",
       "category": "ON_SITE",
@@ -62,7 +70,10 @@
       "timezone": "Asia/Kuching",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -70,7 +81,8 @@
       "sources": [],
       "createdAt": "2026-10-18T22:41:24.565Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

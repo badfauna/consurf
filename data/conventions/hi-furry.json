@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmlk9qzl50004sa01f9fxtusq",
   "slug": "hi-furry",
   "name": "Hi-Furry",
@@ -22,6 +22,8 @@
       "slug": "hi-furry-2026",
       "name": "Hi-Furry",
       "url": "https://consurf.net/hi-furry-2026",
+      "theme": "Crimson Plume Pursues Light",
+      "description": "Chixiao Gems, Volcanic Ruins... Fragmented clues on ancient scrolls guide adventurers to chase the light. New adventures unfold post-“Ancient Realm Weaving Shadows”! Three factions revive with revamped interactive games, guild warehouse, and generous rewards.",
       "address": "Foshan, FS, China",
       "country": "CHN",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Asia/Shanghai",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,7 +44,8 @@
       "sources": [],
       "createdAt": "2026-02-13T02:32:44.605Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

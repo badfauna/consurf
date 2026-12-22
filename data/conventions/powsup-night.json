@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmpf8ytxl0001mk013te8g17v",
   "slug": "powsup-night",
   "name": "PowsUp! Night",
@@ -22,6 +22,8 @@
       "slug": "powsup-night-2025",
       "name": "PowsUp! Night",
       "url": "https://consurf.net/powsup-night-2025",
+      "theme": "2026",
+      "description": "",
       "address": "Via di Rebibbia, 18, 00156 Rome RM, Italy",
       "country": "ITA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/Rome",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-05-21T08:48:20.131Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmrviwtl1002glh01o8genl4u",
       "slug": "powsup-night-2026",
       "name": "PowsUp! Night",
       "url": "https://consurf.net/powsup-night-2026",
+      "theme": "2027 Eve",
+      "description": "Three days during which traffic jams in Rome won't be limited to the highway.",
       "address": "Via Arola, 53, 00166 Rome RM, Italy",
       "country": "ITA",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "Europe/Rome",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -81,6 +92,13 @@
           "amount": 35,
           "currency": "EUR",
           "rateCutoff": null
+        }
+      ],
+      "importantDates": [
+        {
+          "id": "cmrvixqyq002klh01y3hwhxrt",
+          "description": "Registration opens",
+          "datetime": "2026-09-27T14:00:00.000Z"
         }
       ]
     }

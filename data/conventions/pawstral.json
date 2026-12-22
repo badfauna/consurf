@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgq007yiae0yhz04pyc",
   "slug": "pawstral",
   "name": "Pawstral",
@@ -22,6 +22,8 @@
       "slug": "pawstral-2025",
       "name": "Pawstral",
       "url": "https://consurf.net/pawstral-2025",
+      "theme": "Invasión de Monstruos",
+      "description": "The first Pawstral was held August 29 to 31, 2025, at the Icon Hotel Santiago in Las Condes, themed \"Monster Invasion\", with artists BennyCartoonist and Peritian as Guests of Honor. It had 504 attendees and raised CLP 4,392,000, about US$4,765, for Fundación Esperanza Animal.",
       "address": "ICON Hotel Santiago, Avenida Alonso de Córdova 6050, 832 0000 Santiago, Chile",
       "country": "CHL",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Santiago",
       "attendeeCount": 504,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 4392,
       "charityName": "Fundación Esperanza Animal",
       "onlinePlatforms": [],
@@ -42,13 +47,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmlv4h9zs0012qj01zgcakjs1",
       "slug": "pawstral-2026",
       "name": "Pawstral",
       "url": "https://consurf.net/pawstral-2026",
+      "theme": "Furry Road",
+      "description": "Pawstral 2026 was held in August at the Icon Hotel Santiago, themed \"Furry Road\". YeenTrash and Herutastic, authors of I Think I Like You, and fursuit maker Cochayuyo of Cochayuyo Creations were Guests of Honor, and the charity was Fundación Sudamérica Diversa.",
       "address": "Hotel Le Méridien, Av. Alameda Libertador Bernardo O'Higgins 136, 6513491 Santiago de Chle, Santiago, Libertador General Bernardo O'Higgins, Chile",
       "country": "CHL",
       "category": "ON_SITE",
@@ -58,7 +66,10 @@
       "timezone": "America/Santiago",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": "Fundación Sudamérica Diversa",
       "onlinePlatforms": [],
@@ -95,7 +106,8 @@
           "currency": "CLP",
           "rateCutoff": null
         }
-      ]
+      ],
+      "importantDates": []
     }
   ]
 }

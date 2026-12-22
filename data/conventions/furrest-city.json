@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgn0066iae0m2we3o6k",
   "slug": "furrest-city",
   "name": "Furrest City",
@@ -22,6 +22,8 @@
       "slug": "furrest-city-2025",
       "name": "Furrest City",
       "url": "https://consurf.net/furrest-city-2025",
+      "theme": "DIY - Do it yourself!",
+      "description": "The first Furrest City was a one-day mini-con held September 13, 2025, at Case Western Reserve University's Sears think[box] in Cleveland, themed \"DIY - Do it yourself!\". There were no guests of honor, and 192 people attended.",
       "address": "Cleveland, OH, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 192,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmnl68fsu003nno01wcyjitfz",
       "slug": "furrest-city-2026",
       "name": "Furrest City",
       "url": "https://consurf.net/furrest-city-2026",
+      "theme": "2026",
+      "description": "Furrest City 2026 was held September 19 to 20 at the Cleveland State University Student Center, its first two-day convention, themed \"On Pawdway\". Programming expanded to include an interactive schedule, a dance competition and a game room. It had 591 attendees.",
       "address": "Cleveland State University Student Center, 2121 Euclid Avenue, Cleveland Ohio 44115, USA",
       "country": "USA",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 591,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -83,7 +94,8 @@
           "currency": "USD",
           "rateCutoff": null
         }
-      ]
+      ],
+      "importantDates": []
     }
   ]
 }

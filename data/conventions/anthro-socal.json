@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgl004siae00ne40koi",
   "slug": "anthro-socal",
   "name": "Anthro SoCal",
@@ -22,6 +22,8 @@
       "slug": "another-furry-con-2024",
       "name": "Another Furry Con",
       "url": "https://consurf.net/another-furry-con-2024",
+      "theme": "Fantasy Adventufurs",
+      "description": "",
       "address": "2000 East Convention Center Way, Ontario, CA 91764, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Los_Angeles",
       "attendeeCount": 3533,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 15208,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3f015jian0k136imo9",
       "slug": "another-furry-con-2025",
       "name": "Another Furry Con",
       "url": "https://consurf.net/another-furry-con-2025",
+      "theme": "Modern Stone Age Furry",
+      "description": "",
       "address": "2000 East Convention Center Way, Ontario, CA 91764, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "America/Los_Angeles",
       "attendeeCount": 5642,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 40000,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmllwpefm002wsa011e2g95rg",
       "slug": "anthro-socal-2026",
       "name": "Anthro SoCal",
       "url": "https://consurf.net/anthro-socal-2026",
+      "theme": "Beast Brawl: Primal Fury",
+      "description": "It's time!! Anthro SoCal 2026 will be happening September 18-20th at the Ontario Convention Center in Ontario, California! This year's theme is BEAST BRAWL: PRIMAL FURY. Ready for round 1?\r\n\r\nAnthro SoCal (ASC) was formerly known as Another Furry Con (AFC) and is operated by the same team/organization.",
       "address": "2000 East Convention Center Way, Ontario, CA 91764, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": "America/Los_Angeles",
       "attendeeCount": 7652,
       "fursuiterCount": 0,
+      "paradeCount": 1150,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 15031,
       "charityName": "Pomona Valley Pride",
       "onlinePlatforms": [],
@@ -91,7 +108,8 @@
       "sources": [],
       "createdAt": "2026-02-14T05:59:21.682Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

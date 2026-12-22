@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgq008iiae09fckwdvp",
   "slug": "stratosfur",
   "name": "StratosFur",
@@ -22,6 +22,8 @@
       "slug": "stratosfur-2021",
       "name": "StratosFur",
       "url": "https://consurf.net/stratosfur-2021",
+      "theme": "Blast Off",
+      "description": "StratosFur 2021, also called StratosFur Year 0, was held August 14 to 15 at the Hyatt Regency Houston International Airport Hotel, themed \"Blast Off\", with artist DeadBomb as Guest of Honor. It had 415 attendees and raised $1,000 for Give Us Paws.",
       "address": "Houston, TX, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": 415,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 1000,
       "charityName": "Give Us Paws",
       "onlinePlatforms": [],
@@ -41,13 +46,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3500tpian0h4snv7pl",
       "slug": "stratosfur-2022",
       "name": "StratosFur",
       "url": "https://consurf.net/stratosfur-2022",
+      "theme": "Cruisin’ the Milky Way",
+      "description": "StratosFur 2022 was held June 10 to 12 at the Hyatt Regency Houston International Airport Hotel, themed \"Cruisin' the Milky Way\" in a 1950s style, with artist Golden Druid as Guest of Honor. It had 798 attendees and raised $1,139.23 for Give Us Paws.",
       "address": "Houston, TX, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -57,7 +65,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": 798,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 1139.23,
       "charityName": "Give Us Paws",
       "onlinePlatforms": [],
@@ -67,13 +78,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3800x1ian0mq9ujp8v",
       "slug": "stratosfur-2023",
       "name": "StratosFur",
       "url": "https://consurf.net/stratosfur-2023",
+      "theme": "Pride In The Biosphere",
+      "description": "StratosFur 2023 was held June 16 to 18 at the Houston Marriott Westchase, themed \"Pride In The Biosphere\", with ChevelleNat and HiroCorgi as Guests of Honor. It had 1,001 attendees and raised $3,195 for Give Us Paws.",
       "address": "Houston Marriott Westchase, 2900 Briarpark Drive, Houston, TX 77042, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -83,7 +97,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": 1001,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 3195,
       "charityName": "Give Us Paws",
       "onlinePlatforms": [],
@@ -94,13 +111,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3b010hian0mhbri8lm",
       "slug": "stratosfur-2024",
       "name": "StratosFur",
       "url": "https://consurf.net/stratosfur-2024",
+      "theme": "Festival de Animales",
+      "description": "StratosFur 2024 was held May 31 to June 2 at the Houston Marriott Westchase, themed \"Festival de Animales\", with Glitzy Fox and Friends as Guests of Honor. It had 1,387 attendees, a 38.6 percent increase, and raised $16,344 for Give Us Paws and $739 for the Montrose Center.",
       "address": "Houston Marriott Westchase, 2900 Briarpark Drive, Houston, TX 77042, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -110,7 +130,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": 1387,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 16344,
       "charityName": "Give Us Paws, The Montrose Center",
       "onlinePlatforms": [],
@@ -121,13 +144,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3e0149ian02rzuw0e5",
       "slug": "stratosfur-2025",
       "name": "StratosFur",
       "url": "https://consurf.net/stratosfur-2025",
+      "theme": "All-Star League",
+      "description": "StratosFur 2025 was held June 6 to 8 at the Houston Marriott Westchase, themed \"All-Star League\". It had 1,697 attendees and supported Give Us Paws.",
       "address": "Houston Marriott Westchase, 2900 Briarpark Drive, Houston, TX 77042, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -137,7 +163,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": 1697,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": "Give Us Paws",
       "onlinePlatforms": [],
@@ -145,13 +174,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmllx74gg0034sa015mbtn5kw",
       "slug": "stratosfur-2026",
       "name": "StratosFur",
       "url": "https://consurf.net/stratosfur-2026",
+      "theme": "Unconventional Dungeon",
+      "description": "StratosFur 2026 was held August 27 to 30 at the Houston Marriott Westchase, themed \"Unconventional Dungeon\", with artist Zray as Guest of Honor and the group USS Zavala as a special guest. It had 2,065 attendees and raised $12,271.29 for Give Us Paws.",
       "address": "Houston Marriott Westchase, 2900 Briarpark Drive, Houston, TX 77042, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -161,7 +193,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": 2065,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 12271.29,
       "charityName": "Give Us Paws",
       "onlinePlatforms": [],
@@ -171,13 +206,16 @@
       "sources": [],
       "createdAt": "2026-02-14T06:13:08.560Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmuy8bgsh0049ny01i26q2s5v",
       "slug": "stratosfur-2027",
       "name": "StratosFur",
       "url": "https://consurf.net/stratosfur-2027",
+      "theme": "Cooking",
+      "description": "StratosFur 2027 is scheduled for June 18 to 20 at the Wyndham Houston near NRG Park, themed \"Cooking\".",
       "address": "Houston Marriott Westchase, 2900 Briarpark Dr, Houston, TX 77042, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -187,7 +225,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -202,7 +243,8 @@
           "isMain": true
         }
       ],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

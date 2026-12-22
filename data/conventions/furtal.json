@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmrvi3ybx0022lh016yr93wx9",
   "slug": "furtal",
   "name": "Furtal",
@@ -22,6 +22,8 @@
       "slug": "furtal-2024",
       "name": "Furtal",
       "url": "https://consurf.net/furtal-2024",
+      "theme": "Nasce uma lenda",
+      "description": "A edição de 2024 marcou um momento decisivo para o Furtal. Com o tema Nasce uma Lenda, o evento apresentou pela primeira vez uma narrativa central forte, guiando a experiência desde a ambientação até a forma como o público viveu o dia. Realizado no Parque do Cocó, o encontro trouxe um clima de aventura e descoberta, integrando natureza e imaginação.\r\n\r\nO conbook reforçou essa proposta ao transformar o evento em uma história ilustrada, tornando a vivência mais imersiva e criativa. As atividades e interações fortaleceram o senso de comunidade, enquanto a presença dos fursuiters ajudou a dar vida ao cenário e encantar participantes e visitantes.\r\n\r\nNasce uma Lenda representou o início de uma nova fase para o Furtal - um evento com identidade própria, narrativa e ambições maiores, que começavam ali a tomar forma.",
       "address": "Avenida Padre Antônio Tomás, Aldeota, Fortaleza - CE, 60192-015, Brazil",
       "country": "BRA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Fortaleza",
       "attendeeCount": 50,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-07-22T03:10:26.140Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmrvifin70028lh01u4vlc9v7",
       "slug": "furtal-2025",
       "name": "Furtal",
       "url": "https://consurf.net/furtal-2025",
+      "theme": "Noite de Luz",
+      "description": "A edição de 2025 marcou um novo capítulo para o Furtal. Com o tema Noite de Luz, o evento celebrou união, brilho e pertencimento, reforçando seu propósito de ser um espaço seguro, acolhedor e vibrante para furries do Ceará e de outras regiões.\r\n\r\nA ambientação e as atividades criaram uma experiência imersiva, elevando o nível de organização e mostrando a força da comunidade quando trabalha unida. Os fursuiters foram um dos grandes destaques, levando ainda mais vida, cor e alegria aos momentos compartilhados.",
       "address": "Avenida Padre Antônio Tomás, Aldeota, Fortaleza - CE, 60192-015, Brazil",
       "country": "BRA",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "America/Fortaleza",
       "attendeeCount": 75,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 6,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-07-22T03:15:41.731Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmrviikum002clh01nd18mghm",
       "slug": "furtal-2026",
       "name": "Furtal",
       "url": "https://consurf.net/furtal-2026",
+      "theme": "A Guerra dos Reinos",
+      "description": "Escolha um reino, complete quests e viva uma experiência medieval dentro do Furtal: A Guerra dos reinos",
       "address": "Espaço Caras, Avenida Doutor Silas Munguba 2257, Serrinha, Fortaleza - CE, 60741-010, Brazil",
       "country": "BRA",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": "America/Fortaleza",
       "attendeeCount": 91,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 6,
       "vendorCount": 5,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -87,13 +104,16 @@
       "sources": [],
       "createdAt": "2026-07-22T03:18:04.559Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmxe4ehjq0030lh01o9f075im",
       "slug": "furtal-2027",
       "name": "Furtal",
       "url": "https://consurf.net/furtal-2027",
+      "theme": "Arcana",
+      "description": "Entre estrelas, sinais e possibilidades, existem caminhos esperando para serem descobertos. \r\n\r\nAlgumas respostas podem estar escondidas onde menos esperamos, enquanto outras só serão reveladas quando tivermos coragem de agarrar o nosso futuro.\r\n\r\nE você, já vislumbrou o que o destino nos reserva?\r\n\r\nO próximo encontro está marcado e talvez você faça parte de algo muito maior do que imagina.",
       "address": "Espaço Caras, Avenida Doutor Silas Munguba 2257, Serrinha, Fortaleza - CE, 60741-010, Brazil",
       "country": "BRA",
       "category": "ON_SITE",
@@ -103,7 +123,10 @@
       "timezone": "America/Fortaleza",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -145,7 +168,8 @@
           "currency": "BRL",
           "rateCutoff": null
         }
-      ]
+      ],
+      "importantDates": []
     }
   ]
 }

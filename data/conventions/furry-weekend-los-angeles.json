@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgn006giae0abyvg449",
   "slug": "furry-weekend-los-angeles",
   "name": "Furry Weekend Los Angeles",
@@ -22,6 +22,8 @@
       "slug": "furry-weekend-los-angeles-2025",
       "name": "Furry Weekend Los Angeles",
       "url": "https://consurf.net/furry-weekend-los-angeles-2025",
+      "theme": null,
+      "description": null,
       "address": "Los Angeles, CA, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Los_Angeles",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,7 +44,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

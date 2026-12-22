@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgo0070iae03x9wcz8h",
   "slug": "indonesia-weekend-anthro-gathering",
   "name": "Indonesia Weekend Anthro Gathering",
@@ -22,6 +22,8 @@
       "slug": "indonesia-weekend-anthro-gathering-2023",
       "name": "Indonesia Weekend Anthro Gathering",
       "url": "https://consurf.net/indonesia-weekend-anthro-gathering-2023",
+      "theme": "Homecoming",
+      "description": "The first IWAG was held December 2, 2023, at the PIC Creative Space in South Jakarta, themed \"Homecoming\". It was almost a full-scale convention, with panels and talent performances but no guest of honor or dealers' den. It had 140 attendees, 9 volunteers and 55 fursuiters.",
       "address": "Ibis Styles Hotels Sunter, Sungai Bambu, North Jakarta 14330, JK, Indonesia",
       "country": "IDN",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Asia/Jakarta",
       "attendeeCount": 125,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3b010nian0ldndnshm",
       "slug": "indonesia-weekend-anthro-gathering-2024",
       "name": "Indonesia Weekend Anthro Gathering",
       "url": "https://consurf.net/indonesia-weekend-anthro-gathering-2024",
+      "theme": "Summer Furcation",
+      "description": "IWAG 2024 was held July 13 to 14 at the ibis Styles Jakarta Sunter, themed \"Summer Furcation\", with digital artist OatMegaPlus as Guest of Honor. It added a dealers' den and had 362 attendees, 29 volunteers and 105 fursuiters.",
       "address": "Ibis Styles Hotels Sunter, Sungai Bambu, North Jakarta 14330, JK, Indonesia",
       "country": "IDN",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "Asia/Jakarta",
       "attendeeCount": 362,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -65,13 +76,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3e014jian0gho4ham1",
       "slug": "indonesia-weekend-anthro-gathering-2025",
       "name": "Indonesia Weekend Anthro Gathering",
       "url": "https://consurf.net/indonesia-weekend-anthro-gathering-2025",
+      "theme": "Return of the Wild",
+      "description": "IWAG 2025 was held July 12 to 13 at the ibis Styles BSD City, themed \"Return of the Wild\", with anthro artist Kuttoyaki as Guest of Honor. It had 612 attendees, 35 volunteers and 171 fursuiters.",
       "address": "ibis Styles Serpong BSD City, Kabupaten Tangerang, Banten, Indonesia",
       "country": "IDN",
       "category": "ON_SITE",
@@ -81,7 +95,10 @@
       "timezone": "Asia/Jakarta",
       "attendeeCount": 612,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -91,13 +108,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3g017hian0cdsufibf",
       "slug": "indonesia-weekend-anthro-gathering-2026",
       "name": "Indonesia Weekend Anthro Gathering",
       "url": "https://consurf.net/indonesia-weekend-anthro-gathering-2026",
+      "theme": "Electric Dreams",
+      "description": "IWAG 2026 was held July 4 to 5 at the ibis Styles BSD City, themed \"Electric Dreams\", with artist Auveiss as Guest of Honor. It had 870 attendees, 40 volunteers and 272 fursuiters.",
       "address": "ibis Styles Serpong BSD City, Kabupaten Tangerang, Banten, Indonesia",
       "country": "IDN",
       "category": "ON_SITE",
@@ -107,7 +127,10 @@
       "timezone": "Asia/Jakarta",
       "attendeeCount": 820,
       "fursuiterCount": 200,
+      "paradeCount": 0,
+      "volunteerCount": 40,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -117,13 +140,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmwu41ues007pnc01vo2ozie4",
       "slug": "indonesia-weekend-anthro-gathering-2027",
       "name": "Indonesia Weekend Anthro Gathering",
       "url": "https://consurf.net/indonesia-weekend-anthro-gathering-2027",
+      "theme": "Fantastic Arcana",
+      "description": "Welcome to Primbonia, a city where practitioners channel the flow of Aether to create the small miracles that keep civilization's gears turning.\r\n\r\nThis year's theme is \"Fantastic Arcana,\" and IWAG has moved to a new venue: Hotel Ciputra Jakarta. Join us in July 2027 for a new adventure, where your story becomes an unforgettable part of the tale.",
       "address": "Hotel Ciputra Jakarta, Letjen S. Parman St, RT.11/RW.1, North Tanjung Duren, Grogol petamburan, West Jakarta City, Jakarta 11470, Indonesia",
       "country": "IDN",
       "category": "ON_SITE",
@@ -133,7 +159,10 @@
       "timezone": "Asia/Jakarta",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -174,7 +203,8 @@
           "currency": "IDR",
           "rateCutoff": null
         }
-      ]
+      ],
+      "importantDates": []
     }
   ]
 }

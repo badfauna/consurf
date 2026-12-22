@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgr0093iae0pwyixzwc",
   "slug": "zoniecon",
   "name": "ZonieCon",
@@ -22,6 +22,8 @@
       "slug": "zoniecon-2001",
       "name": "ZonieCon",
       "url": "https://consurf.net/zoniecon-2001",
+      "theme": null,
+      "description": "ZonieCon 2001, the last, was held in October at the Best Western Executive Inn in Tucson, in a limited partnership with the ConFurence Group.",
       "address": "Best Western Executive Inn, Tucson, AZ, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Phoenix",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2l006mian0042tysnd",
       "slug": "zoniecon-2011",
       "name": "ZonieCon",
       "url": "https://consurf.net/zoniecon-2011",
+      "theme": null,
+      "description": null,
       "address": "Sheraton Tucson Hotel and Suites, North Wyatt Drive, Tucson, AZ 85712, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "America/Phoenix",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,7 +74,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgq008diae00zkn8kqo",
   "slug": "silfur",
   "name": "SilFur",
@@ -22,6 +22,8 @@
       "slug": "silfur-2025",
       "name": "SilFur",
       "url": "https://consurf.net/silfur-2025",
+      "theme": null,
+      "description": null,
       "address": "Ibis Wrocław Centrum, Powstańców Śląskich 7b, 53-332 Wrocław, Poland",
       "country": "POL",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/Warsaw",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,7 +44,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

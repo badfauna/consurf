@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmqqtxnec0000lh01ajoms02c",
   "slug": "trashcan",
   "name": "TrashCån",
@@ -22,6 +22,8 @@
       "slug": "trashcan-2024",
       "name": "TrashCån",
       "url": "https://consurf.net/trashcan-2024",
+      "theme": "2024",
+      "description": "The first TrashCån, in 2024, was a private event at the Ferienhaus Itelfingen in Meierskappel, Switzerland, with 16 attendees, 7 of them fursuiters.",
       "address": "Ferienhaus Itelfingen, Itelfingen 3, 6344 Meierskappel",
       "country": "CHE",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/Zurich",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -46,13 +51,16 @@
           "currency": "CHF",
           "rateCutoff": null
         }
-      ]
+      ],
+      "importantDates": []
     },
     {
       "id": "cmqqv26bb0006lh01idf59kmq",
       "slug": "trashcan-2025",
       "name": "TrashCån",
       "url": "https://consurf.net/trashcan-2025",
+      "theme": "2025",
+      "description": "TrashCån 2025 was held July 31 to August 3 at the Stettli Resort in Churwalden, Switzerland, with furry artist Kerpė as Guest of Honor, who created the conbook cover. It had 59 attendees, 24 of them fursuiters.",
       "address": "Stettli 23, 7075 Churwalden, Switzerland",
       "country": "CHE",
       "category": "ON_SITE",
@@ -62,7 +70,10 @@
       "timezone": "Europe/Zurich",
       "attendeeCount": 59,
       "fursuiterCount": 24,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -91,13 +102,16 @@
           "currency": "CHF",
           "rateCutoff": null
         }
-      ]
+      ],
+      "importantDates": []
     },
     {
       "id": "cmqqtzh060002lh01d1vfv3a7",
       "slug": "trashcan-2026",
       "name": "TrashCån",
       "url": "https://consurf.net/trashcan-2026",
+      "theme": "2026",
+      "description": "We are looking forward to welcoming you to the third edition of TrashCån!\r\n\r\nWe are a small convention taking place at Stettli resort, a beautiful location in the Grison Alps in Eastern Switzerland. You can find more about our location on our venue page.\r\n\r\nSmall doesn’t mean uneventful! We try our best to provide you with a variety of different events; feel free to check out last year’s schedule to get an idea of what kind of events you can expect at TrashCån!",
       "address": "Stettli 23, 7075 Churwalden, Switzerland",
       "country": "CHE",
       "category": "ON_SITE",
@@ -107,7 +121,10 @@
       "timezone": "Europe/Zurich",
       "attendeeCount": 50,
       "fursuiterCount": 27,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -134,13 +151,16 @@
           "currency": "CHF",
           "rateCutoff": null
         }
-      ]
+      ],
+      "importantDates": []
     },
     {
       "id": "cmuk6gvnw003yp601xzpde67w",
       "slug": "trashcan-2027",
       "name": "TrashCån",
       "url": "https://consurf.net/trashcan-2027",
+      "theme": "2027",
+      "description": "We are looking forward to welcoming you to the fourth edition of TrashCån!\r\n\r\nWe are a small convention taking place at Stettli resort, a beautiful location in the Grison Alps in Eastern Switzerland.",
       "address": "Stettli 23, 7075 Churwalden, Switzerland",
       "country": "CHE",
       "category": "ON_SITE",
@@ -150,7 +170,10 @@
       "timezone": "Europe/Zurich",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -176,6 +199,13 @@
           "amount": 695,
           "currency": "CHF",
           "rateCutoff": null
+        }
+      ],
+      "importantDates": [
+        {
+          "id": "cmwjf9mki000cqg01o782rpq3",
+          "description": "Registration opens",
+          "datetime": "2026-12-01T20:00:00.000Z"
         }
       ]
     }

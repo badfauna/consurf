@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgh002hiae0my59r88f",
   "slug": "furvana",
   "name": "Furvana",
@@ -22,6 +22,8 @@
       "slug": "furvana-2019",
       "name": "Furvana",
       "url": "https://consurf.net/furvana-2019",
+      "theme": "Ocean Shores",
+      "description": "The first Furvana was held September 27 to 29, 2019, at the Ocean Shores Convention Center, themed \"Ocean Shores\" after its host city. Alkali Bismuth, Xander the Blue, Mary E. Lowd and Moss Fox were Guests of Honor. It had 452 attendees and raised $3,142 for charity.",
       "address": "Ocean Shores Convention Center, 120 West Chance A la Mer Northwest, Ocean Shores, WA 98569, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Los_Angeles",
       "attendeeCount": 452,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 3142,
       "charityName": null,
       "onlinePlatforms": [],
@@ -44,13 +49,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3100p9ian0z6jyuu8h",
       "slug": "furvana-2020",
       "name": "Furvana",
       "url": "https://consurf.net/furvana-2020",
+      "theme": "Furvana Takes the Internet\t",
+      "description": null,
       "address": "Ocean Shores Convention Center, 120 West Chance A la Mer Northwest, Ocean Shores, WA 98569, United States of America",
       "country": "USA",
       "category": "MOVED_ONLINE",
@@ -60,7 +68,10 @@
       "timezone": "America/Los_Angeles",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 10030.32,
       "charityName": null,
       "onlinePlatforms": [],
@@ -68,13 +79,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3300rpian05paygspb",
       "slug": "furvana-2021",
       "name": "Furvana",
       "url": "https://consurf.net/furvana-2021",
+      "theme": "Starry Nights",
+      "description": "Furvana 2021 was themed \"Starry Night\", the theme planned for 2020, with Meep, Ian Madison Keller and DJ Recca as Guests of Honor. It had 574 attendees and raised $4,000 for charity.",
       "address": "Ocean Shores Convention Center, 120 West Chance A la Mer Northwest, Ocean Shores, WA 98569, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -84,7 +98,10 @@
       "timezone": "America/Los_Angeles",
       "attendeeCount": 574,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 4000,
       "charityName": null,
       "onlinePlatforms": [],
@@ -96,13 +113,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3900y5ian0914tqbpp",
       "slug": "furvana-2023",
       "name": "Furvana",
       "url": "https://consurf.net/furvana-2023",
+      "theme": "Ocean Escape",
+      "description": "Furvana 2023 was themed \"Furvana Vice\", with Ash Coyote, Kirisis, Meep and Soren as Guests of Honor. It had 1,084 attendees and raised $5,261 for charity.",
       "address": "Ocean Shores Convention Center, 120 West Chance A la Mer Northwest, Ocean Shores, WA 98569, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -112,7 +132,10 @@
       "timezone": "America/Los_Angeles",
       "attendeeCount": 1084,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 5261,
       "charityName": null,
       "onlinePlatforms": [],
@@ -125,13 +148,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3f015cian0h25y760o",
       "slug": "furvana-2025",
       "name": "Furvana",
       "url": "https://consurf.net/furvana-2025",
+      "theme": "The High Seas!",
+      "description": "Furvana 2025 was themed \"Furvana on the High Seas\", with ShawnTheGirl and Al Song as Guests of Honor. It had about 1,200 attendees and raised $16,500 for charity.",
       "address": "Ocean Shores Convention Center, 120 West Chance A la Mer Northwest, Ocean Shores, WA, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -141,7 +167,10 @@
       "timezone": "America/Los_Angeles",
       "attendeeCount": 1200,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 16500,
       "charityName": null,
       "onlinePlatforms": [],
@@ -152,7 +181,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

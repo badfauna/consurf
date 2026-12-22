@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgp007viae0gw3sye2l",
   "slug": "pawercon",
   "name": "Pawercon",
@@ -22,6 +22,8 @@
       "slug": "pawercon-2024",
       "name": "Pawercon",
       "url": "https://consurf.net/pawercon-2024",
+      "theme": "Pawercon 2024: A Space Opera",
+      "description": "The first Pawercon was held May 17 to 19, 2024, at the Hotel Sevilla Palace, themed \"A Space Opera\". It had 471 attendees.",
       "address": "Sevilla Palace, Avenida Paseo de la Reforma 107, 06030 Mexico City, Mexico",
       "country": "MEX",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Mexico_City",
       "attendeeCount": 471,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3e0141ian0hc3abhh3",
       "slug": "pawercon-2025",
       "name": "Pawercon",
       "url": "https://consurf.net/pawercon-2025",
+      "theme": "Back 2 School",
+      "description": "Pawercon 2025 was scheduled for May 16 to 18 at the Hotel Sevilla Palace, themed \"Back 2 School\".",
       "address": "Sevilla Palace, Avenida Paseo de la Reforma 107, 06030 Mexico City, Mexico",
       "country": "MEX",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "America/Mexico_City",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 50000,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmwigsw18000do901ao0zw8rp",
       "slug": "pawercon-2027",
       "name": "PawerCon",
       "url": "https://consurf.net/pawercon-2027",
+      "theme": "Nahuallan",
+      "description": "",
       "address": "Expo Reforma, Avenida Morelos 67, Roma, Juárez, Cuauhtémoc, 06600 Mexico City, Mexico",
       "country": "MEX",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": "America/Mexico_City",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -90,7 +107,8 @@
       ],
       "createdAt": "2026-11-15T23:27:37.772Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

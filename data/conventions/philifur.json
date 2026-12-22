@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgq007ziae094mpifvw",
   "slug": "philifur",
   "name": "PhiliFur",
@@ -22,6 +22,8 @@
       "slug": "philifur-2022",
       "name": "PhiliFUR",
       "url": "https://consurf.net/philifur-2022",
+      "theme": "The Cyberspace",
+      "description": "The first PhiliFUR, \"The Cyberspace\", was held September 24, 2022, at the Elements at Eton Centris in Quezon City, themed around a cyber-future, with Prism the Protogen and NattosBeans as Guests of Honor. It had 256 attendees.",
       "address": "The Elements at Centris, Quezon City, Philippines",
       "country": "PHL",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Asia/Manila",
       "attendeeCount": 256,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -42,13 +47,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3900ygian0dvqeiya9",
       "slug": "philifur-2023",
       "name": "PhiliFUR",
       "url": "https://consurf.net/philifur-2023",
+      "theme": "Tails and Fables",
+      "description": "PhiliFUR 2023, \"Tails and Fables\", was held September 23 at the Elements at Eton Centris, with a medieval theme and Sseltzer and RodgeyKun as Guests of Honor. It had about 350 attendees.",
       "address": "The Elements at Centris, Quezon City, Philippines",
       "country": "PHL",
       "category": "ON_SITE",
@@ -58,7 +66,10 @@
       "timezone": "Asia/Manila",
       "attendeeCount": 350,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -69,13 +80,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3b011hian0v28uly5q",
       "slug": "philifur-2024",
       "name": "PhiliFUR",
       "url": "https://consurf.net/philifur-2024",
+      "theme": "Nostalgia Saga",
+      "description": "PhiliFUR 2024, \"Nostalgia Saga\", was held August 31 to September 1 at the Elements at Eton Centris, with a 2000s nostalgia theme and Dael Macro as Guest of Honor.",
       "address": "The Elements at Centris, Quezon City, Philippines",
       "country": "PHL",
       "category": "ON_SITE",
@@ -85,7 +99,10 @@
       "timezone": "Asia/Manila",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -95,13 +112,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmleft4p8001plx012k8xk580",
       "slug": "philifur-2026",
       "name": "PhiliFur",
       "url": "https://consurf.net/philifur-2026",
+      "theme": "2026",
+      "description": "PhiliFUR 2026 is to be held at UP Diliman Ang Bahay ng Alumni, Quezon City Philippines, a convention center at the University of the Philippines Diliman campus on June 6, 2026",
       "address": "University of the Philippines Diliman, 4th District, Quezon City, Metro Manila, Philippines",
       "country": "PHL",
       "category": "ON_SITE",
@@ -111,7 +131,10 @@
       "timezone": "Asia/Manila",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -119,7 +142,8 @@
       "sources": [],
       "createdAt": "2026-02-09T00:31:58.989Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

@@ -17,7 +17,7 @@
       "format": "uri"
     },
     "schemaVersion": {
-      "const": 3
+      "const": 4
     },
     "generatedAt": {
       "type": "string",

@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmqo44fhh00kqlh017bl13k5o",
   "slug": "fhp",
   "name": "Fursuit Halloween Prague",
@@ -22,6 +22,8 @@
       "slug": "fhp-2026",
       "name": "Fursuit Halloween Prague",
       "url": "https://consurf.net/fhp-2026",
+      "theme": "Nevermore Academy",
+      "description": "",
       "address": "Hotel Belvedere, Milady Horákové 479/19, 170 00 Prague, Czechia",
       "country": "CZE",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/Prague",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,7 +44,14 @@
       "sources": [],
       "createdAt": "2026-06-21T19:19:38.925Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": [
+        {
+          "id": "cmqo69wvn00kylh01wzr549qa",
+          "description": "Registration Opens",
+          "datetime": "2026-06-26T20:00:00.000Z"
+        }
+      ]
     }
   ]
 }

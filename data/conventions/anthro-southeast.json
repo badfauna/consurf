@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgk0049iae0m8zdub6z",
   "slug": "anthro-southeast",
   "name": "Anthro SouthEast",
@@ -22,6 +22,8 @@
       "slug": "anthro-southeast-2018",
       "name": "Anthro SouthEast",
       "url": "https://consurf.net/anthro-southeast-2018",
+      "theme": null,
+      "description": "The first Anthro SouthEast was held October 11 to 14, 2018, at the Marriott Downtown Hotel in Chattanooga. It had 605 attendees and raised $3,650 for the Pet Placement Center.",
       "address": "Chattanooga Marriott Downtown, Chattanooga, TN",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": 605,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 3650,
       "charityName": "Pet Placement Center",
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2z00m9ian09ajwumo5",
       "slug": "anthro-southeast-2019",
       "name": "Anthro SouthEast",
       "url": "https://consurf.net/anthro-southeast-2019",
+      "theme": "The Worlds Within",
+      "description": "Anthro SouthEast 2019 was held October 25 to 27 at the Chattanoogan Hotel with the theme \"The Worlds Within\" and Skulldog as Guest of Honor. It had 1,004 attendees and raised about $5,000 for the Pet Placement Center.",
       "address": "The Chattanoogan, 1201 Broad Street, Chattanooga, TN 37402, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 1004,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 5000,
       "charityName": "Pet Placement Center",
       "onlinePlatforms": [],
@@ -65,13 +76,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3200pvian0yb1huiqa",
       "slug": "anthro-southeast-2020",
       "name": "Anthro SouthEast",
       "url": "https://consurf.net/anthro-southeast-2020",
+      "theme": null,
+      "description": null,
       "address": "Chattanooga, TN, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -81,7 +95,10 @@
       "timezone": "America/New_York",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -89,13 +106,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3400s5ian0l8nq744l",
       "slug": "anthro-southeast-2021",
       "name": "Anthro SouthEast",
       "url": "https://consurf.net/anthro-southeast-2021",
+      "theme": null,
+      "description": null,
       "address": "Chattanooga, TN, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -105,7 +125,10 @@
       "timezone": "America/New_York",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -113,7 +136,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

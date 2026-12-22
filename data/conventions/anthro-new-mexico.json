@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmhnx8rat0002ia947hcess15",
   "slug": "anthro-new-mexico",
   "name": "Anthro New Mexico",
@@ -22,6 +22,8 @@
       "slug": "anthro-new-mexico-2026",
       "name": "Anthro New Mexico",
       "url": "https://consurf.net/anthro-new-mexico-2026",
+      "theme": "Haunted Mansion",
+      "description": "ANM is a New Mexico's Furry convention located In Albuquerque. This year's theme is Haunted Mansion and is bringing in BGN, JayJay and the writer Kyell Gold.",
       "address": "Crowne Plaza Hotel, 1901 University Blvd NE, Albuquerque, NM, 87102 USA",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Denver",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 3100,
       "charityName": "Wild Spirit Wolf Sanctuary",
       "onlinePlatforms": [],
@@ -50,7 +55,8 @@
           "isMain": true
         }
       ],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

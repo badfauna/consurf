@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgm005liae0dw1sznxz",
   "slug": "emerald-s-fur-summit",
   "name": "Emerald's Fur Summit",
@@ -22,6 +22,8 @@
       "slug": "emerald-fur-con-2017",
       "name": "Emerald Fur Con",
       "url": "https://consurf.net/emerald-fur-con-2017",
+      "theme": null,
+      "description": null,
       "address": "Homewood Suites By Hilton Pensacola Arpt Cordova Mall Area, Pensacola, FL, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": 126,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2w00itian0qhbbbr5j",
       "slug": "emerald-s-fur-summit-2018",
       "name": "Emerald's Fur Summit",
       "url": "https://consurf.net/emerald-s-fur-summit-2018",
+      "theme": "EFS Season 1: It's his birthday. He'll con if he wants to",
+      "description": "Emerald's Fur Summit 2018, \"Season 1\", was held September 21 to 23 at the Homewood Suites in Pensacola, with the theme \"EFS Season 1: It's his birthday. He'll con if he wants to.\". Stormi the Folf was Guest of Honor, and 235 people attended.",
       "address": "Homewood Suites By Hilton Pensacola Arpt Cordova Mall Area, Pensacola, FL, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": 235,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -65,13 +76,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2z00n2ian0cwxkhgsn",
       "slug": "emerald-s-fur-summit-2020",
       "name": "Emerald's Fur Summit",
       "url": "https://consurf.net/emerald-s-fur-summit-2020",
+      "theme": null,
+      "description": null,
       "address": "Homewood Suites By Hilton Pensacola Arpt Cordova Mall Area, Pensacola, FL, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -81,7 +95,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -89,7 +106,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgn0065iae0cul1j023",
   "slug": "furpile",
   "name": "Furpile",
@@ -22,6 +22,8 @@
       "slug": "furpile-2024",
       "name": "Furpile",
       "url": "https://consurf.net/furpile-2024",
+      "theme": "2024",
+      "description": "",
       "address": "Boutique Hotel's III Łódź, Łódź, Poland",
       "country": "POL",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": null,
       "attendeeCount": 250,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": "Stowarzyszenie Otwarte Klatki; Stowarzyszenie OwO",
       "onlinePlatforms": [],
@@ -41,13 +46,16 @@
       ],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3e013zian01z88lv8c",
       "slug": "furpile-2025",
       "name": "Furpile",
       "url": "https://consurf.net/furpile-2025",
+      "theme": "Lost in Time",
+      "description": "",
       "address": "Boutique Hotel's III Łódź, Łódź, Poland",
       "country": "POL",
       "category": "ON_SITE",
@@ -57,7 +65,10 @@
       "timezone": null,
       "attendeeCount": 300,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": "Stowarzyszenie Przyjaciół Bezpańskich Zwierząt \"Cichy Kąt\" w Tarnowskich Górach ; Stowarzyszenie OwO",
       "onlinePlatforms": [],
@@ -67,13 +78,16 @@
       ],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmoa06v0h000pkp01odll1qyu",
       "slug": "furpile-2026",
       "name": "Furpile",
       "url": "https://consurf.net/furpile-2026",
+      "theme": "Lochy i Korposzczury",
+      "description": "",
       "address": "Metropol Hotel Katowice, Bytkowska 1a, 40-148 Katowice, Poland",
       "country": "POL",
       "category": "ON_SITE",
@@ -83,7 +97,10 @@
       "timezone": "Europe/Warsaw",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": "Stowarzyszenie Przyjaciół Bezpańskich Zwierząt \"Cichy Kąt\" w Tarnowskich Górach",
       "onlinePlatforms": [],
@@ -123,6 +140,53 @@
           "currency": "PLN",
           "rateCutoff": null
         }
+      ],
+      "importantDates": [
+        {
+          "id": "cmoa08whp0015kp01uyd1xbc9",
+          "description": "Registration opens",
+          "datetime": "2026-01-05T18:00:00.000Z"
+        },
+        {
+          "id": "cmoa09ykh0019kp01to5jdix4",
+          "description": "Rooms booking opens",
+          "datetime": "2026-01-11T18:00:00.000Z"
+        },
+        {
+          "id": "cmoa0asd7001dkp01duv92nlt",
+          "description": "Rooms payment deadline",
+          "datetime": "2026-01-25T22:59:00.000Z"
+        },
+        {
+          "id": "cmoa0brmu001hkp017qochyma",
+          "description": "Deadline for Dealer's Den applications",
+          "datetime": "2026-02-28T22:59:00.000Z"
+        },
+        {
+          "id": "cmoa0c7vj001lkp01abls0yie",
+          "description": "Deadline for DJ applications",
+          "datetime": "2026-03-08T22:59:00.000Z"
+        },
+        {
+          "id": "cmoa0fwfk0027kp017377pz18",
+          "description": "Disabling the option to change images on badges",
+          "datetime": "2026-03-29T21:59:00.000Z"
+        },
+        {
+          "id": "cmoa0gfc2002bkp0129s9m5l6",
+          "description": "Guaranteed contents of the accreditation package (T-shirts, freebies, etc.)",
+          "datetime": "2026-03-29T21:59:00.000Z"
+        },
+        {
+          "id": "cmoa0hv10002fkp014newrti1",
+          "description": "Submission deadline for helpers/speakers with guaranteed benefits",
+          "datetime": "2026-03-29T21:59:00.000Z"
+        },
+        {
+          "id": "cmoa0ink8002jkp01mg1ptvq8",
+          "description": "End of sale in the online shop",
+          "datetime": "2026-04-01T21:59:00.000Z"
+        }
       ]
     },
     {
@@ -130,6 +194,8 @@
       "slug": "furpile-2026-09",
       "name": "Furpile VR",
       "url": "https://consurf.net/furpile-2026-09",
+      "theme": "Błąd Systemu",
+      "description": "W trakcie, gdy większość pracowników korporacji Furpile (Sp. z u. n. u.) wraz z zarządem szukają drogi powrotnej do właściwego punktu na osi czasu, nieświadomy całego zajścia dział VR pracuje w pocie czoła nad projektem nowego urządzenia pozwalającego na tzw. pełne zanurzenie - przeniesienie świadomości w całości do świata wirtualnego. Niestety podczas ostatnich testów napotkali BŁĄD SYSTEMU - przycisk powrotu przestał działać. Teraz pracownicy uwięzieni w stworzonym przez siebie świecie przeżywają swoje własne przygody, debugując system i próbując wrócić do rzeczywistości.",
       "address": "Instacja grupowa w VRChat",
       "country": "POL",
       "category": "MOVED_ONLINE",
@@ -139,7 +205,10 @@
       "timezone": null,
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -149,13 +218,16 @@
       ],
       "createdAt": "2026-11-28T19:03:39.143Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmx0rxqvz001ijl01izucy1wv",
       "slug": "furpile-2027",
       "name": "Furpile",
       "url": "https://consurf.net/furpile-2027",
+      "theme": "Korpowojna",
+      "description": "Po pokonaniu Game Mastera i zdobyciu księgi zaklęć udało się otworzyć portal. Zaklęcie zadziałało, jednak zamiast w 2027 wylądowaliśmy w roku 2077 w samym środku wojny z korporacją RuraMoze. W związku z tym otwieramy rekrutację na nowych pracowników chętnych pomóc nam w walce. Oferujemy szeroki zakres benefitów obejmujący najwyższej jakości wszczepy.",
       "address": "Metropol Hotel Katowice, Bytkowska 1a, 40-148 Katowice, Poland",
       "country": "POL",
       "category": "ON_SITE",
@@ -165,7 +237,10 @@
       "timezone": "Europe/Warsaw",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -175,7 +250,8 @@
       ],
       "createdAt": "2026-11-28T18:59:11.327Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

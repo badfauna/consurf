@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmrfjm1um003clh0181zs71pj",
   "slug": "paws-and-praries",
   "name": "Paws & Prairies",
@@ -22,6 +22,8 @@
       "slug": "paws-and-praries-2027",
       "name": " Paws & Prairies",
       "url": "https://consurf.net/paws-and-praries-2027",
+      "theme": "2027",
+      "description": "Paws & Prairies 2027 is scheduled for April 30 to May 2 at the Marriott Kansas City Overland Park, themed \"Expedition\".",
       "address": "Marriott Kansas City Overland Park, 10800 Metcalf Avenue, Overland Park, KS 66210, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -64,7 +69,8 @@
           "currency": "USD",
           "rateCutoff": null
         }
-      ]
+      ],
+      "importantDates": []
     }
   ]
 }

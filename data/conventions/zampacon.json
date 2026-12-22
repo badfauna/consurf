@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmq9lqm7f002olh014h91vd0n",
   "slug": "zampacon",
   "name": "Zampacon",
@@ -22,6 +22,8 @@
       "slug": "zampacon-2012",
       "name": "Zampacon",
       "url": "https://consurf.net/zampacon-2012",
+      "theme": "'12",
+      "description": "December 29, 2012 to January 1, 2013 ",
       "address": "Via Viadagola, 5, 40127 Bologna BO, Italy",
       "country": "ITA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/Rome",
       "attendeeCount": 31,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-06-11T14:44:38.257Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmq9m3z63002ulh010rv9b5rk",
       "slug": "zampacon-2013",
       "name": "Zampacon",
       "url": "https://consurf.net/zampacon-2013",
+      "theme": "'13",
+      "description": "Zampacon '13 was held September 4 to 8 at the Maria Gabriella Hotel in Rimini, permanently extending the event from four to five days.",
       "address": "Viale Imperia, 21, 47924 Rimini RN, Italy",
       "country": "ITA",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "Europe/Rome",
       "attendeeCount": 39,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-06-11T14:48:03.532Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmq9m5jnr002ylh01hxfh4w6m",
       "slug": "zampacon-2014",
       "name": "Zampacon",
       "url": "https://consurf.net/zampacon-2014",
+      "theme": "Murrs Attacks!",
+      "description": "Zampacon '14: Murrs Attacks! was held September 3 to 7 at the Morri Oceania hotel in Bellaria-Igea Marina. It had 56 registered attendees from Italy, Greece, the USA and Slovenia.",
       "address": "Via Ragusa, 20/-, Bellaria-Igea Marina, 47814 Bellaria – Igea Marina RN, Italy",
       "country": "ITA",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": "Europe/Rome",
       "attendeeCount": 54,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -87,13 +104,16 @@
       "sources": [],
       "createdAt": "2026-06-11T14:49:16.743Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmq9m7xh6003ilh01s90siqlh",
       "slug": "zampacon-2015",
       "name": "Zampacon",
       "url": "https://consurf.net/zampacon-2015",
+      "theme": "Fur Ro Dah!",
+      "description": "Zampacon '15: Fur Ro Dah! was held September 2 to 6 at the Morri Oceania hotel in Bellaria-Igea Marina, with 58 registered attendees, the convention's peak.",
       "address": "Via Ragusa, 20/-, Bellaria-Igea Marina, 47814 Bellaria – Igea Marina RN, Italy",
       "country": "ITA",
       "category": "ON_SITE",
@@ -103,7 +123,10 @@
       "timezone": "Europe/Rome",
       "attendeeCount": 68,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -111,13 +134,16 @@
       "sources": [],
       "createdAt": "2026-06-11T14:51:07.963Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmq9ma9m9003ylh01edr4vstl",
       "slug": "zampacon-2016",
       "name": "Zampacon",
       "url": "https://consurf.net/zampacon-2016",
+      "theme": "Purring Twenties",
+      "description": "Zampacon '16 was held September 2 to 6 at the Morri Oceania hotel, themed \"Purring Twenties\".",
       "address": "Via Ragusa, 20/-, Bellaria-Igea Marina, 47814 Bellaria – Igea Marina RN, Italy",
       "country": "ITA",
       "category": "ON_SITE",
@@ -127,7 +153,10 @@
       "timezone": "Europe/Rome",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -135,7 +164,8 @@
       "sources": [],
       "createdAt": "2026-06-11T14:52:57.009Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

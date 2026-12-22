@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgo006siae07jpgz42h",
   "slug": "genderverse-furcon",
   "name": "Genderverse FurCon",
@@ -22,6 +22,8 @@
       "slug": "genderverse-furcon-2025",
       "name": "Genderverse FurCon",
       "url": "https://consurf.net/genderverse-furcon-2025",
+      "theme": "2025",
+      "description": "",
       "address": "655 Dixon Road, Mississauga, ON L4V 1N1, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Toronto",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -82,7 +87,8 @@
           "currency": "CAD",
           "rateCutoff": "2025-08-29T00:00:00.000Z"
         }
-      ]
+      ],
+      "importantDates": []
     }
   ]
 }

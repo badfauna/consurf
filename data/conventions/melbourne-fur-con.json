@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgp007aiae0qr1mt0tj",
   "slug": "melbourne-fur-con",
   "name": "Melbourne Furry Convention",
@@ -22,6 +22,8 @@
       "slug": "melbourne-fur-con-2019",
       "name": "Melbourne Fur Con",
       "url": "https://consurf.net/melbourne-fur-con-2019",
+      "theme": "Unity",
+      "description": "The first Melbourne Fur Con was held February 23 to 24, 2019, at the Carlton Scout Hall, themed \"Unity\". It had about 120 attendees and raised almost $2,000 for the Dingo Discovery Sanctuary and the 1st Carlton Scouts.",
       "address": "Carlton Scout Hall, 12-18 Shakespeare Street, Carlton North VIC 3054, Australia",
       "country": "AUS",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Australia/Melbourne",
       "attendeeCount": 120,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 2000,
       "charityName": "Dingo Discovery Sanctuary, 1st Carlton Scouts",
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2z00ncian0b184odnh",
       "slug": "melbourne-fur-con-2020",
       "name": "Melbourne Fur Con",
       "url": "https://consurf.net/melbourne-fur-con-2020",
+      "theme": "70's Retro Sci-Fi",
+      "description": "Melbourne Fur Con 2020 was scheduled for February 21 to 23 at the ibis Melbourne Hotel and Apartments, themed \"70's Retro Sci-Fi\".",
       "address": "Vision Apartments, Elizabeth Street, Melbourne VIC 3000, Australia",
       "country": "AUS",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "Australia/Melbourne",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3700w5ian0sn7rsvi1",
       "slug": "melbourne-fur-con-2023",
       "name": "Melbourne Fur Con",
       "url": "https://consurf.net/melbourne-fur-con-2023",
+      "theme": "Furtale: a world of fantasy, whimsy and magic!",
+      "description": "Melbourne Fur Con 2023 was held February 24 to 26 at the Jasper Hotel, themed \"Furtale: a world of fantasy, whimsy and magic\". It had 280 attendees.",
       "address": "Jasper Hotel, 489 Elizabeth Street, Melbourne VIC 3000, Australia",
       "country": "AUS",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": "Australia/Melbourne",
       "attendeeCount": 280,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -87,13 +104,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3a00zoian0703z6mr2",
       "slug": "melbourne-furry-convention-2024",
       "name": "Melbourne Furry Convention",
       "url": "https://consurf.net/melbourne-furry-convention-2024",
+      "theme": "Cyberchase",
+      "description": null,
       "address": "Novotel Melbourne Preston, 215 Bell Street, Preston VIC 3072, Australia",
       "country": "AUS",
       "category": "ON_SITE",
@@ -103,7 +123,10 @@
       "timezone": "Australia/Melbourne",
       "attendeeCount": 464,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -111,13 +134,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3d0136ian0zx4xwfm2",
       "slug": "melbourne-furry-convention-2025",
       "name": "Melbourne Furry Convention",
       "url": "https://consurf.net/melbourne-furry-convention-2025",
+      "theme": "Old London Town",
+      "description": "",
       "address": "Novotel Melbourne Preston, 215 Bell Street, Preston VIC 3072, Australia",
       "country": "AUS",
       "category": "ON_SITE",
@@ -127,7 +153,10 @@
       "timezone": "Australia/Melbourne",
       "attendeeCount": 856,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 12832,
       "charityName": null,
       "onlinePlatforms": [],
@@ -135,13 +164,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmkt7ceks0022qg01alxs51o3",
       "slug": "melbourne-fur-con-2026",
       "name": "Melbourne Furry Convention",
       "url": "https://consurf.net/melbourne-fur-con-2026",
+      "theme": "Tropical Tails",
+      "description": "Melbourne Fur Con 2026 was held February 20 to 22 at the Novotel in Preston, themed \"Tropical Tails\". It had 1,314 attendees.",
       "address": "Novotel Melbourne Preston, 215 Bell Street, Preston VIC 3072, Australia",
       "country": "AUS",
       "category": "ON_SITE",
@@ -151,7 +183,10 @@
       "timezone": "Australia/Melbourne",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 18075,
       "charityName": null,
       "onlinePlatforms": [],
@@ -166,13 +201,16 @@
           "isMain": true
         }
       ],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmsi59pvb003kp601uhda1o5g",
       "slug": "melbourne-fur-con-2027",
       "name": "Melbourne Furry Convention",
       "url": "https://consurf.net/melbourne-fur-con-2027",
+      "theme": "Realms Below",
+      "description": "",
       "address": "Novotel Melbourne Preston, 215 Bell Street, Preston VIC 3072, Australia",
       "country": "AUS",
       "category": "ON_SITE",
@@ -182,7 +220,10 @@
       "timezone": "Australia/Melbourne",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -190,7 +231,8 @@
       "sources": [],
       "createdAt": "2026-08-06T23:25:58.200Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

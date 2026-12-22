@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmho7h46p000hia94c2v3bb2z",
   "slug": "rbw",
   "name": "Rather Brilliant Weekend",
@@ -22,6 +22,8 @@
       "slug": "rbw-2006",
       "name": "Rather Brilliant Weekend",
       "url": "https://consurf.net/rbw-2006",
+      "theme": null,
+      "description": "RBW began as Red, Blue & White, a boat party held December 3, 2006, organized by Rapido after the Londonfurs Christmas meet. The boat sailed along the River Thames and sold out all 85 tickets, with a live performance by 2 The Ranting Gryphon.",
       "address": "Thames River Boat Pier, Northumberland Place, Richmond upon Thames, TW10 6TS, United Kingdom",
       "country": "GBR",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/London",
       "attendeeCount": 85,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3s01krian0qfra5iue",
       "slug": "rbw-2007",
       "name": "Rather Brilliant Weekend",
       "url": "https://consurf.net/rbw-2007",
+      "theme": "Furs in Black",
+      "description": "RBW 2007 was held December 1 to 2, themed \"Furs in Black\", at the Calico bar in the City of London, with the traditional boat party on the Thames on Saturday evening. It had 242 attendees and raised £1,331.23 for the Mammal Trust UK.",
       "address": "Thames River Boat Pier, Northumberland Place, Richmond upon Thames, TW10 6TS, United Kingdom",
       "country": "GBR",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "Europe/London",
       "attendeeCount": 242,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": "Mammal Trust UK - £1331.23",
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3s01ksian015zb0lw9",
       "slug": "rbw-2008",
       "name": "Rather Brilliant Weekend",
       "url": "https://consurf.net/rbw-2008",
+      "theme": "The Masters of Alchemy",
+      "description": "RBW 2008 was held November 27 to 30 at the Royal National Hotel in Russell Square, London, themed \"The Masters of Alchemy\", its first year as a self-contained convention. It had a record 290 attendees and raised about £1,100 for the Wildfowl and Wetlands Trust.",
       "address": "Russell Square, Bloomsbury, Camden, London, ENG, United Kingdom",
       "country": "GBR",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": "Europe/London",
       "attendeeCount": 290,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": "Wildfowl and Wetlands Trust",
       "onlinePlatforms": [],
@@ -91,13 +108,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3s01ktian0yztdro8g",
       "slug": "rbw-2009",
       "name": "Rather Brilliant Weekend",
       "url": "https://consurf.net/rbw-2009",
+      "theme": "Good Vibrations",
+      "description": "RBW 2009 was held October 30 to November 1 in London's Docklands, themed \"Good Vibrations\", with 33 events over three days and the year's name Rather Brilliant Weekend. Atalon, Fatkraken, KaputOtter and Sketchkat were specially invited attendees. It had 226 attendees and raised £1,868.45 for the UK Wolf Conservation Trust.",
       "address": "Canary Wharf, London, ENG, United Kingdom",
       "country": "GBR",
       "category": "ON_SITE",
@@ -107,7 +127,10 @@
       "timezone": "Europe/London",
       "attendeeCount": 226,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 1868.45,
       "charityName": "UK Wolf Conservation Trust",
       "onlinePlatforms": [],
@@ -115,13 +138,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3s01kuian0b1fsuilj",
       "slug": "rbw-2010",
       "name": "Rather Brilliant Weekend",
       "url": "https://consurf.net/rbw-2010",
+      "theme": "Space Cowboys",
+      "description": "RBW 2010, the fourth, was held November 5 to 7 at the Britannia International Hotel in Canary Wharf, London, themed \"Space Cowboys\". It had 216 attendees and raised £6,396.90 for Sled Dog Welfare.",
       "address": "Canary Wharf, London, ENG, United Kingdom",
       "country": "GBR",
       "category": "ON_SITE",
@@ -131,7 +157,10 @@
       "timezone": "Europe/London",
       "attendeeCount": 216,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 6396.9,
       "charityName": "Sled Dog Welfare",
       "onlinePlatforms": [],
@@ -139,7 +168,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgr008riae00rar926z",
   "slug": "tropicon",
   "name": "Tropicon",
@@ -22,6 +22,8 @@
       "slug": "tropicon-2006",
       "name": "Tropicon",
       "url": "https://consurf.net/tropicon-2006",
+      "theme": null,
+      "description": "The first Tropicon was held July 14 to 16, 2006, with 16 guests.",
       "address": "Entenwall, Berlin, Germany",
       "country": "DEU",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/Berlin",
       "attendeeCount": 16,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2i0039ian0ypgx2noe",
       "slug": "tropicon-2007",
       "name": "Tropicon",
       "url": "https://consurf.net/tropicon-2007",
+      "theme": null,
+      "description": "Tropicon 2007 was held July 27 to 29, with 18 guests.",
       "address": "Entenwall, Berlin, Germany",
       "country": "DEU",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "Europe/Berlin",
       "attendeeCount": 18,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2j003vian08wy5rih5",
       "slug": "tropicon-2008",
       "name": "Tropicon",
       "url": "https://consurf.net/tropicon-2008",
+      "theme": null,
+      "description": "Tropicon 2008 was held July 18 to 20, with 18 guests, and introduced the Tropical Fursuit Games.",
       "address": "Entenwall, Berlin, Germany",
       "country": "DEU",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": "Europe/Berlin",
       "attendeeCount": 18,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -87,13 +104,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2j004lian04kmqmi82",
       "slug": "tropicon-2009",
       "name": "Tropicon",
       "url": "https://consurf.net/tropicon-2009",
+      "theme": null,
+      "description": "Tropicon 2009 was held July 3 to 5, with 25 guests, and a party was held in the communal tent.",
       "address": "Entenwall, Berlin, Germany",
       "country": "DEU",
       "category": "ON_SITE",
@@ -103,7 +123,10 @@
       "timezone": "Europe/Berlin",
       "attendeeCount": 25,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -111,13 +134,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2k005fian03f3fu6ky",
       "slug": "tropicon-2010",
       "name": "Tropicon",
       "url": "https://consurf.net/tropicon-2010",
+      "theme": null,
+      "description": null,
       "address": "Entenwall, Berlin, Germany",
       "country": "DEU",
       "category": "ON_SITE",
@@ -127,7 +153,10 @@
       "timezone": "Europe/Berlin",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -135,7 +164,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

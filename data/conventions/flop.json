@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmlv7ykef002fqj014top53ze",
   "slug": "flop",
   "name": "Furry Legends of Paradise",
@@ -22,6 +22,8 @@
       "slug": "flop-2026",
       "name": "Furry Legends of Paradise",
       "url": "https://consurf.net/flop-2026",
+      "theme": "2026",
+      "description": "The Furry Legends of Paradise, or FLoP, is a furry social event that takes place multiple times a year, hosted by the furries of Las Vegas. Unlike most other furry conventions, we don't usually offer panels or host events in big grand ballrooms. We buy out smaller hotels and focus on bringing furries together in fun locations. If that's just hanging out by the pool, or exploring a new part of our state, FLoP is all about creating moments with furries, with no money needed to join in. We've found out that buying out an entire small hotel is cheaper than renting out a bar or nightclub, and it's way more fun than just a typical park meet! To get to know us, and our culture, let us share with your our core values:",
       "address": "2755 Kyle Canyon Road, Mount Charleston, NV 89124, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Los_Angeles",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -46,7 +51,8 @@
           "isMain": true
         }
       ],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

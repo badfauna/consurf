@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgm005giae0jrrss75z",
   "slug": "condition",
   "name": "Condition",
@@ -22,6 +22,8 @@
       "slug": "condition-2010",
       "name": "Condition",
       "url": "https://consurf.net/condition-2010",
+      "theme": "Zero Hour: Dropping the Bomb!",
+      "description": "Condition: Zero Hour was held August 6 to 8, 2010, at the Four Points by Sheraton in London, Ontario, themed \"Dropping the Bomb!\" after the Doomsday Clock. Conceived as a mini-con and expanded to a full convention, it had 233 attendees, with 32 in the fursuit parade. Camp Feral! chairman Potoroo, artist Roxikat and builder Kamber Lane were guests of honour.",
       "address": "Four Points Sheraton London, Wellington Road, London, ON N6E 1M8, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Toronto",
       "attendeeCount": 233,
       "fursuiterCount": null,
+      "paradeCount": 32,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 2192,
       "charityName": "Salthaven Wildlife Rehabilitation and Education Centre",
       "onlinePlatforms": [],
@@ -43,13 +48,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3s01kgian0yjrkaay4",
       "slug": "condition-2011",
       "name": "Condition",
       "url": "https://consurf.net/condition-2011",
+      "theme": "Red: The People's Furry Con",
+      "description": "Condition: Red was held July 22 to 24, 2011, at the Four Points by Sheraton in London, subtitled \"The People's Furry Con\" in a nod to Soviet Russia. It had 251 attendees, with 47 in the fursuit parade, and a new anime track was well received. Fursuit builder Sophie Cabra and artists Strype and Cooper Perian were guests of honour.",
       "address": "Four Points Sheraton London, Wellington Road, London, ON N6E 1M8, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -59,7 +67,10 @@
       "timezone": "America/Toronto",
       "attendeeCount": 251,
       "fursuiterCount": null,
+      "paradeCount": 47,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 10586,
       "charityName": "Salthaven Wildlife Rehabilitation and Education Centre",
       "onlinePlatforms": [],
@@ -71,13 +82,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2m007dian0yrl1zgi3",
       "slug": "condition-2012",
       "name": "Condition",
       "url": "https://consurf.net/condition-2012",
+      "theme": "Blue: And all that Jazz",
+      "description": "Condition: Blue, the third Condition, was held July 27 to 29, 2012, at the Four Points by Sheraton in London. Amber Williams, author of Dan and Mab's Furry Adventures, and Mary Minch, artist and author of Mice, were guests of honour.",
       "address": "Four Points Sheraton London, Wellington Road, London, ON N6E 1M8, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -87,7 +101,10 @@
       "timezone": "America/Toronto",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 10085,
       "charityName": "Salthaven Wildlife Rehabilitation and Education Centre",
       "onlinePlatforms": [],
@@ -98,13 +115,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3s01khian0vj2mvyke",
       "slug": "condition-2013",
       "name": "Condition",
       "url": "https://consurf.net/condition-2013",
+      "theme": "Wasteland",
+      "description": "Condition: Wasteland was held August 2 to 4, 2013, at the Four Points by Sheraton in London, with 278 attendees. Artist Eevachu was guest of honour, joined by Caltroplay, and the convention raised $5,800 for the Salthaven Wildlife Rehabilitation and Education Centre.",
       "address": "Four Points Sheraton London, Wellington Road, London, ON N6E 1M8, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -114,7 +134,10 @@
       "timezone": "America/Toronto",
       "attendeeCount": 278,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 5800,
       "charityName": "Salthaven Wildlife Rehabilitation and Education Centre",
       "onlinePlatforms": [],
@@ -125,13 +148,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3s01kiian0n4sk3pq2",
       "slug": "condition-2014",
       "name": "Condition",
       "url": "https://consurf.net/condition-2014",
+      "theme": "Condition vs The Monsters",
+      "description": "Condition vs The Monsters, the fifth and final Condition, was held August 1 to 3, 2014, at the Four Points by Sheraton in London, with Sigil and Dixie von Fur as guests of honour.",
       "address": "Four Points Sheraton London, Wellington Road, London, ON N6E 1M8, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -141,7 +167,10 @@
       "timezone": "America/Toronto",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -152,7 +181,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

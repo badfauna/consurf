@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmn4rwx9q005yti01j43027pr",
   "slug": "lethfuridge-mini-con",
   "name": "LethFURidge Mini-Con",
@@ -22,6 +22,8 @@
       "slug": "lethfuridge-mini-con-2026",
       "name": "LethFURidge Mini-Con",
       "url": "https://consurf.net/lethfuridge-mini-con-2026",
+      "theme": "2026",
+      "description": "",
       "address": "McNally Community Center, Lethbridge, AB, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Edmonton",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-03-24T15:33:06.912Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmwmx35sq002snw0140iwbydm",
       "slug": "lethfuridge-mini-con-2027",
       "name": "LethFURidge Mini-Con",
       "url": "https://consurf.net/lethfuridge-mini-con-2027",
+      "theme": "Cypurrpunk",
+      "description": "LethFURidge is back and now with a Cyberpunk, or better: Cypurrpunk twist. The Albertan event now welcome registrants to get their tickets.",
       "address": "McNally Community Center, Lethbridge, AB, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "America/Edmonton",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -102,7 +113,8 @@
           "currency": "CAD",
           "rateCutoff": null
         }
-      ]
+      ],
+      "importantDates": []
     }
   ]
 }

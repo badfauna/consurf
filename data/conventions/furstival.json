@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmxi8x5lx005clh01k61ropks",
   "slug": "furstival",
   "name": "Furstival",
@@ -22,6 +22,8 @@
       "slug": "furstival-2027",
       "name": "Furstival",
       "url": "https://consurf.net/furstival-2027",
+      "theme": "Party Like Animals",
+      "description": "",
       "address": "De Broeierd, Hengelosestraat 725, 7521 PA Enschede, Netherlands",
       "country": "NLD",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/Amsterdam",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -66,6 +71,13 @@
           "amount": 638,
           "currency": "EUR",
           "rateCutoff": null
+        }
+      ],
+      "importantDates": [
+        {
+          "id": "cmxi9mnzv0060lh010uxy2c61",
+          "description": "Registration Opens",
+          "datetime": "2026-12-11T18:00:00.000Z"
         }
       ]
     }

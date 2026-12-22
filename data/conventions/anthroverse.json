@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmtaq4dzc0012p601fnghnaex",
   "slug": "anthroverse",
   "name": "Anthroverse",
@@ -22,6 +22,8 @@
       "slug": "anthroverse-2027",
       "name": "Anthroverse",
       "url": "https://consurf.net/anthroverse-2027",
+      "theme": "Inaugural Launch",
+      "description": "Anthroverse is a 501(c)(3) nonprofit organization that brings people together in celebration of the pursuits of exploration, soulful creativity, and self-expression, fueling our mission to support animal welfare on planet Earth.\r\n\r\nWe’re launching a brand-new furry sci-fi convention in Miamisburg, Ohio, located about fifteen minutes southwest of Dayton.",
       "address": "Best Western Plus Miamisburg-Dayton Suites, 300 Prestige Pl, Miamisburg, OH 45342, USA",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -125,6 +130,18 @@
           "amount": 400,
           "currency": "USD",
           "rateCutoff": "2026-10-15T00:00:00.000Z"
+        }
+      ],
+      "importantDates": [
+        {
+          "id": "cmtaqd067002gp601irxvi9ew",
+          "description": "Early Bird Price Ends",
+          "datetime": "2026-10-15T23:59:00.000Z"
+        },
+        {
+          "id": "cmtaqdcji002kp601hmtzkm5i",
+          "description": "Prereg Prices End",
+          "datetime": "2027-01-15T23:59:00.000Z"
         }
       ]
     }

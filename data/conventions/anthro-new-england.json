@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgj003ziae0welqtjno",
   "slug": "anthro-new-england",
   "name": "Anthro New England",
@@ -22,6 +22,8 @@
       "slug": "anthro-new-england-2015",
       "name": "Anthro New England",
       "url": "https://consurf.net/anthro-new-england-2015",
+      "theme": "The American Revolution: Boston Strong!",
+      "description": "ANE 2015 was the first iteration of the convention, run by a team of local Bostonians to bring a furry convention to the Boston metro area. The theme for this year was 'The American Revolution: Boston Strong!', a revolutionary-war theme.",
       "address": "Hyatt Regency Boston / Cambridge, 575 Memorial Drive, Cambridge, MA 02139, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 757,
       "fursuiterCount": 0,
+      "paradeCount": 165,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 10000,
       "charityName": "Massachusetts Vest-A-Dog",
       "onlinePlatforms": [],
@@ -49,13 +54,16 @@
           "isMain": true
         }
       ],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2q00ccian07snccqg1",
       "slug": "anthro-new-england-2016",
       "name": "Anthro New England",
       "url": "https://consurf.net/anthro-new-england-2016",
+      "theme": "Sportsball!",
+      "description": "Anthro New England 2016 was held January 21 to 24 at the Hyatt Regency Cambridge under the theme \"Sportsball!\". Artists Kittiara and Jennifer Rodriguez (Pac Rat) were Guests of Honor. The convention had 965 attendees and raised $11,000 for Massachusetts Vest-A-Dog.",
       "address": "Hyatt Regency Boston / Cambridge, 575 Memorial Drive, Cambridge, MA 02139, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -65,7 +73,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 965,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 11000,
       "charityName": "Massachusetts Vest-A-Dog",
       "onlinePlatforms": [],
@@ -83,13 +94,16 @@
           "isMain": true
         }
       ],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2s00edian0rrxz6q6m",
       "slug": "anthro-new-england-2017",
       "name": "Anthro New England",
       "url": "https://consurf.net/anthro-new-england-2017",
+      "theme": "For Science!",
+      "description": "Anthro New England 2017 took place January 19 to 22 at the Hyatt Regency Cambridge, themed \"For Science!\", with WinterSnoWolf and Riley as Guests of Honor. It welcomed 1,384 attendees from 41 states and 7 countries and raised $15,000 for Massachusetts Vest-A-Dog.",
       "address": "Hyatt Regency Boston / Cambridge, 575 Memorial Drive, Cambridge, MA 02139, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -99,7 +113,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 1384,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 15000,
       "charityName": "Massachusetts Vest-A-Dog",
       "onlinePlatforms": [],
@@ -117,13 +134,16 @@
           "isMain": true
         }
       ],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2u00h2ian01pl9oc91",
       "slug": "anthro-new-england-2018",
       "name": "Anthro New England",
       "url": "https://consurf.net/anthro-new-england-2018",
+      "theme": "To The Sea!",
+      "description": "Anthro New England 2018 moved to the Boston Park Plaza and was held February 23 to 25 with the theme \"To The Sea!\". Rabbit Valley Comics and NowAndLater were Guests of Honor. The convention had 2,050 attendees and raised $21,000 for Massachusetts Vest-A-Dog.",
       "address": "Hilton Boston Park Plaza, 50 Park Plaza, Boston, MA 02116, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -133,7 +153,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 2050,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 21000,
       "charityName": "Massachusetts Vest-A-Dog",
       "onlinePlatforms": [],
@@ -151,13 +174,16 @@
           "isMain": true
         }
       ],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2x00jsian0k3k0g7dx",
       "slug": "anthro-new-england-2019",
       "name": "Anthro New England",
       "url": "https://consurf.net/anthro-new-england-2019",
+      "theme": "Attack of the Were-Con!",
+      "description": "Anthro New England 2019 was held February 22 to 24 at the Boston Park Plaza under the theme \"Attack of the Were-con!\". Meesh and Enro the Mutt were Guests of Honor. It drew 2,251 attendees and raised $22,500 for Massachusetts Vest-A-Dog.",
       "address": "Hilton Boston Park Plaza, 50 Park Plaza, Boston, MA 02116, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -167,7 +193,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 2251,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 22500,
       "charityName": "Massachusetts Vest-A-Dog",
       "onlinePlatforms": [],
@@ -185,13 +214,16 @@
           "isMain": true
         }
       ],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2z00naian0m6st8kzx",
       "slug": "anthro-new-england-2020",
       "name": "Anthro New England",
       "url": "https://consurf.net/anthro-new-england-2020",
+      "theme": "The Roaring Twenties!",
+      "description": "Anthro New England 2020 took place February 20 to 23 at the Boston Park Plaza, themed \"The Roaring Twenties!\", with artists BooBun and Pulex as Guests of Honor. Attendance was 2,570, and $25,700 was raised and split between NEADS World Class Service Dogs and the Massachusetts ALS Society.",
       "address": "Hilton Boston Park Plaza, 50 Park Plaza, Boston, MA 02116, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -201,7 +233,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 2570,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 25700,
       "charityName": "NEADS World Class Service Dogs, Massachusetts ALS Society",
       "onlinePlatforms": [],
@@ -219,13 +254,16 @@
           "isMain": true
         }
       ],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3200qfian04f2s1szs",
       "slug": "anthro-new-england-2021",
       "name": "Anthro New England",
       "url": "https://consurf.net/anthro-new-england-2021",
+      "theme": "ANE: Online!",
+      "description": "ANE 2021 was cancelled and replaced with an online event due to the COVID-19 Pandemic. Online events were held during the scheduled dates via a Minecraft recreation of the Boston Back Bay area and the Boston Park Plaza hotel by convention staff. ",
       "address": "Online Event",
       "country": "USA",
       "category": "MOVED_ONLINE",
@@ -235,7 +273,10 @@
       "timezone": "America/New_York",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -243,13 +284,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3400sxian081i9vofh",
       "slug": "anthro-new-england-2022",
       "name": "Anthro New England",
       "url": "https://consurf.net/anthro-new-england-2022",
+      "theme": "Back To The 90's!",
+      "description": "Anthro New England returned in person February 17 to 20, 2022, at the Boston Park Plaza, with the 1990s theme \"Back to the 90's!\" carried over from 2021. Guests of Honor were the creators of the comic Circles (Steve Domanski, Andrew French and Scott Fabianek) and artist NightlineZ, with Chise as special guest. The convention drew 2,353 attendees, including 494 fursuiters in the parade, and raised $27,000 for NEADS World Class Service Dogs and Youth on Fire.",
       "address": "Hilton Boston Park Plaza, 50 Park Plaza, Boston, MA 02116, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -259,7 +303,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 2530,
       "fursuiterCount": 0,
+      "paradeCount": 494,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 27500,
       "charityName": "NEADS World Class Service Dogs, Youth on Fire",
       "onlinePlatforms": [],
@@ -280,13 +327,16 @@
           "isMain": true
         }
       ],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3700vyian08va6ht8g",
       "slug": "anthro-new-england-2023",
       "name": "Anthro New England",
       "url": "https://consurf.net/anthro-new-england-2023",
+      "theme": "TRAINS!",
+      "description": "Anthro New England 2023 moved to the Westin Boston Seaport Hotel and was held January 20 to 22 with the theme \"Trains!\". Braeburned, Tanya Song and Hearthfox were Guests of Honor. The convention had 3,548 attendees and raised about $21,000 for NEADS World Class Service Dogs and Youth on Fire.",
       "address": "Boston, MA, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -296,7 +346,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 3548,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 21000,
       "charityName": "NEADS World Class Service Dogs, Youth on Fire",
       "onlinePlatforms": [],
@@ -315,13 +368,16 @@
           "isMain": true
         }
       ],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3a00zfian0tx2aov5i",
       "slug": "anthro-new-england-2024",
       "name": "Anthro New England",
       "url": "https://consurf.net/anthro-new-england-2024",
+      "theme": "It’s A Nor’Eastah!",
+      "description": "Anthro New England 2024 was held January 18 to 21 at the Westin Boston Seaport Hotel, themed \"It's a Nor'Eastah!\" after New England's stormy winters. DJ Woozie, HOWLOUT and Declan Mouse were Guests of Honor. Attendance grew by over a thousand for the second year running, to 4,482, and about $30,000 was raised for Youth on Fire and WINGS Wildlife.",
       "address": "The Westin Boston Seaport District, Boston, MA, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -331,7 +387,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 4482,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 30000,
       "charityName": "Youth on Fire, WINGS Wildlife",
       "onlinePlatforms": [],
@@ -362,13 +421,16 @@
           "isMain": false
         }
       ],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3d012xian06hxuno0h",
       "slug": "anthro-new-england-2025",
       "name": "Anthro New England",
       "url": "https://consurf.net/anthro-new-england-2025",
+      "theme": "A Staggering Case!",
+      "description": "Anthro New England 2025 took place January 16 to 19 at the Westin Boston Seaport Hotel under the theme \"A Staggering Case!\". The year's story followed the mascot Copley the deer, with an alternate reality game whose clues traced Copley's visits to other conventions. Jaystor, NONSTOPPUP and GODBIRDART were Guests of Honor. The convention had 5,761 attendees and raised about $40,000 for Queer Scouts and WINGS Wildlife.",
       "address": "The Westin Boston Seaport District, Boston, MA, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -378,7 +440,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 5761,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 40000,
       "charityName": "Queer Scouts, WINGS Wildlife",
       "onlinePlatforms": [],
@@ -409,13 +474,16 @@
           "isMain": false
         }
       ],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3g016pian0o1yaaj9v",
       "slug": "anthro-new-england-2026",
       "name": "Anthro New England",
       "url": "https://consurf.net/anthro-new-england-2026",
+      "theme": "It's a Western!",
+      "description": "Howdy, partners! Saddle up for Anthro New England 2026, where we’re moseyin’ on over to the Wild West! Dust off your boots and polish your spurs, and prepare to mingle with fellow furries as we embrace the spirit of the American frontier right here in Boston!",
       "address": "The Westin Boston Seaport District, Boston, MA, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -425,7 +493,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 7284,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 50000,
       "charityName": "Queer Scouts, WINGS Wildlife",
       "onlinePlatforms": [],
@@ -468,13 +539,16 @@
           "isMain": false
         }
       ],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmkofudbx0005mu015ur9lnie",
       "slug": "anthro-new-england-2027",
       "name": "Anthro New England",
       "url": "https://consurf.net/anthro-new-england-2027",
+      "theme": "Sleepytime!",
+      "description": "Hey friends, you ready to get cozy? The stars are out, but your adventure is just beginning… Join us next year, here in Boston, for the cozy, dream-filled adventures of Anthro New England 2027: Sleepytime! \r\n\r\nHosted at both the Westin Boston Seaport District & Omni Boston at the Seaport hotels!",
       "address": "The Westin Boston Seaport District, 425 Summer St, Boston, MA 02210, United States",
       "country": "USA",
       "category": "ON_SITE",
@@ -484,7 +558,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": "Queer Scouts, Connecticut Draft Horse Rescue",
       "onlinePlatforms": [],
@@ -569,6 +646,18 @@
           "amount": 245,
           "currency": "USD",
           "rateCutoff": "2026-08-31T00:00:00.000Z"
+        }
+      ],
+      "importantDates": [
+        {
+          "id": "cmsbfqqge001hp601zk1w2euu",
+          "description": "Registration Opens",
+          "datetime": "2026-08-01T16:00:00.000Z"
+        },
+        {
+          "id": "cmsbfr42m001lp6017fzr8epb",
+          "description": "Main Hotel Block Opens",
+          "datetime": "2026-08-22T12:00:00.000Z"
         }
       ]
     }

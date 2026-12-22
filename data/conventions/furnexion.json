@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgn0063iae04w4svvf9",
   "slug": "furnexion",
   "name": "Furnexion",
@@ -22,6 +22,8 @@
       "slug": "furnexion-2022",
       "name": "Furnexion",
       "url": "https://consurf.net/furnexion-2022",
+      "theme": null,
+      "description": "The first Furnexion was held March 18 to 20, 2022, in Monterrey. Ettevy (PawiePaws) was Guest of Honor, joined by national artists including Gab Shiba, Magolobo, Noirekat and Rachel Natty. The convention raised MX$7,835 for Corazones Incondicionales.",
       "address": "Archivo Histórico de Nuevo León, 64800 Monterrey, NLE, Mexico",
       "country": "MEX",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Monterrey",
       "attendeeCount": 81,
       "fursuiterCount": 37,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 7835,
       "charityName": "Corazones Incondicionales",
       "onlinePlatforms": [],
@@ -41,7 +46,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgg001qiae0xzqiero7",
   "slug": "galactic-camp",
   "name": "Galactic Camp",
@@ -22,6 +22,8 @@
       "slug": "galactic-camp-2018",
       "name": "Space Camp Party",
       "url": "https://consurf.net/galactic-camp-2018",
+      "theme": null,
+      "description": "Space Camp Party, the first event, was held March 10, 2018, at the Faction Brewing brewery in Alameda, with music by Neon Bunny, Pepe Mapache, Phoxwit, Lycan Leopard and DJ EAR. It had 535 attendees.",
       "address": "Faction Brewing, 2501 Monarch Street, Alameda, CA 94501, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Los_Angeles",
       "attendeeCount": 535,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3j01agian07tyd25j2",
       "slug": "galactic-camp-2019",
       "name": "Galactic Camp",
       "url": "https://consurf.net/galactic-camp-2019",
+      "theme": null,
+      "description": "Galactic Camp 2019 was held February 23 aboard the USS Hornet in Alameda, with 742 attendees, a dealers' den and a fursuit photoshoot, and music.",
       "address": "Alameda, CA, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "America/Los_Angeles",
       "attendeeCount": 742,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3e0144ian0t4swe7dt",
       "slug": "galactic-camp-2025",
       "name": "Galactic Camp",
       "url": "https://consurf.net/galactic-camp-2025",
+      "theme": null,
+      "description": "Galactic Camp 2025 was held May 24 to 26 aboard the USS Hornet after a break since 2019, with a fully licensed furry-run bar and a blacklight chill room in the ship's bow. It had 1,021 attendees.",
       "address": "Alameda, CA, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": "America/Los_Angeles",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -87,13 +104,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3j01ahian0sh8mm9wj",
       "slug": "galactic-camp-2026",
       "name": "Galactic Camp",
       "url": "https://consurf.net/galactic-camp-2026",
+      "theme": "2026",
+      "description": "Galactic Camp 2026 was held in Alameda with 607 attendees and raised $25,000 for the Aircraft Carrier Hornet Foundation.",
       "address": "Alameda, CA, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -103,7 +123,10 @@
       "timezone": "America/Los_Angeles",
       "attendeeCount": 607,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 25000,
       "charityName": "Aircraft Carrier Hornet Foundation",
       "onlinePlatforms": [],
@@ -111,7 +134,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

@@ -1,14 +1,14 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/index.schema.json",
-  "schemaVersion": 3,
-  "generatedAt": "2026-12-21T16:45:46.315Z",
+  "schemaVersion": 4,
+  "generatedAt": "2026-12-22T17:38:23.069Z",
   "conventions": [
     {
       "id": "cmnwk0g800049mc011x2mi3in",
       "slug": "2dance",
       "name": "2Dance",
       "path": "data/conventions/2dance.json",
-      "sha256": "723c350f1f3e32d3e0a7a8f9da218141a6f7663c1a0b6636516f1b2ac622d099",
+      "sha256": "394453c0db88fb1e9b71328e32d6515365a1b3aa6f4dcf2d3672cd9f204c635d",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -16,7 +16,7 @@
       "slug": "abando",
       "name": "Abando",
       "path": "data/conventions/abando.json",
-      "sha256": "45a621bf0e36e885d4302348df963707266fb6e4a35d710ea5280a986f9201eb",
+      "sha256": "bf9fdfc115bcbd4c6077d3f36f8b13f3f0c975e81834a0143ea7ee738c8aadc4",
       "lastModified": "2026-11-05T05:25:59.660Z"
     },
     {
@@ -24,7 +24,7 @@
       "slug": "aberacon",
       "name": "Aberacon",
       "path": "data/conventions/aberacon.json",
-      "sha256": "a6bc3708dde1a04a7389c54c83ada9ea3ce604143b6e6f9fe4ed1f29e1e796aa",
+      "sha256": "e340a20340d16fb77a6c6a996048ff42e118dddc96ce4cf36e8cb88a8d75c988",
       "lastModified": "2026-11-01T17:15:17.069Z"
     },
     {
@@ -32,7 +32,7 @@
       "slug": "adelaide-anthros",
       "name": "Adelaide Anthros",
       "path": "data/conventions/adelaide-anthros.json",
-      "sha256": "e3ef0e8122803815927211a9290e6081d2953ffc263ce9d5c50115c6249e5445",
+      "sha256": "48821b9c55fa8011f3bd5d0ed44a972b754207a3d6649160c9bae489979eaf6b",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -40,7 +40,7 @@
       "slug": "ainmhicon",
       "name": "Ainmhícon",
       "path": "data/conventions/ainmhicon.json",
-      "sha256": "fa804dc8b1392775fa5383709303022c09c535c96db70c294e32c9cfbafa6ae6",
+      "sha256": "79cecca878f2ada09e8eccc08b78707609ca770c68aed7e56921888a3dae5aef",
       "lastModified": "2026-11-01T17:15:19.692Z"
     },
     {
@@ -48,7 +48,7 @@
       "slug": "alamo-city-furry-invasion",
       "name": "Alamo City Furry Invasion",
       "path": "data/conventions/alamo-city-furry-invasion.json",
-      "sha256": "a80f4959ee59fae2221d9f8723f6e3a52cd5befc057ca329e4276d8049acaad9",
+      "sha256": "5638a33d7fa5eb6af3672a511d553cad5e8a78b7d287a7e1c39ed8dfdabdf848",
       "lastModified": "2026-11-01T17:09:41.828Z"
     },
     {
@@ -56,7 +56,7 @@
       "slug": "alfurnative",
       "name": "Alfurnative",
       "path": "data/conventions/alfurnative.json",
-      "sha256": "519237b4d652695de2a9fc5a725f196dc55df5d6db17ef7c344c1b42b313b49d",
+      "sha256": "e6d3dbcff0618f103de847fdeeadf667b9a894ba7c18826cc2c8fac51ca06230",
       "lastModified": "2026-11-01T17:15:20.740Z"
     },
     {
@@ -64,7 +64,7 @@
       "slug": "all-fur-fun",
       "name": "All Fur Fun",
       "path": "data/conventions/all-fur-fun.json",
-      "sha256": "3b113637e410539ac410204625276221e0caa3877ea125e0013cdeb87a343611",
+      "sha256": "da641f8049b45b1e3b080d0903a561c9ee94425eacabce7cf8dcbc3233863303",
       "lastModified": "2026-11-01T17:19:43.418Z"
     },
     {
@@ -72,7 +72,7 @@
       "slug": "ane-recess",
       "name": "ANE: Recess!",
       "path": "data/conventions/ane-recess.json",
-      "sha256": "b7431b18f79efb2106180089002255d37ce8b4109b380c5d55a4c94c2fe6d163",
+      "sha256": "6e29c2bf732e068d9ced6f909846893dcb4735d1caebddda7982ca061abec04b",
       "lastModified": "2026-11-01T17:20:43.519Z"
     },
     {
@@ -80,7 +80,7 @@
       "slug": "antheria",
       "name": "Antheria",
       "path": "data/conventions/antheria.json",
-      "sha256": "ebe9e24eff6c6cdcc6e12d557ec9607d10f7c2216dd1682279451a5f1d54caab",
+      "sha256": "cfdd1bd04a7f2585c3968693489a66006a95c9306cc45e6e99473d9960eed6e8",
       "lastModified": "2026-11-01T17:15:22.821Z"
     },
     {
@@ -88,7 +88,7 @@
       "slug": "anthro-crossroads-east",
       "name": "Anthro Crossroads East",
       "path": "data/conventions/anthro-crossroads-east.json",
-      "sha256": "45e9c1174032980f56b7f087c32b3f0e9b8477cd266c0c102ce06778c383a6c4",
+      "sha256": "60f23cf04b7d389f6b0e95de94c1f089d2cd254a0c9831d00c22917963878894",
       "lastModified": "2026-11-01T17:12:51.189Z"
     },
     {
@@ -96,7 +96,7 @@
       "slug": "anthro-east-coast",
       "name": "Anthro East Coast",
       "path": "data/conventions/anthro-east-coast.json",
-      "sha256": "3702e4e0fd2f55184b9b3f1147714f70be98146fb1f0ede19dc17eddb6bda7dc",
+      "sha256": "0082d157a5e5642faf00e939f861470aedfb139d4257478a11b99e2980394162",
       "lastModified": "2026-11-01T17:15:24.587Z"
     },
     {
@@ -104,7 +104,7 @@
       "slug": "anthro-new-england",
       "name": "Anthro New England",
       "path": "data/conventions/anthro-new-england.json",
-      "sha256": "2f8c2a2f7a1d3eadbebd3a6830c5670687169a6bb802842aafcc5727acee7663",
+      "sha256": "a3ef8009a7409a580d0ef8abd3559e8ee4deea47c7a400ddba38b680c6f28363",
       "lastModified": "2026-11-02T00:22:58.014Z"
     },
     {
@@ -112,7 +112,7 @@
       "slug": "anthro-new-mexico",
       "name": "Anthro New Mexico",
       "path": "data/conventions/anthro-new-mexico.json",
-      "sha256": "263163054230d83873cdfc77f64b5acb81072d9167d3394fa784c0aec54ed6f7",
+      "sha256": "0c90cd515e3779bebcc1b64041246e26e7bd0cc18a85a2af683c1cfd880c370e",
       "lastModified": "2026-12-14T21:26:16.647Z"
     },
     {
@@ -120,7 +120,7 @@
       "slug": "anthro-northern-lights",
       "name": "Anthro Northern Lights",
       "path": "data/conventions/anthro-northern-lights.json",
-      "sha256": "cad6a93796611aabfeb2b162a9f7863e9888e79d654d81ee3569e7680bbe25e9",
+      "sha256": "b63cedc4d5c6492c96faaed356a097c2bdc1ed439c37ddb788da2cc4f913b0ca",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -128,7 +128,7 @@
       "slug": "anthro-northwest",
       "name": "Anthro Northwest",
       "path": "data/conventions/anthro-northwest.json",
-      "sha256": "568b1f1e3477de7dc1b560398bdb0f736789f9e9b494e4a87a018adfc6a86ad6",
+      "sha256": "010a65c6b21a38587244daccd5f1743dbe1bdafb02571e86222f068da6b0f9e3",
       "lastModified": "2026-11-01T17:08:11.856Z"
     },
     {
@@ -136,7 +136,7 @@
       "slug": "anthro-party-argentina",
       "name": "Anthro Party Argentina!",
       "path": "data/conventions/anthro-party-argentina.json",
-      "sha256": "ebf5e87030b253d894f3f5a7464cf1178b38bd1581d46ce85221fae508d607a2",
+      "sha256": "f7409e4ef5594d5c020f71cf918f876e31add3b4a1e3a7c66c34fa8540f70e87",
       "lastModified": "2026-12-18T00:00:26.982Z"
     },
     {
@@ -144,7 +144,7 @@
       "slug": "anthro-socal",
       "name": "Anthro SoCal",
       "path": "data/conventions/anthro-socal.json",
-      "sha256": "3ca8baa7143d93f0a565dd1403a5ff6d07111d0533c5e888505f35097bdd547b",
+      "sha256": "2e9aa6ca9c79fd643bdac1152c360e2620ca22e823e58383ad2bee0b0996491c",
       "lastModified": "2026-11-01T17:15:21.779Z"
     },
     {
@@ -152,7 +152,7 @@
       "slug": "anthro-southeast",
       "name": "Anthro SouthEast",
       "path": "data/conventions/anthro-southeast.json",
-      "sha256": "6ac9f605a9e79f52e056b0e40f43ddd89c0c5ae75a450a87d54f8bc8037a7c8c",
+      "sha256": "0d552559f48eb909f07fa12c3902ddaca0e9b9b63422aec612eb8e7571855c3f",
       "lastModified": "2026-11-01T17:13:47.355Z"
     },
     {
@@ -160,7 +160,7 @@
       "slug": "anthro-weekend-utah",
       "name": "Anthro Weekend Utah",
       "path": "data/conventions/anthro-weekend-utah.json",
-      "sha256": "27b720ba54cb401a284d5e33d587a60d09dde410b95a5a842634ede8e6ebf1b2",
+      "sha256": "1b5f7a3c9d3e7980da73ee0b1a6b4cfd45234fe84b225474faffe17b1bd916c6",
       "lastModified": "2026-11-01T17:06:00.412Z"
     },
     {
@@ -168,7 +168,7 @@
       "slug": "anthrocon",
       "name": "Anthrocon",
       "path": "data/conventions/anthrocon.json",
-      "sha256": "4425277f2282f8934f938388dc0102461f56fc56076b4c9bdd239b78d75e2a6d",
+      "sha256": "5701e1f1d2b779240aa9a1046fab335bab7cec8c1196d2f86c268857be8ab483",
       "lastModified": "2026-11-03T23:33:30.468Z"
     },
     {
@@ -176,7 +176,7 @@
       "slug": "anthroexpo",
       "name": "AnthroExpo",
       "path": "data/conventions/anthroexpo.json",
-      "sha256": "51e641020b3913cbbbd1a7d0ecc710349b8f787359512d6615f3841f4d902742",
+      "sha256": "eec7449b5d689a9879a11ac48b8cce469988c3d20778c987420b24fdef5c73ca",
       "lastModified": "2026-11-03T23:33:30.468Z"
     },
     {
@@ -184,7 +184,7 @@
       "slug": "anthrofest",
       "name": "Anthrofest",
       "path": "data/conventions/anthrofest.json",
-      "sha256": "12dd56b0fc29e7e0c72b09ffe17bdd1aebed85a2b8524f3273c7ef7257275cfa",
+      "sha256": "77ca2c18077bff3cbe399b5775f11f0cb2accf440dff6b7ff24065b935c51459",
       "lastModified": "2026-11-01T17:19:41.648Z"
     },
     {
@@ -192,7 +192,7 @@
       "slug": "anthrohio",
       "name": "AnthrOhio",
       "path": "data/conventions/anthrohio.json",
-      "sha256": "59b830935beb4e3ac3e35c3e19a7a2de459b5a3db489fbc6b4e42955fa0d5956",
+      "sha256": "3373376dd0608771713b142f82273c105d3b6d34ec951ec8fc28821e88e9172b",
       "lastModified": "2026-11-01T17:10:35.393Z"
     },
     {
@@ -200,7 +200,7 @@
       "slug": "anthroirish",
       "name": "AnthroIrish",
       "path": "data/conventions/anthroirish.json",
-      "sha256": "d21bed28f7f05da21843f148cb36126e097fe324cee4bffb3845ee666a9bfd07",
+      "sha256": "23db0bd9ad74c79a1316dda604eadc81280b99ee458f5ad06035ebfbd43b3ae0",
       "lastModified": "2026-11-01T17:19:47.151Z"
     },
     {
@@ -208,7 +208,7 @@
       "slug": "anthropolis",
       "name": "Anthropolis",
       "path": "data/conventions/anthropolis.json",
-      "sha256": "9e169ac2f219625eeda1596f0f2ed4c56129785c8a427d95a458418f00569380",
+      "sha256": "a51ac983ad51aa7d4eb92747c5c6ef50acc83b14096ec137cfcaf3904bb4a06e",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -216,7 +216,7 @@
       "slug": "anthropomme",
       "name": "AnthroPomme",
       "path": "data/conventions/anthropomme.json",
-      "sha256": "f8e4cb6e675228a816643c749e1b2e89abba5f90bb33b2e6af5af0a97e202b29",
+      "sha256": "2586d3efe4172e141db630d6618e9fa6c6bf12a114866c04f19df56b88961b14",
       "lastModified": "2026-11-01T17:04:56.889Z"
     },
     {
@@ -224,7 +224,7 @@
       "slug": "anthros-alpine",
       "name": "Anthros & Alpine",
       "path": "data/conventions/anthros-alpine.json",
-      "sha256": "1786ec8961dc8cdaa01ef95d0a262bc87812c8c5942335eadf26350a865ecb10",
+      "sha256": "75a1a8e9e5f8375a086cc9bdba8fa9762775afbd15a02ce79b8f8cbba62b8aa2",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -232,7 +232,7 @@
       "slug": "anthrotales",
       "name": "AnthroTales",
       "path": "data/conventions/anthrotales.json",
-      "sha256": "ea94a265a8a4bb8b9ed90915a406e8f1c52a7c9445b8a742d1d9347b6460a8fa",
+      "sha256": "e8126dd4ecc47986e8cfed46a5facf2496058f3581b9f6faec85da3fdb74d435",
       "lastModified": "2026-11-01T17:15:26.478Z"
     },
     {
@@ -240,7 +240,7 @@
       "slug": "anthroverse",
       "name": "Anthroverse",
       "path": "data/conventions/anthroverse.json",
-      "sha256": "6773cd9ca5f81cdca5849e1c14fc36dd3958ee47356c2cbde4c85ceb2c162389",
+      "sha256": "a0986e3f7cd554e57a198b3351ad87af5a2edeb961fe1aedea5a9aec3986a638",
       "lastModified": "2026-11-19T04:27:55.587Z"
     },
     {
@@ -248,7 +248,7 @@
       "slug": "aquatifur",
       "name": "AquatiFur",
       "path": "data/conventions/aquatifur.json",
-      "sha256": "a28e720025c0b6bedc311699e615ee4eef69d5c3c60b158185388bd35963e9bc",
+      "sha256": "7b2e31f29f7a6c640d324941fa786367f2d8004e41b7f8985cb94640a4904bfc",
       "lastModified": "2026-11-01T17:09:03.313Z"
     },
     {
@@ -256,7 +256,7 @@
       "slug": "argentina-furfiesta",
       "name": "Argentina FurFiesta",
       "path": "data/conventions/argentina-furfiesta.json",
-      "sha256": "97d439c172e2f98f36cc60957ba7884930501320d81d7c84052dfde2224525f6",
+      "sha256": "068f62c6571c87b3696b1509b53e50e3cb6dc2587d253908e7dcc365db332465",
       "lastModified": "2026-11-28T21:48:16.127Z"
     },
     {
@@ -264,7 +264,7 @@
       "slug": "arizona-fur-con",
       "name": "Arizona Fur Con",
       "path": "data/conventions/arizona-fur-con.json",
-      "sha256": "081eea0ec19f11a17216172dbbe4dcbe4aa6d359162e64933fbda6c6f6002648",
+      "sha256": "c23cacf28bf13389db2ef4fc95ffa644dd2ad5424844e5035cd8f796a8b795b8",
       "lastModified": "2026-11-01T17:11:08.276Z"
     },
     {
@@ -272,7 +272,7 @@
       "slug": "arkconsas",
       "name": "ArkConsas",
       "path": "data/conventions/arkconsas.json",
-      "sha256": "835ec23b50ee09fb6f2c74c8158760dd384f40833b71ad5f8bd9856d8c587b35",
+      "sha256": "fc0e496ca6f34ecc594bd1cd15a4a74fc96c1253b5e74894f63e16295770548a",
       "lastModified": "2026-11-01T17:15:27.414Z"
     },
     {
@@ -280,7 +280,7 @@
       "slug": "aural-alliance-festival",
       "name": "Aural Alliance Festival",
       "path": "data/conventions/aural-alliance-festival.json",
-      "sha256": "68484fb3f7163cb10485dec6260cd6be8a1a9a67233c04001347c563337466e6",
+      "sha256": "2d37f68521c45604e6d881ea2a3e5f88f9f1c4a46aa7fb8c4cd2b39461b5b41c",
       "lastModified": "2026-11-01T17:19:50.598Z"
     },
     {
@@ -288,7 +288,7 @@
       "slug": "aurawra",
       "name": "Aurawra",
       "path": "data/conventions/aurawra.json",
-      "sha256": "6d0b05df209713df1e29e6de0ac942a19b97768443e3d5b524921a6ef62015c8",
+      "sha256": "ba7416b8dda0c2012ebfa106a9cff731987254ec0245dc00539bc87a167c7a4c",
       "lastModified": "2026-11-01T17:12:19.027Z"
     },
     {
@@ -296,7 +296,7 @@
       "slug": "austin-furry-burlesque",
       "name": "Austin Furry Burlesque",
       "path": "data/conventions/austin-furry-burlesque.json",
-      "sha256": "57d523e2c9b9da4ab63b45604836babd0e7e0359e934d9399a85c1a0ccfadcd4",
+      "sha256": "9a598c6a691ea2cc04cd2180d2028166a687f2c06d18aa393b1664e5a1f0b551",
       "lastModified": "2026-11-01T17:15:28.563Z"
     },
     {
@@ -304,7 +304,7 @@
       "slug": "awoostria",
       "name": "Awoostria",
       "path": "data/conventions/awoostria.json",
-      "sha256": "656fa5947b8ad1b2187951d50af512036bde5b94e660614367721ea9bc3a15ed",
+      "sha256": "5284b8015d8d6f24046627a7f9cf768b13cc07bff9e3856dc9d6e0e6206b8a91",
       "lastModified": "2026-11-21T18:00:12.907Z"
     },
     {
@@ -312,7 +312,7 @@
       "slug": "babyfur-con",
       "name": "Babyfur Con",
       "path": "data/conventions/babyfur-con.json",
-      "sha256": "d5ab46ff278dd64d756bba66eeb9e4fb34e1c0d1b30ba8a4ad5b3eb1968eadde",
+      "sha256": "7d8218ab25b0a4b7cb513101ef0942026d3578ef1f0fee4b7ea61421d2deedf1",
       "lastModified": "2026-11-10T20:19:10.825Z"
     },
     {
@@ -320,7 +320,7 @@
       "slug": "baltifur",
       "name": "Baltifur",
       "path": "data/conventions/baltifur.json",
-      "sha256": "7aef1ce5d04a9eaee6918ac50cd3aa277134821ce23b418068bedc09f5a3eb74",
+      "sha256": "09b73918a0ed5b48f60aea74746f95ff3f0b32009cf67e30567f7c3958c1d40c",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -328,7 +328,7 @@
       "slug": "bangkokbeasts",
       "name": "BangkokBeasts",
       "path": "data/conventions/bangkokbeasts.json",
-      "sha256": "d5e624a4265be02612b291c22c9dc52cb13ffc629b27b571be2495c92e0dec0d",
+      "sha256": "1768af670cc51fc39ef843b6569b05a2c96240f70d76ed080146811f930e341c",
       "lastModified": "2026-11-20T15:57:08.067Z"
     },
     {
@@ -336,7 +336,7 @@
       "slug": "barkada-furfest",
       "name": "Barkada Furfest",
       "path": "data/conventions/barkada-furfest.json",
-      "sha256": "3cc5caeae37e9ca0fbd01da3fddb9684c7e28f305c1721403a007e41dea8cf17",
+      "sha256": "797386156be5e2676688e69a025fbc30f70034142e0c00aeab56a14ac354bc19",
       "lastModified": "2026-11-01T17:15:28.982Z"
     },
     {
@@ -344,7 +344,7 @@
       "slug": "berlicon",
       "name": "BerliCon",
       "path": "data/conventions/berlicon.json",
-      "sha256": "1323baaec596567557243081f397bd19b16ae7b679527440ef7df4e9e113ae72",
+      "sha256": "f4ef4f1b24b7cdeb604819c31d37e10ac055dadba5766d1a2593c98772a86c04",
       "lastModified": "2026-11-01T17:19:52.046Z"
     },
     {
@@ -352,7 +352,7 @@
       "slug": "bewhiskered",
       "name": "Bewhiskered",
       "path": "data/conventions/bewhiskered.json",
-      "sha256": "74c67b0aa100e4d9fc7fac7490175557ca4d54a52ce6bb05c1d29895f70a2e72",
+      "sha256": "99fe03a03bf9f0c921acd26ff3ad314abaeca7523c5285cecb97577555605f18",
       "lastModified": "2026-11-01T17:15:30.853Z"
     },
     {
@@ -360,7 +360,7 @@
       "slug": "big-sky-camp-paw",
       "name": "Big Sky Camp Paw",
       "path": "data/conventions/big-sky-camp-paw.json",
-      "sha256": "27d33b52e170a518a343fd04689e0651c2f6863dde2d50c0adcba5d4937c67a3",
+      "sha256": "d5298fa7f0e77baba9468d7db2d90137a2d186f4561658081f8460c168c0646c",
       "lastModified": "2026-11-01T17:06:53.052Z"
     },
     {
@@ -368,7 +368,7 @@
       "slug": "blfc",
       "name": "Biggest Little Fur Con",
       "path": "data/conventions/blfc.json",
-      "sha256": "b6d294a393078588174beb9fb7277bce876025d43e1f3a12e00555b60ebe957b",
+      "sha256": "78e88c177cbd902ee7581d6cc9a9ca4ae08ce64a0334650cb8df70cb4410e9bd",
       "lastModified": "2026-11-06T02:00:17.421Z"
     },
     {
@@ -376,7 +376,7 @@
       "slug": "borneo-anthro-hub",
       "name": "Borneo Anthro Hub",
       "path": "data/conventions/borneo-anthro-hub.json",
-      "sha256": "ba0f75c1d018e14237118b981d14e8e2f32a1445b9c179d5cd00f4dc2e95760c",
+      "sha256": "a2889433127a772bbbf8dedb035b8ef8d3bcaf1a569819be0a8cf7789eddad3f",
       "lastModified": "2026-11-16T03:31:00.623Z"
     },
     {
@@ -384,7 +384,7 @@
       "slug": "brasil-furfest",
       "name": "Brasil FurFest",
       "path": "data/conventions/brasil-furfest.json",
-      "sha256": "013c490032fc2addc1fa0b4beb7acfb6f66c36a6a624990ba4c48b837db9529e",
+      "sha256": "c57b4c33ef568b13c823f61ad30e759053272a3d1ecd4f419058d36dbb97038c",
       "lastModified": "2026-11-05T23:28:38.445Z"
     },
     {
@@ -392,7 +392,7 @@
       "slug": "c-ace",
       "name": "C-ACE",
       "path": "data/conventions/c-ace.json",
-      "sha256": "343222cc69e0d3e426025efe489ae7d7232db9fe11d61d4c999b91864d5f855f",
+      "sha256": "a1fca445c500d3d6829b770b32113c6dfb5eb7553aa7487e1eda03e1b2406e52",
       "lastModified": "2026-11-01T17:15:35.228Z"
     },
     {
@@ -400,7 +400,7 @@
       "slug": "calfurry",
       "name": "Calfurry",
       "path": "data/conventions/calfurry.json",
-      "sha256": "208c17576d35ea235aa258650796f06ed73ebaa01748ee0c8edb218b6f4d196c",
+      "sha256": "b20c1c62b37b38511303b16f11449b5134a7be9e894e149b470f5e7ee54fa967",
       "lastModified": "2026-11-01T17:15:37.518Z"
     },
     {
@@ -408,7 +408,7 @@
       "slug": "califur",
       "name": "Califur",
       "path": "data/conventions/califur.json",
-      "sha256": "85ff357fa071be4321d79e3380aef547185899019a768a23d2eb38f065488934",
+      "sha256": "9f603c18c8cbdbdd74ba7c0b254cad7fd387f242b7c08233e07d2810504d6fca",
       "lastModified": "2026-11-01T17:15:38.764Z"
     },
     {
@@ -416,7 +416,7 @@
       "slug": "camp-conifur",
       "name": "Camp Conifur",
       "path": "data/conventions/camp-conifur.json",
-      "sha256": "efca17520af48cb4a6b572b55d4bcbac0bc55ef01a54852ed4693733572ec0bd",
+      "sha256": "263584aabe28322b32141ab177c1ff054326a15ba669c8ffdb2bd69044192719",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -424,7 +424,7 @@
       "slug": "camp-feral",
       "name": "Camp Feral!",
       "path": "data/conventions/camp-feral.json",
-      "sha256": "638aa3390da785673f959c8a19867d87ad787e31ef4b7dd6aa02e84a37f274f4",
+      "sha256": "6cff022610e0e5877ac31b503c0104091da9d5b4019aac41361f5eedddc38a87",
       "lastModified": "2026-10-29T03:05:53.993Z"
     },
     {
@@ -432,7 +432,7 @@
       "slug": "camp-furst-state",
       "name": "Camp Furst State",
       "path": "data/conventions/camp-furst-state.json",
-      "sha256": "9f37ee5a314ea6afba55f97cbf7ab1aca8539208df431e703b1fe6685ccec8fa",
+      "sha256": "e4bc3a1498c493aab9e60167764c509acf2b5a6dcac61d7345910bfa9b1b6f36",
       "lastModified": "2026-11-01T17:15:47.815Z"
     },
     {
@@ -440,7 +440,7 @@
       "slug": "camp-tiny-paws",
       "name": "Camp Tiny Paws",
       "path": "data/conventions/camp-tiny-paws.json",
-      "sha256": "524ef0dce47d4a10c4ca9c85a0d5bba681a84474f80918f2c428b13396e7bb81",
+      "sha256": "573f42c4ba595c834764298368b903c2280e6a4a6e14311fd936e82a99fb3abc",
       "lastModified": "2026-11-01T17:15:50.433Z"
     },
     {
@@ -448,7 +448,7 @@
       "slug": "campfire-tails",
       "name": "Campfire Tails",
       "path": "data/conventions/campfire-tails.json",
-      "sha256": "11be149e6ac2e563b759cae3f228e731b0e5a7b91e64b3ef136a1536fa24c539",
+      "sha256": "cca35ff7204455c55068def206c98e935639944bff9c23ed12022448c2be6e78",
       "lastModified": "2026-11-01T17:04:51.667Z"
     },
     {
@@ -456,7 +456,7 @@
       "slug": "camping-paws",
       "name": "Camping Paws",
       "path": "data/conventions/camping-paws.json",
-      "sha256": "d1aabd529654fe66b3480aeb8b792eea60b68c2d09e26d966d1f7f9cfbb5c2fa",
+      "sha256": "fa08d5e3eb2aa9921a2c7599d82e87d58402862cb52dabe193224f4b370dda1c",
       "lastModified": "2026-11-01T17:06:06.921Z"
     },
     {
@@ -464,7 +464,7 @@
       "slug": "canfurence",
       "name": "CanFURence",
       "path": "data/conventions/canfurence.json",
-      "sha256": "f102c1dcd8efab4b28f3053f488e08e1bb651834fa1e4a5a9698013d2dda880d",
+      "sha256": "db7029b607f42eb62335b1509c02a5255e2ff24ee37ebc107b794c1e04b3c215",
       "lastModified": "2026-11-01T17:06:56.486Z"
     },
     {
@@ -472,7 +472,7 @@
       "slug": "canthrofur",
       "name": "CanthroFur",
       "path": "data/conventions/canthrofur.json",
-      "sha256": "cb462b0e0d71a06820eb7c8ec21f9b9a864d407f3f582045af6b401e8cce4273",
+      "sha256": "233818430262c70c6abc0f81ecb5d9ba4638581b920293dc696558706e11a4cf",
       "lastModified": "2026-11-04T02:15:50.414Z"
     },
     {
@@ -480,7 +480,7 @@
       "slug": "capital-city-fur-con",
       "name": "Capital City Fur Con",
       "path": "data/conventions/capital-city-fur-con.json",
-      "sha256": "7c7edcecd9fa32141d009462d47e5a945772e4b40482ad8790ecd19967235c62",
+      "sha256": "d65e4152aac8aecf3b214f07a7b3b19a1d110ce73a2f1ab175c77535fb4b1901",
       "lastModified": "2026-11-01T17:15:55.026Z"
     },
     {
@@ -488,7 +488,7 @@
       "slug": "capital-fur-con",
       "name": "Capital Fur Con",
       "path": "data/conventions/capital-fur-con.json",
-      "sha256": "40c6a5aca4e41d463981decc4d40dc1db8aa520560bbd04ea487b15dc964f13c",
+      "sha256": "51663f5a9870f824d88cd5e708f8b2f7cb75694a553fc746538d8e6e7b71c87a",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -496,7 +496,7 @@
       "slug": "capital-furcon",
       "name": "Capital Furcon",
       "path": "data/conventions/capital-furcon.json",
-      "sha256": "c69c90a6dc1945e30fd72c3bb840492e46d989139b713b31ef8ee2a146d0350a",
+      "sha256": "c8afc54235bb687d82b7f4a7ba151d79dd34b0e5370687c9fc2e94f24f1b9c44",
       "lastModified": "2026-11-01T17:20:35.568Z"
     },
     {
@@ -504,7 +504,7 @@
       "slug": "carolina-furfare",
       "name": "Carolina Furfare",
       "path": "data/conventions/carolina-furfare.json",
-      "sha256": "92d4d993986c3c91e5eb47a2ce7b793f389f36680cfcb8a9f08ea44d281b9494",
+      "sha256": "d06e050faa6a395179ef2109d0ec0c2f89371c53d07f082656413a4d90a2df50",
       "lastModified": "2026-11-01T17:05:27.445Z"
     },
     {
@@ -512,7 +512,7 @@
       "slug": "castlecon",
       "name": "CastleCon",
       "path": "data/conventions/castlecon.json",
-      "sha256": "22d62d6be54e5ecbc932c7162795a32591f751c3b7bddf6da15465c4900224fb",
+      "sha256": "a006920ef74f7b3e563df823edbae5a1aa94a49f27553568a5ca9dee4f9d6020",
       "lastModified": "2026-11-01T17:15:09.349Z"
     },
     {
@@ -520,7 +520,7 @@
       "slug": "cbrfur",
       "name": "CBRFUR",
       "path": "data/conventions/cbrfur.json",
-      "sha256": "6d55bf54b5de36fa8305068ae32c8264901ad5d575881389628cbb2733a68f95",
+      "sha256": "a1cfed3155eb869cdf614f9d0e2826fc7b4406f5263a2df414fc83f5b45eae1f",
       "lastModified": "2026-11-01T17:05:36.982Z"
     },
     {
@@ -528,7 +528,7 @@
       "slug": "central-plains-fur-con",
       "name": "Central Plains Fur Con",
       "path": "data/conventions/central-plains-fur-con.json",
-      "sha256": "af77134e8b8f399c9b32d31bc41d247492571df26d602cbd7c30bbca4845b862",
+      "sha256": "88ce2e8b95f6868557849cba7df323d7525811e2b43c116d364d2453612c4931",
       "lastModified": "2026-11-01T17:15:56.171Z"
     },
     {
@@ -536,7 +536,7 @@
       "slug": "central-plains-fur-meet",
       "name": "Central Plains Fur Meet",
       "path": "data/conventions/central-plains-fur-meet.json",
-      "sha256": "098e727aa387574a2e216a01ad6ebd92f9a5cdcc29c07e9c9e2a9eb5e0fae84f",
+      "sha256": "543ac12a4d450955c0515b6c42ef909a9311cd4279e23f2a85be3546e3359e72",
       "lastModified": "2026-11-01T17:13:03.619Z"
     },
     {
@@ -544,7 +544,7 @@
       "slug": "cesfur",
       "name": "ČeSFuR",
       "path": "data/conventions/cesfur.json",
-      "sha256": "7d757b6384ceb62f87b3069d8f98670dfc013c2bdb8094481bfd14126ed4e092",
+      "sha256": "38d051547c75e07df72c0c77988ff246d92bcf5f63eebad2ed817e8938541162",
       "lastModified": "2026-11-01T17:10:00.475Z"
     },
     {
@@ -552,7 +552,7 @@
       "slug": "ch-on",
       "name": "CH-on",
       "path": "data/conventions/ch-on.json",
-      "sha256": "34f3689c4bd6cea57eee56d75aa576e434704d1991a27839ec0ddc3b6dd8316f",
+      "sha256": "ae36831338c1c828cab9ac6597cdcec427abe2b3a937591143929fca73b9a063",
       "lastModified": "2026-11-01T17:19:56.150Z"
     },
     {
@@ -560,7 +560,7 @@
       "slug": "cmt",
       "name": "Camp Mani-Toebeans",
       "path": "data/conventions/cmt.json",
-      "sha256": "13029f56cf93157d1d74437edcdc56e48929d93fd9444b50deb1b58fef74c16b",
+      "sha256": "5c34cd6718f9c2ff4543777882d1cecdf26efe7cffbd63356c0a50914f9afdd5",
       "lastModified": "2026-11-01T17:15:49.804Z"
     },
     {
@@ -568,7 +568,7 @@
       "slug": "condition",
       "name": "Condition",
       "path": "data/conventions/condition.json",
-      "sha256": "65213c7e4a4b8438d5bc858925fce6fd20d6830b75ae9f485fb96f4fb006a6e2",
+      "sha256": "68720b38e3ec50bf85701119c0af3b5a467c249d08650e91d8c505a869f842c2",
       "lastModified": "2026-11-01T17:15:58.758Z"
     },
     {
@@ -576,7 +576,7 @@
       "slug": "confurence",
       "name": "ConFurence",
       "path": "data/conventions/confurence.json",
-      "sha256": "9a027740d5950de4ce2babebba1bc5b4e70a1bf33fef731235b7f95b2dc6358f",
+      "sha256": "f1b85dd84b5d8e0eeac893f2318592deb2a35f831328c3f4d3c5b29bebb49849",
       "lastModified": "2026-11-01T17:16:02.984Z"
     },
     {
@@ -584,7 +584,7 @@
       "slug": "confurence-east",
       "name": "ConFurence East",
       "path": "data/conventions/confurence-east.json",
-      "sha256": "ed674483c046ce523261d343ca6daf7edc7e1883f95fbe9500e0089d859f3110",
+      "sha256": "40a5e5b21e14377fabfaf20e525d9721003900a9e8ec2f71a91b06de4de7ec79",
       "lastModified": "2026-11-01T17:19:38.840Z"
     },
     {
@@ -592,7 +592,7 @@
       "slug": "confurgence",
       "name": "ConFurgence",
       "path": "data/conventions/confurgence.json",
-      "sha256": "77cb9535b38fd0121914db986a1c7291175272b8074ee4b7acd761cb1877a8cb",
+      "sha256": "ccac31d4ba9c669b6ce058a284d15b42a2f353ebb2e737ad4b64fe42e3461642",
       "lastModified": "2026-11-01T17:16:14.018Z"
     },
     {
@@ -600,7 +600,7 @@
       "slug": "confuror",
       "name": "Confuror",
       "path": "data/conventions/confuror.json",
-      "sha256": "cae7797a9b43115fe41884de6a39be92d32eabaa11bbce220368af0e83d3c568",
+      "sha256": "cef1ba28a85b36c2147977e368a108adb520929632f4d9adc7eae3a02966da79",
       "lastModified": "2026-11-10T22:30:34.507Z"
     },
     {
@@ -608,7 +608,7 @@
       "slug": "confurtiva",
       "name": "ConFurtiva",
       "path": "data/conventions/confurtiva.json",
-      "sha256": "567d4a32dc0d0475bb70cba7824aa68c0f328f06a0129c45cd6b81fb90ae593a",
+      "sha256": "c6bba3c5e9a3e1f69418e7d89baf4620ac1fd5645a7defb685428bb795948e7f",
       "lastModified": "2026-11-01T17:12:43.865Z"
     },
     {
@@ -616,7 +616,7 @@
       "slug": "confuzzled",
       "name": "ConFuzzled",
       "path": "data/conventions/confuzzled.json",
-      "sha256": "724b8e1250fde487254f9db8741df486b5c55cda4841cfa60bcfadf8b723c5c7",
+      "sha256": "af42e14c1fd9239c318749c0baab5b57568c064641a17348c5a663ea07c803f7",
       "lastModified": "2026-11-03T23:33:30.468Z"
     },
     {
@@ -624,7 +624,7 @@
       "slug": "conifur-northwest",
       "name": "Conifur Northwest",
       "path": "data/conventions/conifur-northwest.json",
-      "sha256": "b976cbdcb5bb74601b185a43f830567e8c194ec54b8c1faabef11170cbef146c",
+      "sha256": "bd176190f2ee0891973ab69dc62b81dad70397aca8f4534c76b4dd5a538e940d",
       "lastModified": "2026-11-01T17:19:58.217Z"
     },
     {
@@ -632,7 +632,7 @@
       "slug": "crittercondiego",
       "name": "CritterConDiego",
       "path": "data/conventions/crittercondiego.json",
-      "sha256": "f5d739991a61f1146948638a0bf320bb80e7c529e232f10ce660535e560732f2",
+      "sha256": "76f9478f898cb27953f6226392b4065c7192bd8dc3985fa332d3df54f708db82",
       "lastModified": "2026-11-01T17:19:57.803Z"
     },
     {
@@ -640,7 +640,7 @@
       "slug": "defcon-furs",
       "name": "DEFCON Furs",
       "path": "data/conventions/defcon-furs.json",
-      "sha256": "83007b283bfca39389d1e13f9080a232dd86dfea1759d9124d2d83c011f7a912",
+      "sha256": "8f1a16752ec02ca17ecf239f95ac7e109ec4ec255e1d8d2e5d30aa2e0cf130f4",
       "lastModified": "2026-11-01T17:20:04.681Z"
     },
     {
@@ -648,7 +648,7 @@
       "slug": "denfur",
       "name": "DenFur",
       "path": "data/conventions/denfur.json",
-      "sha256": "42b10243d778b19143ba22a31f49eb5757ad646b75b74851fa5d5114036e9b47",
+      "sha256": "70c9f5ed76577efeda07095a89ae1b08103105f4dc22f3762ba8f6e6799743f5",
       "lastModified": "2026-11-01T17:11:56.477Z"
     },
     {
@@ -656,7 +656,7 @@
       "slug": "dutch-furcon",
       "name": "Dutch FurCon",
       "path": "data/conventions/dutch-furcon.json",
-      "sha256": "4b41fbe815590ca3901b220cd387f82a79cc72e40d7f4b46a30b845bb54a1200",
+      "sha256": "1112197b2084c0d9a6fc81011fd3525fb80dfe9010e727dff866663016f7b023",
       "lastModified": "2026-11-01T17:07:03.052Z"
     },
     {
@@ -664,7 +664,7 @@
       "slug": "east",
       "name": "EAST",
       "path": "data/conventions/east.json",
-      "sha256": "3868400d0c3779360c4115b7fd3ff89c9687b3f56574a994b470d6ca78cf2d1f",
+      "sha256": "fdc8f037ddb2268235cbb23805811958d388b0368da426445b0a99069205b5c4",
       "lastModified": "2026-11-01T17:12:52.139Z"
     },
     {
@@ -672,7 +672,7 @@
       "slug": "emerald-s-fur-summit",
       "name": "Emerald's Fur Summit",
       "path": "data/conventions/emerald-s-fur-summit.json",
-      "sha256": "9cfdfd565caf21afdb42d6df08c1a6b6664efedbd2b304200a29612afc46873f",
+      "sha256": "3c659ee6c5f32847cdda8dd180ad426d4b28c19259e29d9c4682ac935bb94e27",
       "lastModified": "2026-11-01T17:16:17.757Z"
     },
     {
@@ -680,7 +680,7 @@
       "slug": "eufuria",
       "name": "Eufuria",
       "path": "data/conventions/eufuria.json",
-      "sha256": "dd988a2352e497f2a99c368a657532bb358bc5c7668b2e4b1925b6e5cfe376a0",
+      "sha256": "8954370bec42312b14d60daa6de03eeb6d3253e44a5abcb96ef8de80a4ce6a71",
       "lastModified": "2026-11-15T23:31:47.051Z"
     },
     {
@@ -688,7 +688,7 @@
       "slug": "eurofurence",
       "name": "Eurofurence",
       "path": "data/conventions/eurofurence.json",
-      "sha256": "e305f38609c8e57af1337c7950a061f395abf1535e9a4444e13dbde4a1f0db72",
+      "sha256": "28d1569db911ca221084949b9b96026072582b48edf6aab8b43548dcb835eb9c",
       "lastModified": "2026-12-14T22:04:38.754Z"
     },
     {
@@ -696,7 +696,7 @@
       "slug": "expofur",
       "name": "Expofur",
       "path": "data/conventions/expofur.json",
-      "sha256": "320771903f75ccce540e8aa4b9382e4f7baec9e9dfc4280328994b385cde3fd3",
+      "sha256": "8aeb4a73b00aa2218a67691a318f7ec5e9812bc5a0cd6a61f62be0ddcd26e3c1",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -704,7 +704,7 @@
       "slug": "f3con",
       "name": "F3 Convention",
       "path": "data/conventions/f3con.json",
-      "sha256": "3b1e903e523535fe948ed5dff9ad5bcf79786ac9cdabe9433cf00b2369e41c4b",
+      "sha256": "f5d81cb88cebce54f65acb3e3b6ea71e339af79719d909b326bc92818b78b5a3",
       "lastModified": "2026-11-01T17:20:05.122Z"
     },
     {
@@ -712,7 +712,7 @@
       "slug": "fa-united",
       "name": "FA United",
       "path": "data/conventions/fa-united.json",
-      "sha256": "867bc91bf0241b962e5c3ebba8a15d49cc5cfb508a6ff300dca31fe5ff50f3bf",
+      "sha256": "84783d0791abec6a5c0fec9527f74915c0138afebce7c51942abb6b5cce5a7ee",
       "lastModified": "2026-11-01T17:16:18.793Z"
     },
     {
@@ -720,7 +720,7 @@
       "slug": "fall-fur-fair",
       "name": "Fall Fur Fair",
       "path": "data/conventions/fall-fur-fair.json",
-      "sha256": "f0105034744ce69490e5918d834c20e6e8b3497cb798af03428594094834e198",
+      "sha256": "5020e8a0eb8d3849542413839a074f0bce1ef7b611f0c893ebf030039f0ac644",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -728,7 +728,7 @@
       "slug": "fangcon",
       "name": "Fangcon",
       "path": "data/conventions/fangcon.json",
-      "sha256": "b86f8a2b9b3bd2a8dcb668c4713ddd64487bfaea7a2d39e86d89c77d9f192059",
+      "sha256": "5bad4b79f4b6debab97df6e75793269f8b3531be92fb24dcbcf8ca5b67f0ce29",
       "lastModified": "2026-11-01T17:09:45.300Z"
     },
     {
@@ -736,7 +736,7 @@
       "slug": "fauntastic",
       "name": "Fauntastic",
       "path": "data/conventions/fauntastic.json",
-      "sha256": "fd0c63fc542cb2d4a66905422d851cb670e260309e2c8f6befb127910a5c4903",
+      "sha256": "691519201fe3bb4214581175a2bcaaacc754c0257bd8cbbe93d23be3c2059f5b",
       "lastModified": "2026-11-01T17:11:03.865Z"
     },
     {
@@ -744,7 +744,7 @@
       "slug": "fern",
       "name": "Furry Enthusiast's Rendezvous in New Mexico",
       "path": "data/conventions/fern.json",
-      "sha256": "529a0fc7ea2db660f35db9e96a2aa205a4ffe5062955d6081a02d5907a4473e3",
+      "sha256": "d056079f8169aa24bae90c8cba80fb9752ecf648aee5c9cdd6a4b464630561f5",
       "lastModified": "2026-11-01T17:20:33.081Z"
     },
     {
@@ -752,7 +752,7 @@
       "slug": "fhp",
       "name": "Fursuit Halloween Prague",
       "path": "data/conventions/fhp.json",
-      "sha256": "3fa345ec18e26018734b6fcf03f0786ae171a75a201b1a75733b7629da622041",
+      "sha256": "59532ecd322b9af5634bdcb7d32589c2b387b6e984e68ba8e19a55bbc4d6734f",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -760,7 +760,7 @@
       "slug": "finfur-animus",
       "name": "FinFur Animus",
       "path": "data/conventions/finfur-animus.json",
-      "sha256": "9ba8647fe19e14b9e10e875cf12af506648c839de9f8e0226c0635b19e33933b",
+      "sha256": "91aa94836a8fc582db670872edbd9759fe9990c016616a632c964b575c929281",
       "lastModified": "2026-11-01T17:07:12.741Z"
     },
     {
@@ -768,7 +768,7 @@
       "slug": "flop",
       "name": "Furry Legends of Paradise",
       "path": "data/conventions/flop.json",
-      "sha256": "4a28e24b3f8fc6a18685f6ec51381e046dd7fa641bbc0ad611a8bd70ceb80234",
+      "sha256": "bef79ef7f3615621d2f782ec02ae9fe83c637a1d2dee143fbab29634d9a93ca8",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -776,7 +776,7 @@
       "slug": "fluufff",
       "name": "Flüüfff",
       "path": "data/conventions/fluufff.json",
-      "sha256": "dd1125a084016fda7ed513b44c52160d6d1878b24baf3df9e3e9bc40f17370a8",
+      "sha256": "ce1c46bd127f2d335180dd202d5eee71a34ea154214c9c71679289d43e8ca2bb",
       "lastModified": "2026-11-17T21:51:50.054Z"
     },
     {
@@ -784,7 +784,7 @@
       "slug": "fox-den-con",
       "name": "Fox Den Con",
       "path": "data/conventions/fox-den-con.json",
-      "sha256": "9f06805989e9ca1366964d163f9ddc39f9dcb9f48171892afe0d49fb7abb26b5",
+      "sha256": "6477a03f167a0491299cb384432fac348556ef2d16cd0ccc42f01c4b582d8f61",
       "lastModified": "2026-12-03T03:24:48.493Z"
     },
     {
@@ -792,7 +792,7 @@
       "slug": "foxwood",
       "name": "FoxWood",
       "path": "data/conventions/foxwood.json",
-      "sha256": "8fc7957b9183495da16b90e19d7acdd13072c2a3f9503476b095599c5739af5c",
+      "sha256": "330a59e97d4b5a47c16428aad1276c6f984a55fb960af21b2bb554a9045b0b66",
       "lastModified": "2026-12-16T00:00:27.474Z"
     },
     {
@@ -800,7 +800,7 @@
       "slug": "free-fur-all",
       "name": "Free Fur All",
       "path": "data/conventions/free-fur-all.json",
-      "sha256": "74ae4b3ff96f56da8ab41c0316e0a8eaba7947b975acc51fb6df61c3983f1277",
+      "sha256": "2d420085600e213f1dc9f7358a090836da556c34f989d7552a47dd59c9ee1cce",
       "lastModified": "2026-12-19T22:30:59.044Z"
     },
     {
@@ -808,7 +808,7 @@
       "slug": "fumps-weekend-off-fest",
       "name": "Fumps Weekend Off Fest",
       "path": "data/conventions/fumps-weekend-off-fest.json",
-      "sha256": "8bf449861688e9a1c9abe54ea0c5acdb7e4dcf2ea016a2421cae944343cdb228",
+      "sha256": "730d253c54218720623907bedff4a1ca96ee67568bf1fd4cc546877a79b35448",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -816,7 +816,7 @@
       "slug": "fur-eh",
       "name": "Fur-Eh!",
       "path": "data/conventions/fur-eh.json",
-      "sha256": "e3c51019cc4247c0ebd06eb7d9c390b25eaee192ea57033590432f3aa943090e",
+      "sha256": "aac95127d4817c5a4ab5e9f42957fdb3c608a6da9f3de545fbc16dc5654c30e8",
       "lastModified": "2026-11-03T23:33:30.468Z"
     },
     {
@@ -824,7 +824,7 @@
       "slug": "fur-out-west",
       "name": "Fur Out West",
       "path": "data/conventions/fur-out-west.json",
-      "sha256": "973f788f91e60086660e384f23bcfe60c2b9ba7515c2e1f11d910b3d4effcf18",
+      "sha256": "d653564bb1c92c3a67f0d5d2f6b6ba871148bc2cb99652f5917bfc19d60f6e84",
       "lastModified": "2026-11-01T17:10:31.417Z"
     },
     {
@@ -832,7 +832,7 @@
       "slug": "fur-reality",
       "name": "Fur Reality",
       "path": "data/conventions/fur-reality.json",
-      "sha256": "d595ab4014ec1c3de8cb7e7877b189f3301f90c9280f2c663801f1e26f592bdf",
+      "sha256": "53fb2a1594d2d65f5e3fcc76588c1fc85ce69f1986d58371f3cba70e91923032",
       "lastModified": "2026-11-01T17:05:39.290Z"
     },
     {
@@ -840,7 +840,7 @@
       "slug": "fur-squared",
       "name": "FurSquared",
       "path": "data/conventions/fur-squared.json",
-      "sha256": "c92c0f93805417fd4d3857af5a7826b984a64dbf0713d82a2cab6498e13d6ce6",
+      "sha256": "895d607f198a488ee1e6b8f4352ccb571abf0ce3dd93327a459fffef631b6861",
       "lastModified": "2026-11-01T17:17:19.595Z"
     },
     {
@@ -848,7 +848,7 @@
       "slug": "fur-the-more",
       "name": "Fur the 'More",
       "path": "data/conventions/fur-the-more.json",
-      "sha256": "a3fa4baf98018ad24c4ee212b91a61f52346671efde40d6139166aeb6fcbb8cf",
+      "sha256": "9f74bd1fbc8eccaf85682ae57aecac15833e53e03fa47ac51c62f05b53defe5e",
       "lastModified": "2026-11-01T17:05:20.376Z"
     },
     {
@@ -856,7 +856,7 @@
       "slug": "fur-xoticon",
       "name": "Fur-Xoticon",
       "path": "data/conventions/fur-xoticon.json",
-      "sha256": "39c0d14e02fb72a3833d88c3183afda51b6820b2969ed96360e0f7a4786dd3ab",
+      "sha256": "ab12fdb402ad7d50fac13fcc4baef3865b6ff25405efb34af0c33d9d3743687e",
       "lastModified": "2026-11-01T17:17:30.606Z"
     },
     {
@@ -864,7 +864,7 @@
       "slug": "furcalvadance",
       "name": "FurCalvaDance",
       "path": "data/conventions/furcalvadance.json",
-      "sha256": "ac9e821cca2b6f3e93e4da6fa056708678f0f33ca09860568613f8708a895a37",
+      "sha256": "361f17b79a557422c5183e7ade62643cc49a1d869b0e09d0b693b3b3d1cb4017",
       "lastModified": "2026-11-01T17:20:34.216Z"
     },
     {
@@ -872,7 +872,7 @@
       "slug": "furcamp",
       "name": "FURCAMP",
       "path": "data/conventions/furcamp.json",
-      "sha256": "2f3f0453b6c6282ccf6dc4c2b825666f839207961a3c15f56779959fcd35cd7b",
+      "sha256": "03d3a5dff9e119fe3ec11bc98ae736b93576f8b7b56bbaea0942eb0290d7403c",
       "lastModified": "2026-11-03T23:33:30.468Z"
     },
     {
@@ -880,7 +880,7 @@
       "slug": "furcamp-michigan",
       "name": "FurCamp Michigan",
       "path": "data/conventions/furcamp-michigan.json",
-      "sha256": "05e8894dba870aebbd5159ce3a68fd8b564bf3709d5092baa0b261e878a4a7d5",
+      "sha256": "23f185bc7f7a7b3876e718318cc7696e749f9c24aaa59f3961f7966a8ad688a2",
       "lastModified": "2026-11-01T17:16:29.567Z"
     },
     {
@@ -888,7 +888,7 @@
       "slug": "furcan",
       "name": "FurCan",
       "path": "data/conventions/furcan.json",
-      "sha256": "7566987ea93afcdbcb59b764e2ac448267b01942c0aa508de71f6e6c5714f10c",
+      "sha256": "e932f94d3f49d785b84d24923c7b185d3ebf6667d12c4feebcd511c54cca95ec",
       "lastModified": "2026-11-01T17:08:59.196Z"
     },
     {
@@ -896,7 +896,7 @@
       "slug": "furcation",
       "name": "Furcation",
       "path": "data/conventions/furcation.json",
-      "sha256": "fc87ba6e084f405adb68d17177d13a42f0ed7f03c54af253264f1ea30e092624",
+      "sha256": "f987be8dfeddf322657a59f340861a10be7a0645f7720c83325b385425cac558",
       "lastModified": "2026-11-30T21:08:22.012Z"
     },
     {
@@ -904,7 +904,7 @@
       "slug": "furcationland",
       "name": "Furcationland",
       "path": "data/conventions/furcationland.json",
-      "sha256": "b5f137dd4a33680c4266cc972957fe46a2c4c16a65b9da48d365723b1b84ba2e",
+      "sha256": "511c29ec38b76ba82ef29a7a1e5a3bc810dd23e20de1fbf1a45159fe03400e1a",
       "lastModified": "2026-11-01T17:12:45.221Z"
     },
     {
@@ -912,7 +912,7 @@
       "slug": "furconsin",
       "name": "FURconsin",
       "path": "data/conventions/furconsin.json",
-      "sha256": "e3c68c0521f2876e5dfee074051d00fd043e82731ab39e7e4414b82633f8dd8e",
+      "sha256": "f30c6af7ed31b245f7c8b01862ae9d79669e7e5b20abb9e990468096481052ac",
       "lastModified": "2026-11-01T17:14:43.982Z"
     },
     {
@@ -920,7 +920,7 @@
       "slug": "furconz",
       "name": "FurcoNZ Hotel",
       "path": "data/conventions/furconz.json",
-      "sha256": "42e1f876b4a5a8b2be1b6a9a934908a0c4d59b36fb65430111fb3b40f3a527b3",
+      "sha256": "7feef78e97f4d63541011a31d8d4a1fb97986a3831684697c988697c776c5809",
       "lastModified": "2026-11-01T17:16:31.349Z"
     },
     {
@@ -928,7 +928,7 @@
       "slug": "furdance-budapest",
       "name": "Furdance Budapest",
       "path": "data/conventions/furdance-budapest.json",
-      "sha256": "1679dbff20397e4f8da6f492fdb03049f9cc4079b7f8b487116b7fc9dc37d929",
+      "sha256": "4f52b55d90847c31962df58e97dbd392984b53eec375599a516107dd594a33d8",
       "lastModified": "2026-11-01T17:16:35.528Z"
     },
     {
@@ -936,7 +936,7 @@
       "slug": "furdu",
       "name": "Furry Down Under",
       "path": "data/conventions/furdu.json",
-      "sha256": "762a241672e14daed4263b48c0c12f5598ea590f6e5408d13e1312f6546ebb96",
+      "sha256": "d4cb5438731b31e8cf9478bb408ba6f7549b81817d2cfc4979803dccbf41ca6a",
       "lastModified": "2026-11-01T17:13:48.928Z"
     },
     {
@@ -944,7 +944,7 @@
       "slug": "fureast",
       "name": "FurEast",
       "path": "data/conventions/fureast.json",
-      "sha256": "0959e45a6cb5be384401ef8a86007fa9a69bb4bfc71ede88b7d5eebc5758c723",
+      "sha256": "c3dfa59ca05d1a8aa84d401d67562610b864440753b34104fe5c9a987a0366dc",
       "lastModified": "2026-11-01T17:16:38.331Z"
     },
     {
@@ -952,7 +952,7 @@
       "slug": "furever-west",
       "name": "Furever West",
       "path": "data/conventions/furever-west.json",
-      "sha256": "6ee28be1effc65759f05f7251617862cb8a6343b80054a2538145029c4118ceb",
+      "sha256": "dfb4e8f46a06a252f5b595db0eb58ba7eb511ea11cd68a619881a37c53ca7b9b",
       "lastModified": "2026-11-01T17:16:39.268Z"
     },
     {
@@ -960,7 +960,7 @@
       "slug": "furfright",
       "name": "FurFright",
       "path": "data/conventions/furfright.json",
-      "sha256": "0278352b4c146ae3b6f125954af09896effeaf08e2b12835fb9cfe46f9ad63ac",
+      "sha256": "c52615a9d9b312959e546e1bb24816efe6dbd5d4b5ad78b63f080c87fa6874a8",
       "lastModified": "2026-11-01T17:16:41.349Z"
     },
     {
@@ -968,7 +968,7 @@
       "slug": "furgeddaboutit",
       "name": "Furgeddaboutit",
       "path": "data/conventions/furgeddaboutit.json",
-      "sha256": "f188216bb3b690313cb5ef6cedd4e7dbbf20cbb6a7028b6a20db5f1f45d912f7",
+      "sha256": "32907cac0a6e4a4ad8a73853f5a21248afa9cd233371f34f507ce874d359e165",
       "lastModified": "2026-11-01T17:16:48.598Z"
     },
     {
@@ -976,7 +976,7 @@
       "slug": "furgether",
       "name": "Furgether",
       "path": "data/conventions/furgether.json",
-      "sha256": "20dd1d8a56def463035915c36adbd2f279d7f22b200fb6e2ca40d9e4bb7b9cac",
+      "sha256": "7fc88cd89a0d6c4b760f0b8e14f00823b99e496997c9ed81421e583707a4533c",
       "lastModified": "2026-11-29T16:21:22.863Z"
     },
     {
@@ -984,7 +984,7 @@
       "slug": "furgiv",
       "name": "Furry Gathering in Vietnam",
       "path": "data/conventions/furgiv.json",
-      "sha256": "9189a853282706887676ab7e6b5f6c774a3606db1851c0c93b69940c8c2620fd",
+      "sha256": "878e392cb173412a14b91b121faeae6e557b0b7707aa93420c72f2fd82f4d29a",
       "lastModified": "2026-11-01T17:16:51.416Z"
     },
     {
@@ -992,7 +992,7 @@
       "slug": "furidaho",
       "name": "FurIdaho",
       "path": "data/conventions/furidaho.json",
-      "sha256": "eeecb4b17a11e1c36e736f0a8aec605dc6f5b58bf52bcc8f50583e3d8b7f9cbd",
+      "sha256": "4aef06f600d2c45655af4e7403f2ea7aa37ba797bb86bfea698ca0a3984389b2",
       "lastModified": "2026-11-01T17:16:53.597Z"
     },
     {
@@ -1000,7 +1000,7 @@
       "slug": "furizon",
       "name": "Furizon",
       "path": "data/conventions/furizon.json",
-      "sha256": "88c06cc0d832a879a6894fbac8f478b1354e4ee6a00623b71920642e2f32b734",
+      "sha256": "9e4eb0592c1ba62198e751cca36d21ad997b8dfb957f0539a92c508d9ac26647",
       "lastModified": "2026-11-06T02:00:16.307Z"
     },
     {
@@ -1008,7 +1008,7 @@
       "slug": "furjam",
       "name": "FurJAM",
       "path": "data/conventions/furjam.json",
-      "sha256": "bfec677ba7cd453809c0ec3859e553c5c9c4de1db11c42696ca21a2ce83c2d2d",
+      "sha256": "b2a4c5f716d1f1cbdc41a4917bee297fb04bd54140d84953cc98f2997603fa3b",
       "lastModified": "2026-11-01T17:07:55.531Z"
     },
     {
@@ -1016,7 +1016,7 @@
       "slug": "furlandia",
       "name": "Furlandia",
       "path": "data/conventions/furlandia.json",
-      "sha256": "ddc1594af0978087ad2ba6317ee240d3f09a3a378eb9e6a2800f8914082a7152",
+      "sha256": "139f2c9a2fa61e5a070ffa05fd5c092c73a71390b71c859a6cda0ad1ee74f166",
       "lastModified": "2026-11-01T17:08:50.709Z"
     },
     {
@@ -1024,7 +1024,7 @@
       "slug": "furlaxation",
       "name": "Furlaxation",
       "path": "data/conventions/furlaxation.json",
-      "sha256": "a6d5513c27b024a7e285c841a11ec78f77633f78b7667360d336c783f8ae4147",
+      "sha256": "1f4790d2a859b645b48ffd41f246a3f4a0e6f3d0d865f7ca88a477c0c5ea74fc",
       "lastModified": "2026-11-01T17:20:07.725Z"
     },
     {
@@ -1032,7 +1032,7 @@
       "slug": "furlingame",
       "name": "Furlingame",
       "path": "data/conventions/furlingame.json",
-      "sha256": "5806999d83dc7a0f23710cf079936a5226397e2d8c47c9820ced6dc1822dde28",
+      "sha256": "27dde894ada7dd7a41e6d9676fa7ede3dace10ed6f4efc1a39199b5d57001f4e",
       "lastModified": "2026-11-01T17:20:23.591Z"
     },
     {
@@ -1040,7 +1040,7 @@
       "slug": "furloween",
       "name": "Furloween",
       "path": "data/conventions/furloween.json",
-      "sha256": "8e9d1450c4f57000344215c0ff6ae5f11526250ff28a29fae827ba01fba7027e",
+      "sha256": "e425fabe78f5766ee73c2b77c96a1ec86081813014bfeee93e6897b2f462811d",
       "lastModified": "2026-11-01T17:10:30.374Z"
     },
     {
@@ -1048,7 +1048,7 @@
       "slug": "furmit",
       "name": "FurMIT",
       "path": "data/conventions/furmit.json",
-      "sha256": "adda1a519dcd29b551b507108bc02542d70a420c324c2d5606d500ae4f734790",
+      "sha256": "d87da9a8c764199e7ceda1d3f9af05e7e870cccb41bfaebd5d2384c7a0a0237d",
       "lastModified": "2026-11-01T17:16:55.469Z"
     },
     {
@@ -1056,7 +1056,7 @@
       "slug": "furnal-equinox",
       "name": "Furnal Equinox",
       "path": "data/conventions/furnal-equinox.json",
-      "sha256": "6ba7f40a8237ec6a69958caecb5ba2e21f5f40a52b9ed3f940230303f2c3e7fc",
+      "sha256": "93d02fa95c8fa45cd5ea4ae416a183d65acd58c0d21be1d6a898ea0af1bf50bc",
       "lastModified": "2026-11-05T14:35:50.627Z"
     },
     {
@@ -1064,7 +1064,7 @@
       "slug": "furnavia",
       "name": "Furnavia",
       "path": "data/conventions/furnavia.json",
-      "sha256": "ea6ffdba0037b70bbab43e6eb0e3850ffb11b7eae65aa2e5b18c864304524676",
+      "sha256": "0e4f40a37fcc84d4e548031f30628ccf4eb5b76bac45cd9e121d5285e42b1d91",
       "lastModified": "2026-11-01T20:29:06.209Z"
     },
     {
@@ -1072,7 +1072,7 @@
       "slug": "furnexion",
       "name": "Furnexion",
       "path": "data/conventions/furnexion.json",
-      "sha256": "a81ea24e643aabe6b17755cf95852e0d864b76e9fb3d4c0af26f4b03599d2367",
+      "sha256": "fc779a78eac7298a79321f76e87df08ccd39c6cbd98d24187b01073429ad3ebd",
       "lastModified": "2026-11-01T17:16:57.129Z"
     },
     {
@@ -1080,7 +1080,7 @@
       "slug": "furoween",
       "name": "Furoween",
       "path": "data/conventions/furoween.json",
-      "sha256": "299d35e45f8a158d99ebcc8405c7ec3ba10b424e71455edbc54c3b4dc5ca3507",
+      "sha256": "9b1705fe05407d3b372987a9d40f88313c05cc2b95b04bafff3096701ae06252",
       "lastModified": "2026-11-01T17:16:58.275Z"
     },
     {
@@ -1088,7 +1088,7 @@
       "slug": "furpile",
       "name": "Furpile",
       "path": "data/conventions/furpile.json",
-      "sha256": "1ddf9d754c207c6cc1457eb4860b6aa0e6843b5b2335cab9f48a72d7d7b94ce8",
+      "sha256": "e00e0afbb1faf2e244cab803d12540ec37943b6c1fe6be0add639e4c4d1fb6dd",
       "lastModified": "2026-11-28T19:10:50.734Z"
     },
     {
@@ -1096,7 +1096,7 @@
       "slug": "furpocalypse",
       "name": "Furpocalypse",
       "path": "data/conventions/furpocalypse.json",
-      "sha256": "32846b10c1b54ef5019043e6a97a3d8ff5d6214323a991ee44cd78046f292971",
+      "sha256": "db27a0aa36c71c890f19e0792d3c4538fb511e9ba9fa309d2a7f99d684c37cb3",
       "lastModified": "2026-11-05T23:39:17.339Z"
     },
     {
@@ -1104,7 +1104,7 @@
       "slug": "furraymi",
       "name": "Fur Raymi",
       "path": "data/conventions/furraymi.json",
-      "sha256": "00c812cedadb4b8ae8c60714df444de25faa63ecd9bfbec62f8bb6dca5837abf",
+      "sha256": "cf25022722fe88bd6e9a0ce21da62d6f51b79bc6558683f8a07db8ee9310295a",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -1112,7 +1112,7 @@
       "slug": "furrburg",
       "name": "Furrburg",
       "path": "data/conventions/furrburg.json",
-      "sha256": "d9bc93a841b4f39655cada162afa3d8ee09f502313787b016044ff1fcb6d5f6a",
+      "sha256": "e90a7f5e558053c8bfb8d64aa01e9dc5a9931ed56c7518f4d2cc581d5df83768",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -1120,7 +1120,7 @@
       "slug": "furrest-city",
       "name": "Furrest City",
       "path": "data/conventions/furrest-city.json",
-      "sha256": "76ad35bf00f5836acf60fcf9ded7a22b849fe5c924187c99adc843140ca7382f",
+      "sha256": "bc94bffd169db1ba6b98e1d24f32f867f79446f6dc55195002e5066eade9b22c",
       "lastModified": "2026-11-10T00:44:15.228Z"
     },
     {
@@ -1128,7 +1128,7 @@
       "slug": "furrest-con",
       "name": "Furrest Con",
       "path": "data/conventions/furrest-con.json",
-      "sha256": "d7006cc4fc88cc5868fdd807bd82c3e09402c1a73b647c6875b6a05a57c53a5a",
+      "sha256": "cb32c467933b39099befbc77a3f9922cdb622b958059c4136f7e7d0241f2121f",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -1136,7 +1136,7 @@
       "slug": "furrnion",
       "name": "Furrnion",
       "path": "data/conventions/furrnion.json",
-      "sha256": "b263458e3feeeecf2435dea0f630d9a0587454b636e800809fd9149536306abc",
+      "sha256": "4a693491f4d940ec84d87a9e9c401caf9117aaeb0f884084033940379d6d2728",
       "lastModified": "2026-11-01T17:11:06.178Z"
     },
     {
@@ -1144,7 +1144,7 @@
       "slug": "furror",
       "name": "Furror",
       "path": "data/conventions/furror.json",
-      "sha256": "84248110f6630963d6f5f573ea5876c25d1b9cdfcc62bbb273398e22a94d7e8d",
+      "sha256": "45b2a973f30a588c629ea12659326db903db1a71862b21f03171422086117500",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -1152,7 +1152,7 @@
       "slug": "furrstein",
       "name": "Furrstein",
       "path": "data/conventions/furrstein.json",
-      "sha256": "5e3ad7d46d4a3b1febc58b03d18bd2060e4822abf8aa0c8d73e9348cbeac7cc0",
+      "sha256": "4ab3d616d5364152ec3263fe7ef89bc0fa8a0914d87c5ab21767a39c37942c37",
       "lastModified": "2026-11-01T17:17:00.372Z"
     },
     {
@@ -1160,7 +1160,7 @@
       "slug": "furry-blacklight",
       "name": "Furry BlackLight",
       "path": "data/conventions/furry-blacklight.json",
-      "sha256": "ba3f7d27b20d773dd3f11db6178f2a8c413eb18265e29181e410f4c3f02d9809",
+      "sha256": "083215a414ecd4d0dce933f235ff349ab26e6f0397bbe243af732661515c8e58",
       "lastModified": "2026-11-01T17:06:15.548Z"
     },
     {
@@ -1168,7 +1168,7 @@
       "slug": "furry-connection-north",
       "name": "Furry Connection North",
       "path": "data/conventions/furry-connection-north.json",
-      "sha256": "4ae2497eebd49d358fd25929cc0bfa75b25960237bac29a1b80d3273a33eb6b5",
+      "sha256": "598f79e031f2ae8a0baad7807844737a4025c090bab1555c1129710a4c6bf597",
       "lastModified": "2026-11-01T17:17:02.722Z"
     },
     {
@@ -1176,7 +1176,7 @@
       "slug": "furry-constellation-nippon",
       "name": "Furry Constellation Nippon",
       "path": "data/conventions/furry-constellation-nippon.json",
-      "sha256": "27b7cd089a798bc8d78d96c15894f4f32a0c3bdcd43dd5ef71bfb5c0fa8bb34d",
+      "sha256": "cbab306e0f2b38b301e3c5d8a982efcfc568a0c45c4ddf3c710479e5c91bca5f",
       "lastModified": "2026-11-11T20:00:14.945Z"
     },
     {
@@ -1184,7 +1184,7 @@
       "slug": "furry-cruise",
       "name": "Furry Cruise",
       "path": "data/conventions/furry-cruise.json",
-      "sha256": "a06c2897b73a10bf39c0e0f830ffe412979520c54f93f9671089c52a109602db",
+      "sha256": "5546301d8858d38a7fa224a66eceb1f25a17446104c677a778871d4b5db2f282",
       "lastModified": "2026-11-01T17:04:44.820Z"
     },
     {
@@ -1192,7 +1192,7 @@
       "slug": "furry-fiesta",
       "name": "Texas Furry Fiesta",
       "path": "data/conventions/furry-fiesta.json",
-      "sha256": "961423daeffc19818dc07fe967cdf020a5fd205b2e2c2ff46767c9601467c702",
+      "sha256": "b7cb7685f42da22d093860b86c19690312ed9662203b4d55a2acfbee0a86789a",
       "lastModified": "2026-11-01T17:19:14.648Z"
     },
     {
@@ -1200,7 +1200,7 @@
       "slug": "furry-joa",
       "name": "Furry JoA",
       "path": "data/conventions/furry-joa.json",
-      "sha256": "a01b37cb110c976e6e649c7af57e60d6e76a17a9cc38c060fb73f05f5085cb3a",
+      "sha256": "2d3473fbfcc5fd9f7c6dd0d721959ddf4c93dacd6022b8174beb3c2cf6b3422e",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -1208,7 +1208,7 @@
       "slug": "furry-migration",
       "name": "Furry Migration",
       "path": "data/conventions/furry-migration.json",
-      "sha256": "20ad8179788a40713c1bd320d58883bccf2d2b1a2025c66e263d99e0899e1735",
+      "sha256": "aeb3d392b194935c77e6b2fa64e5acf2119074c2f0a5c2689c9f68b13b1e26d8",
       "lastModified": "2026-11-01T17:09:31.084Z"
     },
     {
@@ -1216,7 +1216,7 @@
       "slug": "furry-night",
       "name": "Furry Night",
       "path": "data/conventions/furry-night.json",
-      "sha256": "89e3dc32dc87cf9b58b85ec2a263f43308405bf8078d2d194228c1a268b26cbd",
+      "sha256": "b33c090d3f1d6b7ad17d12172b1ded778ccebaf0cb2b52344e9b5b75127f5dc1",
       "lastModified": "2026-11-01T17:11:03.128Z"
     },
     {
@@ -1224,7 +1224,7 @@
       "slug": "furry-r-con",
       "name": "Furry R Con",
       "path": "data/conventions/furry-r-con.json",
-      "sha256": "063ce29b5006f75b760fbe8e1a6204194e0550d779ce0c320fcf16a177fab7dd",
+      "sha256": "8ee909cbb3e20066611215c1f93334172d622c771f1299bdac1751983f42ace8",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -1232,7 +1232,7 @@
       "slug": "furry-retreat",
       "name": "Furry Retreat",
       "path": "data/conventions/furry-retreat.json",
-      "sha256": "329d917179a49d50181e43e48e5d9ae8bd4531fbe4c3d74d94896062709b0049",
+      "sha256": "f959662126c8befae1e3c4677bd11156b77ce9c9c28dea9e3bd85d928561a88f",
       "lastModified": "2026-11-01T17:12:49.216Z"
     },
     {
@@ -1240,7 +1240,7 @@
       "slug": "furry-siesta",
       "name": "Texas Furry Siesta",
       "path": "data/conventions/furry-siesta.json",
-      "sha256": "e8d3af5b83d1ee5246c9d4bcb656532c083bd4897eda30e261b277c9d0e9fbea",
+      "sha256": "cc70ccd21b1d724044717ae00ed9a5f8688b54afd54b071b027c3bfc9140562f",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -1248,7 +1248,7 @@
       "slug": "furry-ski-weekend",
       "name": "Furry Ski Weekend",
       "path": "data/conventions/furry-ski-weekend.json",
-      "sha256": "0483188e1fa4e8181880df642d0bc35c44004eaf739649fa11b50daf18c8e8a5",
+      "sha256": "94a0f08335204e1b181f72a4c7134ae9d13494aa99b488fbcbb4cccfc0dccf29",
       "lastModified": "2026-11-01T17:12:34.357Z"
     },
     {
@@ -1256,7 +1256,7 @@
       "slug": "furry-spring-break",
       "name": "Furry Spring Break",
       "path": "data/conventions/furry-spring-break.json",
-      "sha256": "8d562991a49690cbd0c402bdf72d5df5a4cda914b54e6f6e05f52943f226fa88",
+      "sha256": "ddb81e51de31a30a988ff8b5f12c12cc3c12587c4eea702b9aeb0ed4aca88799",
       "lastModified": "2026-11-01T17:17:07.511Z"
     },
     {
@@ -1264,7 +1264,7 @@
       "slug": "furry-summer-festival",
       "name": "Furry Summer Festival",
       "path": "data/conventions/furry-summer-festival.json",
-      "sha256": "79c22caa286c5d9c0e8540c6ff752752f3e7a734819d3f53458f15fea59d7608",
+      "sha256": "e1e26c4c2c5408fb1c00c088cc7a6f6afbfc1190ef142f42f1f03b29986ac413",
       "lastModified": "2026-11-01T17:17:08.663Z"
     },
     {
@@ -1272,7 +1272,7 @@
       "slug": "furry-summer-mexico",
       "name": "Furry Summer Mexico",
       "path": "data/conventions/furry-summer-mexico.json",
-      "sha256": "2d75c4897f07aa94b9a192d52a142936a142d9d1581be184744cab0d19e15159",
+      "sha256": "af87440a330c10ef2a60c2a89300bd297b2280caa3841723ad9245ed374741a7",
       "lastModified": "2026-11-01T17:15:03.373Z"
     },
     {
@@ -1280,7 +1280,7 @@
       "slug": "furry-takeover",
       "name": "Furry Takeover",
       "path": "data/conventions/furry-takeover.json",
-      "sha256": "617eefa4a04e1369ea8841275a397311a3df85a03f63d5d137167ee9314cb91e",
+      "sha256": "6cec35ddd68716d6dbd8e77e5cd028b4ef8786dcc79080d4344f85a6d83f0c88",
       "lastModified": "2026-12-11T17:00:26.597Z"
     },
     {
@@ -1288,7 +1288,7 @@
       "slug": "furry-weekend-holland",
       "name": "Furry Weekend Holland",
       "path": "data/conventions/furry-weekend-holland.json",
-      "sha256": "9b28198daf5099588dda3b5c8fbcf27803c2435e58a31caa533da263f8eaab99",
+      "sha256": "c9f0b34874a2be76a5c7d59af2f164497331d0aabe82e2a1c28fa7501ddd57b8",
       "lastModified": "2026-11-01T17:07:51.469Z"
     },
     {
@@ -1296,7 +1296,7 @@
       "slug": "furry-weekend-los-angeles",
       "name": "Furry Weekend Los Angeles",
       "path": "data/conventions/furry-weekend-los-angeles.json",
-      "sha256": "d56443cd2a6cccd65992da56885565055516ea644be639f4d95f402616a05da3",
+      "sha256": "14465c7a4bbdffda473e8072da0bec2909b4c2bb22121064406835069aa6f6a0",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -1304,7 +1304,7 @@
       "slug": "furrycon",
       "name": "FurryCon",
       "path": "data/conventions/furrycon.json",
-      "sha256": "27bc35d8fea0414e906dea0c13e94ec134183c42dd08d4aeab7b36bd3ef30305",
+      "sha256": "1000909d9c1cfe7648b1f7494587e156786bf94b2e4a03391bfe2ae05b25eb40",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -1312,7 +1312,7 @@
       "slug": "furrydelphia",
       "name": "Furrydelphia",
       "path": "data/conventions/furrydelphia.json",
-      "sha256": "414f8267e4a0f36adab3e3f76ea101a36ddfcafcc2d8db759b31b0a6e81faba3",
+      "sha256": "37cc60ded3b4cd6298b3d1fb14266ffd04d097c35b11085e1160bda5f441599f",
       "lastModified": "2026-11-01T17:12:22.997Z"
     },
     {
@@ -1320,7 +1320,7 @@
       "slug": "furryest",
       "name": "FurryEST",
       "path": "data/conventions/furryest.json",
-      "sha256": "740ef6e46f2f8b8d1d71b2dc3c398f79f1bde695e6351d061a33732ae6eebd13",
+      "sha256": "0ff9aa59660b51ae1d99583794c29f15aca24b55ab05db4cba90511c9d1c38bf",
       "lastModified": "2026-11-01T17:13:45.666Z"
     },
     {
@@ -1328,7 +1328,7 @@
       "slug": "furryjoa",
       "name": "FurryJoA",
       "path": "data/conventions/furryjoa.json",
-      "sha256": "3c8e81f8a28823bcf876db6f12069a9d5f3f3136fd726192e2fb124954b4e654",
+      "sha256": "3e4610c2acd74df484f443aac3e057f2d862e7c2281d9ea5910ef7396a87d475",
       "lastModified": "2026-11-01T17:20:10.317Z"
     },
     {
@@ -1336,7 +1336,7 @@
       "slug": "furrylah",
       "name": "FurryLah",
       "path": "data/conventions/furrylah.json",
-      "sha256": "3054227dd1521cf0ed1ad742aaad18aaf959d13249b2987aeef85ebd7c94dd2f",
+      "sha256": "b3c0803389f3d79230419b1d2cefb9aa76d67bc35a38f0aac250b570389321e0",
       "lastModified": "2026-11-01T17:20:13.004Z"
     },
     {
@@ -1344,7 +1344,7 @@
       "slug": "furrymosa",
       "name": "Furrymosa",
       "path": "data/conventions/furrymosa.json",
-      "sha256": "9e3d79a8bc60f42e04edf1cd841534df50157ff78122264e2d13c63f0a90d0ce",
+      "sha256": "98e92b851c2429f72118c1be1de7c866b804baa90a3e0df793abe2a863e8b952",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -1352,7 +1352,7 @@
       "slug": "furrypinas",
       "name": "FurryPinas",
       "path": "data/conventions/furrypinas.json",
-      "sha256": "aa70e9380eb3fa42e545fee136a0d0e53246891158225528c376a942d5db399b",
+      "sha256": "dca620d258b8fc2f4f5fba53be0a47731ca6dcaaa0e435cf5b3996fc59f0cfec",
       "lastModified": "2026-11-01T17:13:42.205Z"
     },
     {
@@ -1360,7 +1360,7 @@
       "slug": "furryteaparty",
       "name": "FurryTeaParty",
       "path": "data/conventions/furryteaparty.json",
-      "sha256": "60c266e5b8d9b6cab4b62854be80959fc90aa6161ad5c4c63f914cc5e5a47bb2",
+      "sha256": "3f4cbf6bb50cc8c2a160ec6274f38d530b9fc3fe95b64352f4aad811825d0bcc",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -1368,7 +1368,7 @@
       "slug": "furs-upon-malaysia",
       "name": "Furs Upon Malaysia",
       "path": "data/conventions/furs-upon-malaysia.json",
-      "sha256": "3bae51ff8e1322f5954e97906035bb5a40f1f1a186f1dacdb016d57d76c497f4",
+      "sha256": "74b8f24c58ad7b8a8330a6aa35b0850cce9adc9c3674ceb82c2f448762b915d6",
       "lastModified": "2026-11-01T17:17:12.236Z"
     },
     {
@@ -1376,7 +1376,7 @@
       "slug": "fursang",
       "name": "Fursang",
       "path": "data/conventions/fursang.json",
-      "sha256": "0249e4dabbcd77f8edd8cde873c294082be5855c33aa840116a48ada7ef4c440",
+      "sha256": "c24218cd4fd5c420ce27468ec4e7018219c99854f728760b351177fc54cbd7d0",
       "lastModified": "2026-11-01T17:17:18.868Z"
     },
     {
@@ -1384,7 +1384,7 @@
       "slug": "fursonacon",
       "name": "FursonaCon",
       "path": "data/conventions/fursonacon.json",
-      "sha256": "e00a45dd3460d4dbf5b4ec21174417118d8199fd5d43982e880e0646a8594d1a",
+      "sha256": "2ce92b1c47b2f214e2db1fea4699208b841e882b8eb68750d9f055749a2a9a65",
       "lastModified": "2026-11-01T17:10:12.174Z"
     },
     {
@@ -1392,7 +1392,7 @@
       "slug": "fursquare",
       "name": "FurSquare",
       "path": "data/conventions/fursquare.json",
-      "sha256": "d4613068f4cd9437aa3b10f011ee83744fa74ba816ffb49736e59271c03feb63",
+      "sha256": "2a06a73f8aaaeb8641296260091b2dd5aac09cbfcf2b5103fb14a7465caebea9",
       "lastModified": "2026-11-01T17:06:13.772Z"
     },
     {
@@ -1400,7 +1400,7 @@
       "slug": "furst-class",
       "name": "Furst Class",
       "path": "data/conventions/furst-class.json",
-      "sha256": "aaa4040827f8cda7b661837366e2a11991a277b33fadca2311eb7ea4c7835c61",
+      "sha256": "162f24ef3c4c11b9737b6e56b06f12319aa4a2d0f97e228f31038857bcb80886",
       "lastModified": "2026-11-01T17:20:28.118Z"
     },
     {
@@ -1408,7 +1408,7 @@
       "slug": "furstival",
       "name": "Furstival",
       "path": "data/conventions/furstival.json",
-      "sha256": "84a8d48c85e2d6bc47d71716703d7c560548e735fffdc726d404e44af2397c50",
+      "sha256": "4af93527c5b218b7c7d0813780d8dea68903b2b32045660f589fe34687e03f00",
       "lastModified": "2026-12-11T01:11:05.779Z"
     },
     {
@@ -1416,7 +1416,7 @@
       "slug": "furtal",
       "name": "Furtal",
       "path": "data/conventions/furtal.json",
-      "sha256": "51229ec515dc51c1ed7cbdd8a02f542a1b238f2402870a66ace9f3d0bb336d35",
+      "sha256": "d0d9708f3010d8f9228ffc29ed27fe359bc712133839bed3c65a0f89723bbc73",
       "lastModified": "2026-12-08T04:00:19.701Z"
     },
     {
@@ -1424,7 +1424,7 @@
       "slug": "furtastic",
       "name": "Furtastic",
       "path": "data/conventions/furtastic.json",
-      "sha256": "ae21351beda5516f1c094689950fccf2e775baf426994df997b4c98e8132be0d",
+      "sha256": "f8bfe3132f1a78ec7168bb90c0a5196a66c9c8532d99d13d9ebdcafab68d5758",
       "lastModified": "2026-11-01T17:08:10.207Z"
     },
     {
@@ -1432,7 +1432,7 @@
       "slug": "further-confusion",
       "name": "Further Confusion",
       "path": "data/conventions/further-confusion.json",
-      "sha256": "3747ce5c8108a07eb0510c11e82f7f784ea5885b5a719c91811c5d5ad63b42b3",
+      "sha256": "d2be7082c36351980621e6618114f479a5bc7f2dc9ef1c07cee71dc23c1e05b3",
       "lastModified": "2026-11-01T17:04:58.359Z"
     },
     {
@@ -1440,7 +1440,7 @@
       "slug": "further-south",
       "name": "Further South",
       "path": "data/conventions/further-south.json",
-      "sha256": "4b416e0faa928dce743e5da7709d6545cff9a604d39559a74ec4b36e9fc1c394",
+      "sha256": "5a7586641a1cd2eaee7f357d1e32c9d77695ff5ba44be2815a96e48954256faa",
       "lastModified": "2026-12-13T00:46:36.733Z"
     },
     {
@@ -1448,7 +1448,7 @@
       "slug": "furthest-north",
       "name": "Furthest North",
       "path": "data/conventions/furthest-north.json",
-      "sha256": "bc5b09cc1b3da88daa8bae9cf7217d2c396b0cf0fa53a5b1671028069dcb8389",
+      "sha256": "d44fba02bbb68de38f6f70436ff6d8693db08df131e47c1fdd12f0e95e772e68",
       "lastModified": "2026-11-01T17:08:26.685Z"
     },
     {
@@ -1456,7 +1456,7 @@
       "slug": "furvana",
       "name": "Furvana",
       "path": "data/conventions/furvana.json",
-      "sha256": "9762f161e16ddb6d492bc98cadcada69b92db91b965fa2a1d17d466179d645ab",
+      "sha256": "816b449ac2dde9198eeb0655e702ea3f29f65718383ed52246ce159c7ea3c8cc",
       "lastModified": "2026-11-01T17:10:08.826Z"
     },
     {
@@ -1464,7 +1464,7 @@
       "slug": "furvaria",
       "name": "Furvaria",
       "path": "data/conventions/furvaria.json",
-      "sha256": "d4f6b1a64714a04dbad43fb3da99701ba527cc2401563dc52955d5a939a4dfb4",
+      "sha256": "fce181157d1290aeb7f39baccbb95aa9e181380ce432b4a179c6f4d1a5a0e0ab",
       "lastModified": "2026-11-01T17:20:17.898Z"
     },
     {
@@ -1472,7 +1472,7 @@
       "slug": "furvester",
       "name": "Furvester",
       "path": "data/conventions/furvester.json",
-      "sha256": "63e5e6b57d6e665ad45b5913b7239c0a775926749d3e1348a2be1a285140aee4",
+      "sha256": "d78ed869ead33c1021223b9200cb67fa1d249e27cde2577748b88e685ae29153",
       "lastModified": "2026-11-25T01:25:58.255Z"
     },
     {
@@ -1480,7 +1480,7 @@
       "slug": "furwag",
       "name": "FurWAG",
       "path": "data/conventions/furwag.json",
-      "sha256": "3526a9362651176c6922916558fddf183f2ade84e628b23a02c46b47afca57fe",
+      "sha256": "c8cdef34e3a83073e432c91567d21736e49b7140f0df0d77fa3f4be07d2414b1",
       "lastModified": "2026-11-01T17:17:27.285Z"
     },
     {
@@ -1488,7 +1488,7 @@
       "slug": "furway",
       "name": "Furway",
       "path": "data/conventions/furway.json",
-      "sha256": "b9d7c2395c06f0012d470dffbd170548a58557a5ec563f1c54cf2ac8a62b90fa",
+      "sha256": "92107fc60186a69f11bf1f81f16d69d3b0183a04ea7933b28c6712113f850d14",
       "lastModified": "2026-11-01T17:13:44.086Z"
     },
     {
@@ -1496,7 +1496,7 @@
       "slug": "furwood-campout",
       "name": "Furwood Campout",
       "path": "data/conventions/furwood-campout.json",
-      "sha256": "13230e221f77958dd5f701eb11644fe492abe857a04f6cdb6b540d963f407538",
+      "sha256": "b949061446fb0e581b578813614a94cddea88db5f573d60722b339fa32ffcd4b",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -1504,7 +1504,7 @@
       "slug": "furzue",
       "name": "Furzuê",
       "path": "data/conventions/furzue.json",
-      "sha256": "c0409bc933e3f41994c960bac0da316cfe9e070d6046e2bd36c60e1959af0d5f",
+      "sha256": "5781f67c6f1451ee2eab38eee21a2aeb4a46d55652040f2a860c3278129355ea",
       "lastModified": "2026-12-08T22:50:59.539Z"
     },
     {
@@ -1512,7 +1512,7 @@
       "slug": "futerkon",
       "name": "Futerkon",
       "path": "data/conventions/futerkon.json",
-      "sha256": "2b28b6d9ff051ad683157e69b363d27335867edcc97abfb4223d56fe7b9be956",
+      "sha256": "e2eab3cfdf9f634546952ff4f7a3511da1355238d644b37f24ef937d328c3958",
       "lastModified": "2026-11-01T17:11:48.864Z"
     },
     {
@@ -1520,7 +1520,7 @@
       "slug": "futrolajki",
       "name": "Futrołajki",
       "path": "data/conventions/futrolajki.json",
-      "sha256": "1d05d9cf3ea4063744a8abad287191af7f2524b8c2613c9bc669f45ce1db1158",
+      "sha256": "7f0fc9a74a0925227a38d07927f3a7f8366f785ba86033af5f72c7b3b6cebd1a",
       "lastModified": "2026-11-28T19:13:57.414Z"
     },
     {
@@ -1528,7 +1528,7 @@
       "slug": "fuve",
       "name": "Furry Vietnam Eternity",
       "path": "data/conventions/fuve.json",
-      "sha256": "fa5a9d2c8c9f05988c615a7238f545636176dc44d678643bbb6bd3c66725c35e",
+      "sha256": "42403105415b1ba505f96738a88541bf2cc49edd48a46ee1b36cdf10fddaa4f8",
       "lastModified": "2026-11-01T17:08:46.227Z"
     },
     {
@@ -1536,7 +1536,7 @@
       "slug": "fuzzyoasisparty",
       "name": "FuzzyOasisParty",
       "path": "data/conventions/fuzzyoasisparty.json",
-      "sha256": "f4239366085db68dee617c80646518508a25c32f9b5294efb6998c1d077bff17",
+      "sha256": "539dc0f82956cdee0b568b998ab3b219d0e3bc8edaa6b9314c9f01dc008925a9",
       "lastModified": "2026-11-01T17:20:14.043Z"
     },
     {
@@ -1544,7 +1544,7 @@
       "slug": "fwa",
       "name": "Furry Weekend Atlanta",
       "path": "data/conventions/fwa.json",
-      "sha256": "6b019f451eaf07ca68235f137a14c3a266dfbf968563e6022c9ee2a09bd76595",
+      "sha256": "84207639f7c8862454e4fd36d76967642fe59b04948784fb597b0d24547046b2",
       "lastModified": "2026-11-01T17:14:14.317Z"
     },
     {
@@ -1552,7 +1552,7 @@
       "slug": "galactic-camp",
       "name": "Galactic Camp",
       "path": "data/conventions/galactic-camp.json",
-      "sha256": "fc0945dc803adf5de70f396a275427bf61a54fd89eaf1381163b9419e102b343",
+      "sha256": "932de61c14ab75168e48a127adf333e55d6ec0936fa0e5184a744be0ee135507",
       "lastModified": "2026-11-01T17:08:08.540Z"
     },
     {
@@ -1560,7 +1560,7 @@
       "slug": "garden-state-fur-the-weekend",
       "name": "Garden State Fur The Weekend",
       "path": "data/conventions/garden-state-fur-the-weekend.json",
-      "sha256": "8f48a79608b35d87594d1d130bebbff31f7478534cf205c9086d02e193f3ffba",
+      "sha256": "f1fc73900529b401f9b0ae6987a7ae705ed6b5983ba5ceaeb66cfd11b6fbad3e",
       "lastModified": "2026-11-01T17:11:52.200Z"
     },
     {
@@ -1568,7 +1568,7 @@
       "slug": "gateway-furmeet",
       "name": "Gateway Furmeet",
       "path": "data/conventions/gateway-furmeet.json",
-      "sha256": "20f75665267f9715a29b44a25a44755ba41075b5dcdcc7297a61cad36302f3e6",
+      "sha256": "917f3f1e8620baa09ec2f67dd94b712e9a7a7fa3f788fb15a83b00ee6315081d",
       "lastModified": "2026-11-06T01:25:43.975Z"
     },
     {
@@ -1576,7 +1576,7 @@
       "slug": "gdakon",
       "name": "Gdakon",
       "path": "data/conventions/gdakon.json",
-      "sha256": "022e1d5cc9a3ed27778537f03b616c0cffac8fcdecd7196c9beb3ebccb52e29c",
+      "sha256": "8274ea7fd311e6d5ec34d92630ff2884e7ce5826b04fc525cd1762b62618c6db",
       "lastModified": "2026-11-01T17:08:41.304Z"
     },
     {
@@ -1584,7 +1584,7 @@
       "slug": "genderverse-furcon",
       "name": "Genderverse FurCon",
       "path": "data/conventions/genderverse-furcon.json",
-      "sha256": "a3fa8743dc0d95ed6982d921dab2d6220219aa00905acb19e4a8bfa37425e506",
+      "sha256": "77914a2c91df7c5ae2a7b645dbfb9a7dfeeec257f3070461d492430198edc89c",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -1592,7 +1592,7 @@
       "slug": "get-out-the-float",
       "name": "Get Out The Float",
       "path": "data/conventions/get-out-the-float.json",
-      "sha256": "5b207fa03ebb9e647f5a95563d7b7b7861ab250fd2e8931fd0c563c8148724a7",
+      "sha256": "9cfea8e50ac940dada9c786240a7abf5b02f9f19dc678a37e841feea9c97d61a",
       "lastModified": "2026-11-10T01:00:15.862Z"
     },
     {
@@ -1600,7 +1600,7 @@
       "slug": "golden-leaves-con",
       "name": "Golden Leaves Con",
       "path": "data/conventions/golden-leaves-con.json",
-      "sha256": "bae22368b340f81bad83a229b31123824d2f926ac196ca886c65ef24d02ec7a9",
+      "sha256": "79fbae2c32c1354cfb8322d0b9ec41c1d104c58c731c99b00608cd5172ebd5f4",
       "lastModified": "2026-11-01T17:07:41.112Z"
     },
     {
@@ -1608,7 +1608,7 @@
       "slug": "golden-state-fur-con",
       "name": "Golden State Fur Con",
       "path": "data/conventions/golden-state-fur-con.json",
-      "sha256": "7f29c4f8ef5e41cd6cf8f534580070850e953e5d95579e91de2d8093ed7f1e6f",
+      "sha256": "58351bda4973e1f6dbe6bff5f6871dd7698c3325a27e25d491d97f2a4f123b78",
       "lastModified": "2026-11-01T17:07:15.356Z"
     },
     {
@@ -1616,7 +1616,7 @@
       "slug": "goldenhorn",
       "name": "GoldenHorn",
       "path": "data/conventions/goldenhorn.json",
-      "sha256": "ef26f328f32fc0d1f018d5fcca3f18baad713d325a71ea243d5cfe6182db5c84",
+      "sha256": "60c58e9ae4ab5c536560e7afad3689ae2d8d274dfc1b4f1de078de42e46cbb79",
       "lastModified": "2026-11-24T03:32:48.818Z"
     },
     {
@@ -1624,7 +1624,7 @@
       "slug": "great-lakes-fur-con",
       "name": "Great Lakes Fur Con",
       "path": "data/conventions/great-lakes-fur-con.json",
-      "sha256": "d1c05b04d8bc0d806f94a89152f72ec3704ee6582b99773fd0b4a67bea13ecfc",
+      "sha256": "57701b10380dca5b84ee192ff5b094d884739d1c67330bb641fdab27ebf58049",
       "lastModified": "2026-11-01T17:17:39.539Z"
     },
     {
@@ -1632,7 +1632,7 @@
       "slug": "h-con",
       "name": "H-Con",
       "path": "data/conventions/h-con.json",
-      "sha256": "3fa34236ed006bbfddae3a2e87f9e6de6f5cf85e0a9b3d6858fa3b3052a8583b",
+      "sha256": "84cc3c7a37029e186f5f066292e801327dc36ca7719ecd9b682c600de08e51b0",
       "lastModified": "2026-11-01T17:12:30.150Z"
     },
     {
@@ -1640,7 +1640,7 @@
       "slug": "hac-young-summerhosting",
       "name": "HAC#young: SummerHosting",
       "path": "data/conventions/hac-young-summerhosting.json",
-      "sha256": "f7e1f69a52130f4252d5813a708ab4aca5723ca405817f7adefe9d64ede00c38",
+      "sha256": "daa1eb1e1d7189657cc2a186dc40e53913b610bdbb075d83c49d56f93c9b4fdd",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -1648,7 +1648,7 @@
       "slug": "harbour-city-fur-con",
       "name": "Harbour City Fur Con",
       "path": "data/conventions/harbour-city-fur-con.json",
-      "sha256": "f95cbe72099fba36026fdfd1686a5923ba05fe370d1012117407d73fe5b216c6",
+      "sha256": "6c3845c0f3c82b8e02dbc36f8f08a6ca20b9788820a15ca9d07c7d33106d1c81",
       "lastModified": "2026-11-01T17:17:41.729Z"
     },
     {
@@ -1656,7 +1656,7 @@
       "slug": "heartland-howloween",
       "name": "Heartland Howloween",
       "path": "data/conventions/heartland-howloween.json",
-      "sha256": "e8ffced3b00cff782ee148eea329a1968e3e74a41c0c7a1e300e0993573d11ef",
+      "sha256": "8bc4049d594630295a9d103e94ddfb6ff4922622c602d211fa4d8ab256a09ac4",
       "lastModified": "2026-11-01T17:17:43.907Z"
     },
     {
@@ -1664,7 +1664,7 @@
       "slug": "hi-furry",
       "name": "Hi-Furry",
       "path": "data/conventions/hi-furry.json",
-      "sha256": "84637191e5215076cdd902c13e1b9e365875e55c0efa34abe325f0411c32f1a6",
+      "sha256": "7b7f7612d8547c530b53692c4945b2751bcc86dae2700545a875b14ecc614536",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -1672,7 +1672,7 @@
       "slug": "howlcon",
       "name": "HowlCon",
       "path": "data/conventions/howlcon.json",
-      "sha256": "bfb1e7180df38cfa32a74a4e7a17bc114458ca7f9cc796d526ef83d6805c42c4",
+      "sha256": "e1226dacc338164a6d67e21b5703c69ad38a32c03744044aee62696c40de3e9f",
       "lastModified": "2026-11-01T17:20:17.271Z"
     },
     {
@@ -1680,7 +1680,7 @@
       "slug": "howlfest",
       "name": " Las Vegas Howlfest",
       "path": "data/conventions/howlfest.json",
-      "sha256": "9c822b4b5e6ab754acc8eb40b3a8b8e20d045522efa8fb644c78cf6fe5e30a99",
+      "sha256": "8d1064af7dfe9ef86401a2b482e42d1c0d7cbabe354bf94d4c79be4919c254c6",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -1688,7 +1688,7 @@
       "slug": "howloween",
       "name": "Howloween",
       "path": "data/conventions/howloween.json",
-      "sha256": "a0aa21f81577d8e8e86d1ce9e3602a670173c49a75878519bc1ce1b0bf46d5b0",
+      "sha256": "91c4dcb4290162801d95f8f37d2e445f661d38a28218213f34df907b6f8652fa",
       "lastModified": "2026-11-01T17:14:32.050Z"
     },
     {
@@ -1696,7 +1696,7 @@
       "slug": "ibercon",
       "name": "Ibercon",
       "path": "data/conventions/ibercon.json",
-      "sha256": "b4e55062785b2e667d1bedba8582ff33c7eba4b3614962e3889b53664a9faa21",
+      "sha256": "944bf8a8419f28362a629bff0847aa66ee2851514b424c09a4916ac5a75b7770",
       "lastModified": "2026-11-24T02:51:53.420Z"
     },
     {
@@ -1704,7 +1704,7 @@
       "slug": "indonesia-weekend-anthro-gathering",
       "name": "Indonesia Weekend Anthro Gathering",
       "path": "data/conventions/indonesia-weekend-anthro-gathering.json",
-      "sha256": "2b3afa934703ef3244dd95b5e9cb4bb47e06a1621d694da6145a4a9dfc17da00",
+      "sha256": "532fba551ccc3ac2b09bc9388c0c21e8e68f248ac65d7f9abddc351ce2de1f86",
       "lastModified": "2026-11-24T04:00:13.098Z"
     },
     {
@@ -1712,7 +1712,7 @@
       "slug": "indyfurcon",
       "name": "IndyFurCon",
       "path": "data/conventions/indyfurcon.json",
-      "sha256": "d922b0ab0d13385d157a3e585a57b62987be49f01976cf36f33e61845def6230",
+      "sha256": "c4ae0ff99ea5faebe80abf5b2a6a1a32938ea44263586e86d9d853ac22b81ae3",
       "lastModified": "2026-11-01T17:14:47.811Z"
     },
     {
@@ -1720,7 +1720,7 @@
       "slug": "infurnity",
       "name": "Infurnity",
       "path": "data/conventions/infurnity.json",
-      "sha256": "40fb0b0fb4ed79e68c01f3f2c5ee72bdb6d12c54bbeb92c6c12c510377317502",
+      "sha256": "4ab01e96d83a63c2112d0afadb183dab3a1fd3adb075ea042a19ffe24e8088cd",
       "lastModified": "2026-11-05T23:43:06.785Z"
     },
     {
@@ -1728,7 +1728,7 @@
       "slug": "its-ruff-out",
       "name": "It's Ruff Out",
       "path": "data/conventions/its-ruff-out.json",
-      "sha256": "5899776a0cfddeac256655df8b93997a9410ed48049c9440aadd40729addfac0",
+      "sha256": "41b7d69e3faaeadaa692e3d462f7f9f0a8f3d02e389597b7caff66672fad775e",
       "lastModified": "2026-11-01T17:11:02.379Z"
     },
     {
@@ -1736,7 +1736,7 @@
       "slug": "itty-bitty-fur-con",
       "name": "Itty Bitty Fur Con",
       "path": "data/conventions/itty-bitty-fur-con.json",
-      "sha256": "cea98a107bb310023854b3992659527a67fad70681825bc63c36d9487ad42bd9",
+      "sha256": "ebb66b0bd809bd0693dcf435b9c86ab447afb39b8e40ebd171d4c1ff60bee28b",
       "lastModified": "2026-11-01T17:05:15.694Z"
     },
     {
@@ -1744,7 +1744,7 @@
       "slug": "japan-meeting-of-furries",
       "name": "Japan Meeting of Furries",
       "path": "data/conventions/japan-meeting-of-furries.json",
-      "sha256": "91ce977ffe932080dc55156ec6802e85621ddad99e1869aefdff04b6f242991e",
+      "sha256": "19da50251b6c9764d0dc2a06fdfc83b29703fbcf99b83cd1a3512980b8c43c2d",
       "lastModified": "2026-11-01T17:07:59.169Z"
     },
     {
@@ -1752,7 +1752,7 @@
       "slug": "just-fur-the-weekend",
       "name": "Just Fur The Weekend",
       "path": "data/conventions/just-fur-the-weekend.json",
-      "sha256": "1b490a68965ddd6709d807d5b689d8cbb4298b6805ff4a44c9b07e063d7356aa",
+      "sha256": "57d8a1087d96004bbc5537a3c1fbedc1401fe223b1f4c47405c8d4f9bf1475be",
       "lastModified": "2026-11-01T17:08:37.164Z"
     },
     {
@@ -1760,7 +1760,7 @@
       "slug": "kansas-furcon",
       "name": "Kansas Furcon",
       "path": "data/conventions/kansas-furcon.json",
-      "sha256": "77d81f6944beac5b35a4753ed8174e8cc87d059b69ccc2be161d54166b7e637c",
+      "sha256": "3b63ee267effe57711b6045028f00bb17ec655c66a997a7f0ad60a3cb4dd9747",
       "lastModified": "2026-11-01T17:17:56.595Z"
     },
     {
@@ -1768,7 +1768,7 @@
       "slug": "kemocon",
       "name": "Kemocon",
       "path": "data/conventions/kemocon.json",
-      "sha256": "7c871e88a8f8c10390b6609545a4bbf4ef51d2bcee7b755d97a7c81c4b97d133",
+      "sha256": "57ddb260eb65a540cc705e3bd42d36124cc1ae3d7a681abfbcef8858a8bd3314",
       "lastModified": "2026-11-01T17:10:41.788Z"
     },
     {
@@ -1776,7 +1776,7 @@
       "slug": "kemoket",
       "name": "Kemoket",
       "path": "data/conventions/kemoket.json",
-      "sha256": "21f569dae20cb1deed37fc79c83c6561c6e731fc7b012e2a8c2d967879e209ea",
+      "sha256": "2d5b990bbbaf48f4def88fb7612758a8fe8b4957cec26d16ab10dc6ad6c40139",
       "lastModified": "2026-11-01T17:14:11.372Z"
     },
     {
@@ -1784,7 +1784,7 @@
       "slug": "kraz",
       "name": "KRAZ",
       "path": "data/conventions/kraz.json",
-      "sha256": "77e6d9d8f69a01e45b81a9eccf38b51be6be13ce23b8dfb09aa46e455174e957",
+      "sha256": "c4eac5be5b0ebbb1237f41b9cf573ca2dcda5bb3327b85a58407c19da71095e8",
       "lastModified": "2026-11-01T17:08:32.488Z"
     },
     {
@@ -1792,7 +1792,7 @@
       "slug": "la-kdd",
       "name": "LA KDD",
       "path": "data/conventions/la-kdd.json",
-      "sha256": "60dd214e0338b1e43d87e530ad047816efc29cccbacb287ce003f5e911b5e8b7",
+      "sha256": "be8decffec960ca89d202cc16995f3586b03265d7fb2354ac21ef781930470f3",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -1800,7 +1800,7 @@
       "slug": "lakeside-furs",
       "name": "Lakeside Furs",
       "path": "data/conventions/lakeside-furs.json",
-      "sha256": "84df67ef5291e4860e0e3c8ef06e382e090cbd97a064a3012f32999361a11a60",
+      "sha256": "3839072e13d7f3004babdd59b8e4dc39c5bd2b6ba3f1e7887fe8a9c8ac4f2f64",
       "lastModified": "2026-11-01T17:17:57.013Z"
     },
     {
@@ -1808,7 +1808,7 @@
       "slug": "las-vegas-fur-con",
       "name": "Las Vegas Fur Con",
       "path": "data/conventions/las-vegas-fur-con.json",
-      "sha256": "422d83cc3d70e3d35246eab4abfb4cf75993bc747433ebdaa201f8b2e098626c",
+      "sha256": "13b73ef840bbaa12d7a38b0847066313f579fe856550dd675d7facbb64ac5001",
       "lastModified": "2026-11-01T17:15:04.448Z"
     },
     {
@@ -1816,7 +1816,7 @@
       "slug": "les-furfurieux",
       "name": "Les Furfurieux",
       "path": "data/conventions/les-furfurieux.json",
-      "sha256": "7c4783dd53006f4f4c8f9e8fe318f59ac9a8417951bcc0281376305655355f61",
+      "sha256": "a4fd915fb168b218cc3248d9aa5ae3638f20232a2588daffa93c7db42d697ded",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -1824,7 +1824,7 @@
       "slug": "lethfuridge-mini-con",
       "name": "LethFURidge Mini-Con",
       "path": "data/conventions/lethfuridge-mini-con.json",
-      "sha256": "bd9f1135cb891958c57cf7c1abaaff148a6a9b60d354d3c13427cb4a62270d93",
+      "sha256": "8aabd6374c9425372c1e3b7496b968bd63380e07863b63996b89438c75d90d13",
       "lastModified": "2026-11-19T03:00:18.773Z"
     },
     {
@@ -1832,7 +1832,7 @@
       "slug": "little-island-furcon",
       "name": "Little Island Furcon",
       "path": "data/conventions/little-island-furcon.json",
-      "sha256": "45476abd16e78ccf8a986dd2ecc2655896513d0485b5d4054ae12c17a9d6d9c6",
+      "sha256": "8c1715b09603f1d718c031eb73eb91fc00717be2d34be0466dbf918f7204543b",
       "lastModified": "2026-12-11T17:00:27.981Z"
     },
     {
@@ -1840,7 +1840,7 @@
       "slug": "lone-star-fur-con",
       "name": "Lone Star Fur Con",
       "path": "data/conventions/lone-star-fur-con.json",
-      "sha256": "298626738fc52a179b765522d02327c0d3f39059322164075a939e1e31784fff",
+      "sha256": "302c0f82101773bf66757d8370b2ccc66f4ebea71da2812194c748db3c5e311e",
       "lastModified": "2026-11-01T17:18:03.227Z"
     },
     {
@@ -1848,7 +1848,7 @@
       "slug": "louisianthro",
       "name": "Louisianthro",
       "path": "data/conventions/louisianthro.json",
-      "sha256": "4a4a87f8d3941236820bbe0f629a3ab0e8d51590de3576dc8382311f53f4800b",
+      "sha256": "b6a1d6f859b1764ff3dbad9fd625cd82864ea19ca29c9a845aa3844b053813dc",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -1856,7 +1856,7 @@
       "slug": "lvivfur",
       "name": "LvivFur",
       "path": "data/conventions/lvivfur.json",
-      "sha256": "8cf45c9b030d09a5d92cfb17e3fee6f9e227092a58e2eaad634a482e5c5691d4",
+      "sha256": "fe9cecbb122276b5fa542fe8a4679be0d06290600d07dc03139e439ce857d009",
       "lastModified": "2026-11-01T17:07:58.436Z"
     },
     {
@@ -1864,7 +1864,7 @@
       "slug": "maltese-fur-con",
       "name": "Maltese Fur-Con",
       "path": "data/conventions/maltese-fur-con.json",
-      "sha256": "39d47e37968f24782f8149c5a48dad1d72c4be7217c9c6129de1ad7419ffc18c",
+      "sha256": "be4d550e571dfb7f59a91c4e44dccf9a95081cc7c6f30f67a89d1d934a464210",
       "lastModified": "2026-11-01T17:18:05.090Z"
     },
     {
@@ -1872,7 +1872,7 @@
       "slug": "maw",
       "name": "Michigan Anthro Weekend",
       "path": "data/conventions/maw.json",
-      "sha256": "6baf6382fdfe0d3322f3ae95de6424ebf74884b0f0ad2e97c1ad6814f00fbc67",
+      "sha256": "49f76b68c50eacbd90d4df5d003a32e88c6c075a56e771188718a0b1a6e3b230",
       "lastModified": "2026-11-01T17:20:36.609Z"
     },
     {
@@ -1880,7 +1880,7 @@
       "slug": "megaplex",
       "name": "Megaplex",
       "path": "data/conventions/megaplex.json",
-      "sha256": "5cff3638bc4d3228654c55177e8dbdf1015ad887e33b96433527209fb02ce237",
+      "sha256": "8abb1c1583e33ecb52e04af8ba61bf51588dc566d952b5aeb2b3dbcb00ea1370",
       "lastModified": "2026-11-01T17:11:31.119Z"
     },
     {
@@ -1888,7 +1888,7 @@
       "slug": "melbourne-fur-con",
       "name": "Melbourne Furry Convention",
       "path": "data/conventions/melbourne-fur-con.json",
-      "sha256": "5184fdcf260b12890378ea648389dd72c7a0ba8a9f07f0bb82a74789f7706384",
+      "sha256": "80c559d29698af5cb69c028e14f8209f27098e9e5b869a1779e92c6ef8c5066a",
       "lastModified": "2026-11-01T17:18:05.830Z"
     },
     {
@@ -1896,7 +1896,7 @@
       "slug": "mephit-fur-meet",
       "name": "Mephit Fur Meet",
       "path": "data/conventions/mephit-fur-meet.json",
-      "sha256": "31f377a9640050fcc668c1b6a328a967a150e49cce6e970397a83aa8229a2a93",
+      "sha256": "51e74db09a49ecbf72c0d4c92e62b48d0d8107bb9329742def11bf7b3802bc28",
       "lastModified": "2026-11-01T17:13:59.831Z"
     },
     {
@@ -1904,7 +1904,7 @@
       "slug": "mephit-mini-con",
       "name": "Mephit Mini Con",
       "path": "data/conventions/mephit-mini-con.json",
-      "sha256": "16586f5ac238edbc454882258c3136b47a4f7b2d22fecfd7764b85bcc4c60579",
+      "sha256": "65ce92c114085c6c2c21f3d02c4e8e7fad90ea71358fa33e215a2a5b8daa85df",
       "lastModified": "2026-11-01T17:05:52.757Z"
     },
     {
@@ -1912,7 +1912,7 @@
       "slug": "midwest-furfest",
       "name": "Midwest FurFest",
       "path": "data/conventions/midwest-furfest.json",
-      "sha256": "4b352d3dc57707984720a058cacb1bb576408428920e36c7e8a02b59e7cbb9e4",
+      "sha256": "21663a35ade38aa77430936802b5c27d54eb0c55653421d6d6d545ff2b50a3cd",
       "lastModified": "2026-12-11T01:11:10.509Z"
     },
     {
@@ -1920,7 +1920,7 @@
       "slug": "midwinter-frolic",
       "name": "Midwinter Frolic",
       "path": "data/conventions/midwinter-frolic.json",
-      "sha256": "d7a241c55eaaaf9849e4315862a31b7482ab8c9cbd7396105b708a30786b1af2",
+      "sha256": "27b42ba6a208d3a108f14d565ae76c731be2bf29edb42e56eae89740464b361b",
       "lastModified": "2026-11-01T17:18:07.398Z"
     },
     {
@@ -1928,7 +1928,7 @@
       "slug": "minicon",
       "name": "MiniCon",
       "path": "data/conventions/minicon.json",
-      "sha256": "c1f67333b5a47fee540bbcc5293054f21ff7504241662dd624c348bf93cd8bf6",
+      "sha256": "d48ca9c0725cf254b19cce5c2c81473ace1ada66e5e7e9628e1e8d5e046073cb",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -1936,7 +1936,7 @@
       "slug": "mission-city-hero-fest",
       "name": "Mission City Hero Fest",
       "path": "data/conventions/mission-city-hero-fest.json",
-      "sha256": "5a8cb8360fb9847bdcc92641e548d45a56b04be3c0c10f64e607ff1ec8946862",
+      "sha256": "0387c6f51d49208d62f8aacaa239e92e0a380d9ed7c817a4db14f58807905d3f",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -1944,7 +1944,7 @@
       "slug": "mnfurs",
       "name": "MNFurs",
       "path": "data/conventions/mnfurs.json",
-      "sha256": "4bc2b5056aa27e473ce73fd14fa4f11a2f8403ed696cbc3600cd00f2d4276b2a",
+      "sha256": "4523dfeed602320bbb11597a8e4a6bacafe16313d1a8667e10a073eda5c0fde5",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -1952,7 +1952,7 @@
       "slug": "montana-anthro-ski-weekend",
       "name": "Montana Anthro Ski Weekend",
       "path": "data/conventions/montana-anthro-ski-weekend.json",
-      "sha256": "fb85d8a43aacd5e08a9c2dec55e76beccedba03201eebf7239a122f2cd81a7dc",
+      "sha256": "d001725a921937e8099e8bf66fad180ab3d27a086b96bbba3067b009fbd5a0a9",
       "lastModified": "2026-12-11T17:00:20.204Z"
     },
     {
@@ -1960,7 +1960,7 @@
       "slug": "morph-parade",
       "name": "Morph Parade",
       "path": "data/conventions/morph-parade.json",
-      "sha256": "6a1a0dba30d7ec4db30f31bf257a4d7bfa6cdf37a09c7c8b17471857708bbf90",
+      "sha256": "e7a72216f75f8564b0ccc60c623c872d9392fc63e581ae043e86637397b4c630",
       "lastModified": "2026-11-01T17:08:39.649Z"
     },
     {
@@ -1968,7 +1968,7 @@
       "slug": "motor-city-furry-con",
       "name": "Motor City Furry Con",
       "path": "data/conventions/motor-city-furry-con.json",
-      "sha256": "546042d49052b31b057b23d53f7b27b4f3e25b8765cdbaf3030504b426b0ca06",
+      "sha256": "e2d434ab07779614dc090fc45e945d31d661e5f6d627ccf41b2f5e3b066235da",
       "lastModified": "2026-11-01T17:08:17.158Z"
     },
     {
@@ -1976,7 +1976,7 @@
       "slug": "muzzled",
       "name": "MUZZLED",
       "path": "data/conventions/muzzled.json",
-      "sha256": "aea85cc266ad85912637ccd0fc62f1c1d2706191853a6a2e6970ec48cebf4b24",
+      "sha256": "db49967e091c9fe3aa9878aad0157b703d7c18d0a26371ef54f489ff36ae15f7",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -1984,7 +1984,7 @@
       "slug": "myfur",
       "name": "MYFurCon",
       "path": "data/conventions/myfur.json",
-      "sha256": "acb35babcaa66aaa6ae56aebaf775a039d475b276b787fdcaa9ae2cb1ae869b8",
+      "sha256": "16a2826248f7fea45559dfeab814b44e4b214b317de2de666dafa6026ebd7cd0",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -1992,7 +1992,7 @@
       "slug": "nackte-furry-camping-con",
       "name": "Nackte Furry Camping Con",
       "path": "data/conventions/nackte-furry-camping-con.json",
-      "sha256": "67b8d0f33333bb556ab89507c7f73f582672d799bcb05dfab2b7c018d6b07ec1",
+      "sha256": "51f725b730677f5949ee7dbd6b8a881ad708d945d29561c69e80c50e3d3ebee4",
       "lastModified": "2026-11-01T17:18:08.132Z"
     },
     {
@@ -2000,7 +2000,7 @@
       "slug": "nashum-furcon",
       "name": "Nashum FurCon",
       "path": "data/conventions/nashum-furcon.json",
-      "sha256": "8569efd46f3abba1aa20efbd0d79de1a250c540d653e9b48ab83d02dd5c2e653",
+      "sha256": "a6babadf93a880613d4310770747bafb995d0e550ac0818c8571222303ef6bf1",
       "lastModified": "2026-12-19T19:00:13.473Z"
     },
     {
@@ -2008,7 +2008,7 @@
       "slug": "neonfur",
       "name": "NeonFur",
       "path": "data/conventions/neonfur.json",
-      "sha256": "2a09f8fbedbde4f3e5cc24bfcaec1317a0aebb1ac0d89d1720933d9a2d77fdd0",
+      "sha256": "13896a63fc7fc552a95e0d3a2210ed27bf4e46004984ce4945e2e5ad26f1816f",
       "lastModified": "2026-11-01T17:08:31.139Z"
     },
     {
@@ -2016,7 +2016,7 @@
       "slug": "nep-dustpaws",
       "name": "NEP DustPaws",
       "path": "data/conventions/nep-dustpaws.json",
-      "sha256": "dee046721613e906573da5a0850f129d98cf93e90cbc890c5d6d005975cb63bd",
+      "sha256": "9d330f405969a5f80039a5fcb084aa708e6a70cb4cbc39dd4eacef6b062f0968",
       "lastModified": "2026-11-01T17:18:10.219Z"
     },
     {
@@ -2024,7 +2024,7 @@
       "slug": "new-anthrodam",
       "name": "New Anthrodam",
       "path": "data/conventions/new-anthrodam.json",
-      "sha256": "b24b518cc8e2cbc883ac5edec65d4614e6ecd849e6d85223d4d8c8636e5f417e",
+      "sha256": "b55df97b9ef98a5fcb51d01741e6d45bc86056fdc0d9f0ce908d731e8d1c35fb",
       "lastModified": "2026-11-28T23:47:13.331Z"
     },
     {
@@ -2032,7 +2032,7 @@
       "slug": "new-years-eve-con",
       "name": "New Year's Eve Con",
       "path": "data/conventions/new-years-eve-con.json",
-      "sha256": "81b1a54988a47d88bb9dd2c3b603c3ad00387bac65a89161c7b22b86766eb227",
+      "sha256": "0401bfd8d34d9ac7088b8cc80ed40e2466377376e7033e2d40075fb0cbb1d284",
       "lastModified": "2026-11-01T17:06:31.392Z"
     },
     {
@@ -2040,7 +2040,7 @@
       "slug": "new-years-furry-ball",
       "name": "New Years Furry Ball",
       "path": "data/conventions/new-years-furry-ball.json",
-      "sha256": "345a5aeb07bdaae1a69db70c4a25c13085bf1ee28c97286175f9b49a15f53586",
+      "sha256": "4faaa1dfd32cd4ced39f3f604dce39dfd0e9796a49ef29d67a8003ecdb3db774",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -2048,7 +2048,7 @@
       "slug": "noctfurnal",
       "name": "Noctfurnal",
       "path": "data/conventions/noctfurnal.json",
-      "sha256": "83630d3e271b30ae1996a3c9b21a3c9d17d92de9736f60f28ae2f8926b21e522",
+      "sha256": "083bf890eb2a2fc2a25c730b16ba080d6e2294d148fb3118a2446aa9c429f7ce",
       "lastModified": "2026-11-01T17:18:11.275Z"
     },
     {
@@ -2056,7 +2056,7 @@
       "slug": "nomadicon",
       "name": "NomadiCon",
       "path": "data/conventions/nomadicon.json",
-      "sha256": "2fe7fa5e9ad527b5df5a738fcbea0b6998a5759f91c38f5f4875455cb5b6b8a6",
+      "sha256": "a106988d8e4fe58e2b41b2638eb60483dd9927668e2a505b2e58a76d024798d3",
       "lastModified": "2026-11-01T17:18:12.220Z"
     },
     {
@@ -2064,7 +2064,7 @@
       "slug": "nordicfuzzcon",
       "name": "NordicFuzzCon",
       "path": "data/conventions/nordicfuzzcon.json",
-      "sha256": "0b80184343f0b2c68ae722d882da348c6985889b09b1ccb7cace3d3c324ff75a",
+      "sha256": "b7d7356a7b2f876bcb8c14d9915314afb3cadb39eff46da731e01774bb6000a1",
       "lastModified": "2026-12-03T20:39:27.670Z"
     },
     {
@@ -2072,7 +2072,7 @@
       "slug": "northern-michigan-furcamp",
       "name": "Northern Michigan FurCamp",
       "path": "data/conventions/northern-michigan-furcamp.json",
-      "sha256": "c84a58301d3f5369cf0d9214e78a34d52b4c84acb0afbe7ce3d5a702b3b97226",
+      "sha256": "a7a4c22bc95881738108ef6487e5d4933878c2e7292043eae5ea28465ff2f0af",
       "lastModified": "2026-11-01T17:18:13.369Z"
     },
     {
@@ -2080,7 +2080,7 @@
       "slug": "northwest-campcon",
       "name": "NorthWest CampCon",
       "path": "data/conventions/northwest-campcon.json",
-      "sha256": "62640e4edb9d90915fa39dd9d7e3cd55fd32684c384e1d93d255028c50ece0c6",
+      "sha256": "32486ded0e7d4d9339cd47df2d4793b4117580e84992613184d456164d74980c",
       "lastModified": "2026-11-01T17:10:34.341Z"
     },
     {
@@ -2088,7 +2088,7 @@
       "slug": "nyff",
       "name": "New Year's Furry Festival",
       "path": "data/conventions/nyff.json",
-      "sha256": "b01ee6beffb4aa732c0b11c30771af9c6546c0e30dc10cc5932928f386d8852d",
+      "sha256": "5fdeef9992c3fb6f5ac25d982c42dae83833bb673d397a8c7ff63ff9015748c6",
       "lastModified": "2026-11-25T01:27:18.848Z"
     },
     {
@@ -2096,7 +2096,7 @@
       "slug": "offf",
       "name": "Osaka Furry Fun Festa",
       "path": "data/conventions/offf.json",
-      "sha256": "3673312a2c47fa3d0cdce56e2f8db18c7f9898927627d788dd4d2ba915f980d2",
+      "sha256": "a9c8362d2eaaf1828bd6f4b38ccdd32257b3e0c10dacd8432bc4c252aa5fcad9",
       "lastModified": "2026-11-01T17:20:19.240Z"
     },
     {
@@ -2104,7 +2104,7 @@
       "slug": "oklacon",
       "name": "Oklacon",
       "path": "data/conventions/oklacon.json",
-      "sha256": "7a63f532f8c25d2157d2921e800bbfd6eb2a0b1eec7a61fb652fdfe35f2f70f4",
+      "sha256": "80c1ba9cb634ad4b5386e9ba47a42b0791b8e45db50abe6620769cd8e5e4a96b",
       "lastModified": "2026-11-01T17:18:15.353Z"
     },
     {
@@ -2112,7 +2112,7 @@
       "slug": "orli-forsztival",
       "name": "Örli Försztivál",
       "path": "data/conventions/orli-forsztival.json",
-      "sha256": "c0b982a60eb63be1502eb34949724ff4254cf10672134a435e37552e8defb46e",
+      "sha256": "6f923990f59c7f80291f7d01fec83e9cdfdbe45334e5d7c61ef28cd44c8a9489",
       "lastModified": "2026-11-01T17:18:23.866Z"
     },
     {
@@ -2120,7 +2120,7 @@
       "slug": "otterdance",
       "name": "Otterdance",
       "path": "data/conventions/otterdance.json",
-      "sha256": "21af38757122c8920bc42f7bee719bbc3dd51754266eb47fcd2cbc9884427d78",
+      "sha256": "1782f40ca227a5cc7cbb50b41497d79e01435df99f8cb7347c9c6465143875f8",
       "lastModified": "2026-11-01T17:18:25.547Z"
     },
     {
@@ -2128,7 +2128,7 @@
       "slug": "painted-desert-fur-con",
       "name": "Painted Desert Fur Con",
       "path": "data/conventions/painted-desert-fur-con.json",
-      "sha256": "551e9ea3f52940d24b6c034cc9f1d2e90f6a82078a38eecf084fffa39490c83b",
+      "sha256": "20574157682e8f86762926bdb2b829de5710b1fa8a2461fa227e2924d4aa56ab",
       "lastModified": "2026-11-01T17:07:30.704Z"
     },
     {
@@ -2136,7 +2136,7 @@
       "slug": "palmetto-anthro-weekend",
       "name": "Palmetto Anthro Weekend",
       "path": "data/conventions/palmetto-anthro-weekend.json",
-      "sha256": "164a4490b41a5c6496eb0f9cbfa5121f9bc0b215d1749d193b8e7bb7ae2d78c7",
+      "sha256": "13a9ee49d4e5c6aac1eab110691d315f0a5777c70e54e00133c53de3b46ad02f",
       "lastModified": "2026-11-01T17:20:42.480Z"
     },
     {
@@ -2144,7 +2144,7 @@
       "slug": "palmetto-fur-the-season",
       "name": "Palmetto Fur The Season",
       "path": "data/conventions/palmetto-fur-the-season.json",
-      "sha256": "b921595af9a9708ad1668d606b23f6263b9162cb9ec17a308e88dfbd0f4a45ad",
+      "sha256": "609f3608e2e72c529b7a6b1eea665a3f11d116b30bac32cceea8cfa1fdb0f06c",
       "lastModified": "2026-11-01T17:18:26.919Z"
     },
     {
@@ -2152,7 +2152,7 @@
       "slug": "party-along-with-anthro-indonesia",
       "name": "Party Along With Anthro Indonesia",
       "path": "data/conventions/party-along-with-anthro-indonesia.json",
-      "sha256": "6175fd376914909d3807545763c6bd68f25d6661f1e3165c0b519344821fe734",
+      "sha256": "2f80e1d2932414925e8fb4964520d36e6e6514ee20638c2b7ebbf9ee3a048217",
       "lastModified": "2026-11-01T17:18:27.657Z"
     },
     {
@@ -2160,7 +2160,7 @@
       "slug": "patas",
       "name": "Patas",
       "path": "data/conventions/patas.json",
-      "sha256": "4e88152fbb54581eae1af57d158b93c78d9c569f24d9e521981c668cd19da606",
+      "sha256": "2e0eadfeb9c21c94b1735e688eac18aa1459b6abd1be9311cf5471a470d3cc88",
       "lastModified": "2026-12-19T22:36:54.171Z"
     },
     {
@@ -2168,7 +2168,7 @@
       "slug": "pawai",
       "name": "Party Along With Anthro Indonesia",
       "path": "data/conventions/pawai.json",
-      "sha256": "389563b36b002bec56eaf15e2384cb6807598b15b5706b6f6dd3a15aa9e14137",
+      "sha256": "04daa310877679d71a074c0957d4cb1d1bdf21da99770dde1fe217dbb6de8fb8",
       "lastModified": "2026-11-01T17:07:09.424Z"
     },
     {
@@ -2176,7 +2176,7 @@
       "slug": "pawcon",
       "name": "PAWCon",
       "path": "data/conventions/pawcon.json",
-      "sha256": "1572d92f1fbce8ee00f847cd21c6551732296583742cd82fd9cb871cf284a903",
+      "sha256": "d1b31705c35c747120b34538cd52f31fc3dbebc53d0f523620efd7c5d1bd21a9",
       "lastModified": "2026-11-11T23:26:00.736Z"
     },
     {
@@ -2184,7 +2184,7 @@
       "slug": "pawercon",
       "name": "Pawercon",
       "path": "data/conventions/pawercon.json",
-      "sha256": "f352a56b896a36a10c6d97b6e8388a19712c06f6215548557dbe314769e4e5d5",
+      "sha256": "19e3e6c63ad8574be3fa2db3a37237a8a41d32450d8c2f9195a102303f21dddc",
       "lastModified": "2026-11-16T00:00:18.841Z"
     },
     {
@@ -2192,7 +2192,7 @@
       "slug": "paws-and-praries",
       "name": "Paws & Prairies",
       "path": "data/conventions/paws-and-praries.json",
-      "sha256": "d0d61722ff6ed43bd4a9a5945270dad1978adb8f8f887739cf62747a54bf2ba0",
+      "sha256": "bb9b15c1b3c8b3fc970ebb3c12b119c05c3520cc5dddca7c8a363d1f7646d2e7",
       "lastModified": "2026-11-01T17:20:41.852Z"
     },
     {
@@ -2200,7 +2200,7 @@
       "slug": "paws-outdoors",
       "name": "Paws Outdoors",
       "path": "data/conventions/paws-outdoors.json",
-      "sha256": "275231bb5125c3313243438459299fbd56655e3ae8326acf6093485cea2e0775",
+      "sha256": "73fff811c9c58473cfa66d937038fbc6d0545f00a7d346205f20fdb0ed181eff",
       "lastModified": "2026-11-01T17:20:28.842Z"
     },
     {
@@ -2208,7 +2208,7 @@
       "slug": "pawska",
       "name": "Pawska",
       "path": "data/conventions/pawska.json",
-      "sha256": "1ec187efe34dd734203a6e7f8cc753df216a0d004fe0c9c0a24deeb7541bb191",
+      "sha256": "7294a078f12252a5e2be40c154f2d65720681fa5b0586a4f5b0d27a8063be36a",
       "lastModified": "2026-11-01T17:18:29.841Z"
     },
     {
@@ -2216,7 +2216,7 @@
       "slug": "pawsome",
       "name": "Pawsome",
       "path": "data/conventions/pawsome.json",
-      "sha256": "78309247bbd7db3cc88ddc111ac022bc627082a7648ae30bd779a5549f507420",
+      "sha256": "754e5455c783fa698bcb679a51f4f22f3ca90381c60654d9f9b1c9f04ab548a4",
       "lastModified": "2026-12-13T00:00:21.184Z"
     },
     {
@@ -2224,7 +2224,7 @@
       "slug": "pawstral",
       "name": "Pawstral",
       "path": "data/conventions/pawstral.json",
-      "sha256": "c2fdfea9fcc395e00f702df153a750da91b41996326dbba4d1d89d49fc04712b",
+      "sha256": "94e2ce24cc02f059054f277423c20965a240f7c92cca3c1d83d7831aae82521c",
       "lastModified": "2026-11-01T17:18:32.959Z"
     },
     {
@@ -2232,7 +2232,7 @@
       "slug": "pawtucky",
       "name": "Pawtucky Fur Con",
       "path": "data/conventions/pawtucky.json",
-      "sha256": "824fa0c04b50c002a639e676b552e22762eff6fb2941a8d200722735509c9dbe",
+      "sha256": "cb60c7a2398fed00b3614fc06272a61713cdbb6a115c39f3a9c5b5c7210aff22",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -2240,7 +2240,7 @@
       "slug": "pfc",
       "name": "Purple Clouds Festival",
       "path": "data/conventions/pfc.json",
-      "sha256": "ffe511d615042931cc77fcb6bba7f7cd4bc50ffc4959d8877c9c4b2e84df57af",
+      "sha256": "65da47b06cb1d20aace48f30e479b7043286670926cb32c9e6a2bdb6f1dd4272",
       "lastModified": "2026-11-01T17:20:22.664Z"
     },
     {
@@ -2248,7 +2248,7 @@
       "slug": "pfg",
       "name": "Poznan Furry Gathering",
       "path": "data/conventions/pfg.json",
-      "sha256": "6915b354b7839010769150bc07eaa2a0294915d71aa8fa22588657eaa7a69f84",
+      "sha256": "a2b9fb72a3d53e265fe20b0fa5e53ac4c30300a392823822aa79bd68103d1958",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -2256,7 +2256,7 @@
       "slug": "philifur",
       "name": "PhiliFur",
       "path": "data/conventions/philifur.json",
-      "sha256": "73dd17e2f406636d7240f4e1855be89ca6bd7be5f05164156a583b4a50e54892",
+      "sha256": "144a42be8c4a4cb3449ed956af178c8335d788b8961082bfb13164333ba760ca",
       "lastModified": "2026-11-01T17:18:34.939Z"
     },
     {
@@ -2264,7 +2264,7 @@
       "slug": "phoenix-valley-con",
       "name": "Phoenix Valley Con",
       "path": "data/conventions/phoenix-valley-con.json",
-      "sha256": "27e243ecdcb002ddce17b7378cae8ca9ba39054a1cb0e7f92623843c532dde35",
+      "sha256": "7260bb40a46a7bfcc787cb84ee3364dc24c1e4829c2a86da84032c33f2e619cc",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -2272,7 +2272,7 @@
       "slug": "pine-fur-con",
       "name": "Pine Fur Con",
       "path": "data/conventions/pine-fur-con.json",
-      "sha256": "492f0329db443cb330975d19516e9ed9f071669184031970c447242912190b7f",
+      "sha256": "6127c1964bedb45e261454d8689abe789cbb49c4c827f1e2f5c907c36c8db8ba",
       "lastModified": "2026-11-01T17:18:37.538Z"
     },
     {
@@ -2280,7 +2280,7 @@
       "slug": "powsup-night",
       "name": "PowsUp! Night",
       "path": "data/conventions/powsup-night.json",
-      "sha256": "a8aa2aa2a97bea00685e2b25453c6ef275e35c4a201a6041f1bccaba571ce748",
+      "sha256": "beb9fafcdb5e524720284ccfcd62cea30ce254dc661d004af8505bca3158686f",
       "lastModified": "2026-11-25T01:31:25.809Z"
     },
     {
@@ -2288,7 +2288,7 @@
       "slug": "pride-unbound-london",
       "name": "Pride Unbound*London",
       "path": "data/conventions/pride-unbound-london.json",
-      "sha256": "a9931750c3834fb2341e61273514eceabba987f190c6cea231ab41282bfbaf42",
+      "sha256": "4b88af21192c9dca1aa0397a20cc9093ed659f77074e289ec985024fa3c1eeac",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -2296,7 +2296,7 @@
       "slug": "quinte-mini-con",
       "name": "Quinte Mini Con",
       "path": "data/conventions/quinte-mini-con.json",
-      "sha256": "2ee19ddd867111b44cb78cd204c7ef9c05f25d1a1d0888ecaa712d28f61407c8",
+      "sha256": "1e34180be672020be3239f6296ba9b4d8285a5ff119d5b3277cbae313faf65a3",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -2304,7 +2304,7 @@
       "slug": "rainfurrest",
       "name": "RainFurrest",
       "path": "data/conventions/rainfurrest.json",
-      "sha256": "35a1a418ac024650f153a54ed1cdc2e778edf0506b764d47a46276428fabb3a1",
+      "sha256": "1adb0a688cccbec77c614759b9710aa80b2a3a9d92b6c17a931ad1678441e010",
       "lastModified": "2026-11-01T17:18:38.996Z"
     },
     {
@@ -2312,7 +2312,7 @@
       "slug": "rbw",
       "name": "Rather Brilliant Weekend",
       "path": "data/conventions/rbw.json",
-      "sha256": "a7741fb3b31a99eb10b38dbd93a67f096cf67c457fa4ac62448dbbefdbd78dcc",
+      "sha256": "09babac6f354a9f4085e68234a353d8a851b74004ddd654f4e5ff9eaa5f4e39d",
       "lastModified": "2026-11-01T17:20:14.780Z"
     },
     {
@@ -2320,7 +2320,7 @@
       "slug": "red-deer-mini-con",
       "name": "Red Deer Mini Con",
       "path": "data/conventions/red-deer-mini-con.json",
-      "sha256": "8bfe1de30610358054c097c96d7eecd5300a0d72dc3abfd306880e426a434de3",
+      "sha256": "990062fafe9b4d31451452acbd7545b72ef2f08dfaca5c6939391195cd4a68c8",
       "lastModified": "2026-11-01T17:12:02.389Z"
     },
     {
@@ -2328,7 +2328,7 @@
       "slug": "reffurence",
       "name": "Reffurence",
       "path": "data/conventions/reffurence.json",
-      "sha256": "fa268dfdf0f5f9507af028edc4bac82956159372a60a237f5831373f9dbf6205",
+      "sha256": "44c7eede9d01cf1d191f636876f39b8d89cbc87cd71ed5aa167c69e2cb8eca15",
       "lastModified": "2026-11-01T17:08:49.139Z"
     },
     {
@@ -2336,7 +2336,7 @@
       "slug": "revolution-furfest-chile",
       "name": "Revolution FurFest Chile",
       "path": "data/conventions/revolution-furfest-chile.json",
-      "sha256": "5cfcfdeb77f6e155bc810cb396317a5caf8f4bc55f94b696302403f278e0c70d",
+      "sha256": "9a7ee278b280e3778123edfcfcc945cd4e4e76c8d0625952cb72bb8402f9ba78",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -2344,7 +2344,7 @@
       "slug": "ring-of-fire",
       "name": "Ring of Fire",
       "path": "data/conventions/ring-of-fire.json",
-      "sha256": "b5a32764c4a91b4ca337ef9a2205571bb44eb05e85e2de4d85e3b9bd07adaad1",
+      "sha256": "efa109d565ff745c0ee03c8f25daf64c9845fc60bfa313054161dc49db07e860",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -2352,7 +2352,7 @@
       "slug": "rocket-city-furmeet",
       "name": "Rocket City FurMeet",
       "path": "data/conventions/rocket-city-furmeet.json",
-      "sha256": "8d47685e90a38bd05a07d084419d60ee7157a69f633f3d301f08af1757d6f8db",
+      "sha256": "be980f4a7d5e90e16bdc4dd885c05d5103b8bbb04a4253370ac8d92d47e6ac1d",
       "lastModified": "2026-11-01T17:18:45.829Z"
     },
     {
@@ -2360,7 +2360,7 @@
       "slug": "rocky-mountain-fur-con",
       "name": "Rocky Mountain Fur Con",
       "path": "data/conventions/rocky-mountain-fur-con.json",
-      "sha256": "628b97c9ae69eacdcf28c1216c488ce6522640c9109e7f6868f1bc49975de1cc",
+      "sha256": "c90d1edfdd75051c59140ba613bc2e5799d2f0a3255973aa920f19cf656442e3",
       "lastModified": "2026-11-01T17:18:53.618Z"
     },
     {
@@ -2368,7 +2368,7 @@
       "slug": "rose-city-fursanity",
       "name": "Rose City Fursanity",
       "path": "data/conventions/rose-city-fursanity.json",
-      "sha256": "b12d085e1496cb03c9f02b62f713294be18cc2dde25f642c4a507d0ba009922d",
+      "sha256": "696cdb513c9ec5a75eee27325d6ab67463be76fb93897f46a27d8440cf1d94f0",
       "lastModified": "2026-11-01T17:19:00.490Z"
     },
     {
@@ -2376,7 +2376,7 @@
       "slug": "rugenfurcon",
       "name": "Rügen Furcon",
       "path": "data/conventions/rugenfurcon.json",
-      "sha256": "b1adde5463d80becb69ec3d08d1053dded8090dd2618f2179a778958c9446378",
+      "sha256": "e2ff298c22a3b90a836eff7fc768a95301ddaae5a36ba26407ffff2818d00594",
       "lastModified": "2026-11-01T17:19:01.251Z"
     },
     {
@@ -2384,7 +2384,7 @@
       "slug": "rusfurence",
       "name": "Rusfurence",
       "path": "data/conventions/rusfurence.json",
-      "sha256": "d3fca37941d09b02527540403956c44d13401bfad59d51e8f61366fa2842cfbe",
+      "sha256": "e864b7767ee9960b98a204461287b206eb072f54efba4c63550395835e01789a",
       "lastModified": "2026-11-01T17:05:29.326Z"
     },
     {
@@ -2392,7 +2392,7 @@
       "slug": "rustys-garage",
       "name": "Rusty's Garage",
       "path": "data/conventions/rustys-garage.json",
-      "sha256": "6d13b12521c18161e48ee19bdaf3d01988e6197645609d75cb524f20365a7037",
+      "sha256": "a4b8d9fa823a1a446b0c8c75221a924efa08ad5111d8dda2a10879d2fed3b964",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -2400,7 +2400,7 @@
       "slug": "santiago-anthro-fest",
       "name": "Santiago Anthro Fest",
       "path": "data/conventions/santiago-anthro-fest.json",
-      "sha256": "443564541f1dafcd6e448c0dd3a98a8696e0a59c06c83d9c1f8b39f69fb8ab68",
+      "sha256": "92f5073df0113f7963c04f0ba97412c2a5db090068b45e5f7fb42db466b14d52",
       "lastModified": "2026-11-01T17:19:01.694Z"
     },
     {
@@ -2408,7 +2408,7 @@
       "slug": "scotiacon",
       "name": "Scotiacon",
       "path": "data/conventions/scotiacon.json",
-      "sha256": "340b8a72a87b9786d051af75fe60b9f44a70a084a1947c20cb53a31c5d55af91",
+      "sha256": "b8faa4ef109e9ea8dcaaec1e9e1ea9440dedf1ab6fe3223cdce62adabacd9273",
       "lastModified": "2026-11-01T17:12:36.254Z"
     },
     {
@@ -2416,7 +2416,7 @@
       "slug": "seafur",
       "name": "SeaFur",
       "path": "data/conventions/seafur.json",
-      "sha256": "2d30ab848ea04cec72e0f02236bd852f975e4ea19b7ae9fec160e7377eeded39",
+      "sha256": "002ab4d98ce849dc8321d0930b8cb6f401fed5d01e0680810e0b465e9bf912dd",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -2424,7 +2424,7 @@
       "slug": "sfj",
       "name": "Sachsen Furs Jahreswechsel",
       "path": "data/conventions/sfj.json",
-      "sha256": "5b33c3cca25ba27fd61d09c45665453ffefc6d4724222a16580c438a630b5081",
+      "sha256": "72d277d974c0bf151f6109e137d71345cf3043d9d4889dfc11dbb4352488448a",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -2432,7 +2432,7 @@
       "slug": "siampaws",
       "name": "SiamPaws",
       "path": "data/conventions/siampaws.json",
-      "sha256": "0ee9b2e84243e79ac5f784f0e63f155a49347e1babb32b1ad2d6aa2ac456099a",
+      "sha256": "e5161b05087bc0e919bc51f925888366642a4fe57cca9dca2bb8864ca7b47054",
       "lastModified": "2026-11-01T17:20:20.791Z"
     },
     {
@@ -2440,7 +2440,7 @@
       "slug": "silfur",
       "name": "SilFur",
       "path": "data/conventions/silfur.json",
-      "sha256": "650c3fc28f3ad98220469a5306b0074300f3b7d9bb875ab5a12efdd3509f6e9d",
+      "sha256": "7e310ebee1c14479b7bb61e3beec6211d420a7087933ce5b0b0d9b011783d3aa",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -2448,7 +2448,7 @@
       "slug": "sillycon",
       "name": "SillyCon",
       "path": "data/conventions/sillycon.json",
-      "sha256": "013ff8b5630dbf0a0acc2736ae188df283cce9a652db578a8e7fd24d3ee486d1",
+      "sha256": "fd0e6b6e4f6acfe70b071458fa6cb4fd289a66336262cfbb1ed9bd5612c0c1af",
       "lastModified": "2026-11-01T17:14:59.721Z"
     },
     {
@@ -2456,7 +2456,7 @@
       "slug": "sin-city-murr-con",
       "name": "Sin City Murr Con",
       "path": "data/conventions/sin-city-murr-con.json",
-      "sha256": "6973bb8d9833434192ab83414c9b59e512a24b3bd3c7b48ab2dd91faeff37e5a",
+      "sha256": "e709969d6e8a65aaadc41b60bb6bc8ee29979d08dc6c6971dc6d54e73ba91f87",
       "lastModified": "2026-11-01T17:13:41.044Z"
     },
     {
@@ -2464,7 +2464,7 @@
       "slug": "slofluffcon",
       "name": "SloFluffCon",
       "path": "data/conventions/slofluffcon.json",
-      "sha256": "255df2bec933a8fe12ec5816d72bf29eb6faef645c238451eb1768ff57f109ea",
+      "sha256": "a009ac65dae58b3722ab9e07e45a207e4d0ddc53fceddcb1f1ea37643f2e1320",
       "lastModified": "2026-11-01T17:19:02.769Z"
     },
     {
@@ -2472,7 +2472,7 @@
       "slug": "soda-city-fur-con",
       "name": "Soda City Fur Con",
       "path": "data/conventions/soda-city-fur-con.json",
-      "sha256": "743676a879baaa144606eee9beaf03cd700db390b71be1377b2487ed0337fa98",
+      "sha256": "2871c75685d0fb2ff67f1385499741a737934b185b49ac8c25aae674bf7ea457",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -2480,7 +2480,7 @@
       "slug": "south-afrifur",
       "name": "South Afrifur",
       "path": "data/conventions/south-afrifur.json",
-      "sha256": "02184363d27d009440b5d9ca22cc34c717eb7b461edff4a970fda6a2ffcedd6b",
+      "sha256": "3a96e1098424787143e8e32fae366f0fa12c941b0b5ce24052829a6723d76fa5",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -2488,7 +2488,7 @@
       "slug": "southern-paws",
       "name": "Southern Paws",
       "path": "data/conventions/southern-paws.json",
-      "sha256": "7b0b9a7922d16867f29e383f093087f8c176a0ce27f694355160ec2a75440c42",
+      "sha256": "27037e33bfac207c9c608ec2493585374a1c302b90254e9672534c4ec3859eae",
       "lastModified": "2026-11-01T17:14:42.526Z"
     },
     {
@@ -2496,7 +2496,7 @@
       "slug": "spokanthro",
       "name": "SpokAnthro",
       "path": "data/conventions/spokanthro.json",
-      "sha256": "4ccc72e228faa053b1a0e927c2586ddc0bbd0cf6bcb508a7d115eeb39048e22e",
+      "sha256": "3c1f3919a0a11d7c8ac59a933fbd4d47ca6166003280c490e364e82becd5d108",
       "lastModified": "2026-11-01T17:14:41.275Z"
     },
     {
@@ -2504,7 +2504,7 @@
       "slug": "spooktacufur",
       "name": "Spooktacufur",
       "path": "data/conventions/spooktacufur.json",
-      "sha256": "192f12747db6e9d4bb5fd7ec0ed1366a6690564a1eead3b529f225fefe8d29b9",
+      "sha256": "f43c1c325d6d505cfcf7549470b52c8ac1ddc9c11c46174945d2d525589f95e9",
       "lastModified": "2026-11-01T17:19:05.577Z"
     },
     {
@@ -2512,7 +2512,7 @@
       "slug": "spring-fur-con",
       "name": "SpringFurCon",
       "path": "data/conventions/spring-fur-con.json",
-      "sha256": "c606072e5a74a9b36f6774a0920f700f36547c70a8c5d3313edebf74b6a9e2f7",
+      "sha256": "7cb196591edbf64d529ce2d354be60f78228de8c11037d9f3e7d08ee2a70245b",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -2520,7 +2520,7 @@
       "slug": "stratosfur",
       "name": "StratosFur",
       "path": "data/conventions/stratosfur.json",
-      "sha256": "17fd13ccc4dcbad1de51e929209615b880e99e743f7edbb30ece831723dce9bd",
+      "sha256": "eba4b7fea845992bacb3a63d90ea25b5c9e08bb8de949debc9c569910575b94a",
       "lastModified": "2026-11-01T17:19:07.041Z"
     },
     {
@@ -2528,7 +2528,7 @@
       "slug": "super-furry-fusion",
       "name": "Super Furry Fusion",
       "path": "data/conventions/super-furry-fusion.json",
-      "sha256": "4c4a834e7da070f34c5c10bc022e03cace80e2df865d13a50c155d54d20ea87c",
+      "sha256": "ee0363396eb64d3afc9a55a096e0f59416d9b96ce36c5b558838b4aa87a705e6",
       "lastModified": "2026-11-01T17:19:11.827Z"
     },
     {
@@ -2536,7 +2536,7 @@
       "slug": "tails-and-tornadoes",
       "name": "Tails and Tornadoes Fur Con",
       "path": "data/conventions/tails-and-tornadoes.json",
-      "sha256": "337de080fcbebb238589ad53d589d07df342466b3d0a028bc53d7bcb49dc0628",
+      "sha256": "aaea42004d2906b0c60bd1cef833d9a277769899573f84595d669583f35ac7c9",
       "lastModified": "2026-11-01T17:19:14.022Z"
     },
     {
@@ -2544,7 +2544,7 @@
       "slug": "tails-of-summer",
       "name": "Tails of Summer",
       "path": "data/conventions/tails-of-summer.json",
-      "sha256": "ef276b3506e0b830b849037a3d72f6983eec80abd48dfe38b587aad9bec1336c",
+      "sha256": "50541148fbf9ac3a9982f84a6f230ed8c6ff487699cd85877475b2084e106cf0",
       "lastModified": "2026-11-01T17:20:32.457Z"
     },
     {
@@ -2552,7 +2552,7 @@
       "slug": "techfurmeet",
       "name": "TechFurMeet",
       "path": "data/conventions/techfurmeet.json",
-      "sha256": "f30d5fa877c296b096f973fb0535c15ae4774370e356736776ac2dc37d9e9850",
+      "sha256": "7cb2f2b1c6f7b97172bf360d1fa90555dbcaa3776fd46708ca179b1a3719e324",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -2560,7 +2560,7 @@
       "slug": "thaitails",
       "name": "Thaitails",
       "path": "data/conventions/thaitails.json",
-      "sha256": "e0acc638c3c685a1334cdd4b423abe9e214138c3ada5b67d33f500df32376e95",
+      "sha256": "70e58df3bea1196d0030e5099861c4f2b2d80be3b06fd6731e828598283eec75",
       "lastModified": "2026-11-01T17:12:14.840Z"
     },
     {
@@ -2568,7 +2568,7 @@
       "slug": "trashcan",
       "name": "TrashCån",
       "path": "data/conventions/trashcan.json",
-      "sha256": "b5cfe897738f3a7f99deb7a84fe3efa98700c38f0f1e50c0979b6dc0e9bac66b",
+      "sha256": "810cfb877cbe34376f558f8a412d758edd1305097ff5bf7e5d9d5a7848615125",
       "lastModified": "2026-11-16T15:39:40.257Z"
     },
     {
@@ -2576,7 +2576,7 @@
       "slug": "tropical-furry-islands",
       "name": "Tropical Furry Islands",
       "path": "data/conventions/tropical-furry-islands.json",
-      "sha256": "063602cb53d4edae16f17baa341d51f15b0791ce3e843b175ec289f41d679d77",
+      "sha256": "e9eece453c6b8fc9cafed84fcf1ee24aad1d5a00b653ba955a5a0dd1947be6b7",
       "lastModified": "2026-11-22T23:00:13.561Z"
     },
     {
@@ -2584,7 +2584,7 @@
       "slug": "tropicon",
       "name": "Tropicon",
       "path": "data/conventions/tropicon.json",
-      "sha256": "1e8ac6884c950dd7ec6617e3f85e8c53563814fb7bbd35870ec6b6617576c520",
+      "sha256": "868924c04c5c6e2c6444a940b05a4a6a1c3f02c26467a811648ed0df1db9de31",
       "lastModified": "2026-11-01T17:19:21.710Z"
     },
     {
@@ -2592,7 +2592,7 @@
       "slug": "unfurgettable-taiwan-furry-gathering",
       "name": "Unfurgettable Taiwan Furry Gathering",
       "path": "data/conventions/unfurgettable-taiwan-furry-gathering.json",
-      "sha256": "5712d135eab85ddb1a779c7cb6d2582eb9a85596f2fa1fb0342724b348e8f197",
+      "sha256": "768e8f48567591caa6393d2fdbb67d68742f194d59b2480e65bb1bd474297336",
       "lastModified": "2026-11-01T17:19:23.387Z"
     },
     {
@@ -2600,7 +2600,7 @@
       "slug": "united-furry-convention",
       "name": "United Furry Convention",
       "path": "data/conventions/united-furry-convention.json",
-      "sha256": "529fa9079eab7cb94f0ad53329561e0c67e99c8178e12fae6f4089dff43f01a8",
+      "sha256": "691643d6e74e7b8f1e664cd185611d76b018771f7bea663692386f2f2c9f483f",
       "lastModified": "2026-11-08T18:00:15.099Z"
     },
     {
@@ -2608,7 +2608,7 @@
       "slug": "vancoufur",
       "name": "VancouFur",
       "path": "data/conventions/vancoufur.json",
-      "sha256": "5522f77177a36be112fd8de4a39cebd038ef4324433d3f68252b57d2ffdfef18",
+      "sha256": "9bd312fc4063a8877bd87b05dccb65b9ef328119987f6aa059362f6815d05bbd",
       "lastModified": "2026-11-03T23:33:30.468Z"
     },
     {
@@ -2616,7 +2616,7 @@
       "slug": "waff",
       "name": "West Aussie Fur Frenzy",
       "path": "data/conventions/waff.json",
-      "sha256": "d0f72f743408be31d8afe2acf709dfde3f1f6d442c0277a7753353cf3c2d6c93",
+      "sha256": "198baf6fa476c5ef424bbfc908fb3739edbb5b1d15dc75ca974fc51961600dbb",
       "lastModified": "2026-11-01T17:04:27.539Z"
     },
     {
@@ -2624,7 +2624,7 @@
       "slug": "waldcon",
       "name": "WaldCon",
       "path": "data/conventions/waldcon.json",
-      "sha256": "28ed3b1d6b3a2aa1d65ec49092c3e208c4fde40d76834eb1c6d9de3a4f6187ee",
+      "sha256": "63b9e083f45405df8483dd4da23a780f7c815e6e9594beda94b3fb8d165b36c6",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -2632,7 +2632,7 @@
       "slug": "watauga-county-furry-convention",
       "name": "Watauga County Furry Convention",
       "path": "data/conventions/watauga-county-furry-convention.json",
-      "sha256": "f78e14a86850c6134dc05a49a8554db9c505ec1f0f821cf64f037b40ca956767",
+      "sha256": "4fb55343c4c36e99ca4aaefbe227d6b1b127620c46235d0671fa5c273eeaf441",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -2640,7 +2640,7 @@
       "slug": "westside-con",
       "name": "Westside-Con",
       "path": "data/conventions/westside-con.json",
-      "sha256": "183d52500de3ffe6238bfb7c46d8546f29b1e39d195f9cfdb8676bd0275b973a",
+      "sha256": "492f559a96dcf38ccf6f60ade4bf7b801b9cac4da966050076ce1833062483fe",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -2648,7 +2648,7 @@
       "slug": "wfw",
       "name": "Wild Furloween West",
       "path": "data/conventions/wfw.json",
-      "sha256": "2a8346433409971458f3539835f51eef69d137164d7c2173fa6a27952178ce50",
+      "sha256": "23c2b1446507f2302c04f1f36e0256fbfbf54883d9c7bdcaf2b63893e1b1ceed",
       "lastModified": "2026-11-04T19:58:53.274Z"
     },
     {
@@ -2656,7 +2656,7 @@
       "slug": "what-the-fur",
       "name": "What The Fur",
       "path": "data/conventions/what-the-fur.json",
-      "sha256": "6fef31abb687ada72433a7a5cf6b1c3accac75f859bc8f9229b8050267be7e79",
+      "sha256": "4fc07be8d96631f336450a24e88aa28e2bff51892df7e14e9194e9d4d36a8737",
       "lastModified": "2026-11-01T17:19:24.739Z"
     },
     {
@@ -2664,7 +2664,7 @@
       "slug": "wild-nights",
       "name": "Wild Nights",
       "path": "data/conventions/wild-nights.json",
-      "sha256": "a8486632aa2e9a288619295b20aa348664138f17e11a4140539889269a0fe0f7",
+      "sha256": "f3da8508bcf29c6ddf003e0d7fb19f08c613a5959ce61ee42bfb83188460fd26",
       "lastModified": "2026-11-01T17:06:42.494Z"
     },
     {
@@ -2672,7 +2672,7 @@
       "slug": "wild-north",
       "name": "Wild North",
       "path": "data/conventions/wild-north.json",
-      "sha256": "2ffcdb397f988652ab8be9db91b66c14a50cc58d5e729da7839434ccb07212da",
+      "sha256": "e07134db89080ac83c8239e73109477cac9fce9675ad50c1fb59dd569118d89c",
       "lastModified": "2026-11-01T17:07:36.429Z"
     },
     {
@@ -2680,7 +2680,7 @@
       "slug": "wild-prairie-fur-con",
       "name": "Wild Prairie Fur Con",
       "path": "data/conventions/wild-prairie-fur-con.json",
-      "sha256": "48c3afc426ff65ff7ac121097eac9cb64d2c2ba80de79bd5e526ab224fed1290",
+      "sha256": "fd3514a9c36966baf27d14f1b6f4a0e98821acdbceef4245dca61bd31f4eb7f3",
       "lastModified": "2026-11-01T17:12:03.887Z"
     },
     {
@@ -2688,7 +2688,7 @@
       "slug": "wild-times",
       "name": "Wild Times",
       "path": "data/conventions/wild-times.json",
-      "sha256": "6e0095388c7451b92ae8d126e94869247cc0bc828dfc79b1cdee8dfe20e59ce4",
+      "sha256": "65bc3d6a08a76cf498282c3b7f1f5f44d030a29ac4357c669f7b6685a964315e",
       "lastModified": "2026-11-01T17:19:32.450Z"
     },
     {
@@ -2696,7 +2696,7 @@
       "slug": "wildout",
       "name": "WildOut",
       "path": "data/conventions/wildout.json",
-      "sha256": "0bf2089c28df5ea853c0eb05fae73963ba7d2913baf1fb63d0a6c0df4ddbf288",
+      "sha256": "72e30c2f1cb64e3bbeade6cec6bece5b6b8bb51e3154963481f28d3b656441f9",
       "lastModified": "2026-11-24T03:11:14.673Z"
     },
     {
@@ -2704,7 +2704,7 @@
       "slug": "winter-furry-fusion",
       "name": "Winter Furry Fusion",
       "path": "data/conventions/winter-furry-fusion.json",
-      "sha256": "026b91b984f4ca4af55721d836fea9579d211478b4f44c2ea67e8e81b9b6a473",
+      "sha256": "38f9732a59bc65ad3235ae487750aa503a3747f556b1ff53e79cf46e0925c59b",
       "lastModified": "2026-10-29T03:00:23.802Z"
     },
     {
@@ -2712,7 +2712,7 @@
       "slug": "wisconsin-wilderness-campout",
       "name": "Wisconsin Wilderness Campout",
       "path": "data/conventions/wisconsin-wilderness-campout.json",
-      "sha256": "64ab7071eaa7282a562ce9eb38fc7bf333d2734ab3c5b445f15a67bfed63004a",
+      "sha256": "d2adeb64533c36de0674636be97ee17551b559fcda26bcd5651deeab4c3089dc",
       "lastModified": "2026-11-01T17:07:06.278Z"
     },
     {
@@ -2720,7 +2720,7 @@
       "slug": "woods-flock",
       "name": "Woods Flock",
       "path": "data/conventions/woods-flock.json",
-      "sha256": "fb5974bffa58a7b3f696b0821e7e7d9fc76b605c8efad461fcbab13140f994aa",
+      "sha256": "ba29c54b63d8ab734e0f58f21391181643e2586db57f71f2e9a1079f9668b44a",
       "lastModified": "2026-12-11T17:00:21.693Z"
     },
     {
@@ -2728,7 +2728,7 @@
       "slug": "world-wild-fur-camp",
       "name": "World Wild Fur Camp",
       "path": "data/conventions/world-wild-fur-camp.json",
-      "sha256": "fa3d6d9bf61a4ffdbc33fbb97ecebceb3622a0478c4a8431a8b1eea094f9b37a",
+      "sha256": "ce653e29eea3d158ca6aeb00be9b231712c3cf3088e00f75328bc074d819e3e1",
       "lastModified": "2026-11-01T17:13:24.189Z"
     },
     {
@@ -2736,7 +2736,7 @@
       "slug": "wpafw",
       "name": "Western Pennsylvania Furry Weekend",
       "path": "data/conventions/wpafw.json",
-      "sha256": "611e4ed4f1e931cf90168955683f0ffc48c2e9cfd82480b2b5fe7b2eada8e8ae",
+      "sha256": "70f5e60438ee12dc18a3e2d675d1430d29133b51027e2328678109155d38705c",
       "lastModified": "2026-11-01T17:05:43.143Z"
     },
     {
@@ -2744,7 +2744,7 @@
       "slug": "wuellas-furfest",
       "name": "Wüellas FurFest",
       "path": "data/conventions/wuellas-furfest.json",
-      "sha256": "78f711ea373c71c813e683c9b632c0431fcdaac5d56a8e5f772f0c80c773e13c",
+      "sha256": "bee765c3f420a7fcaa096b04799c9dec6f542b1c97cb16f6c9271fa404bf0fef",
       "lastModified": "2026-11-05T23:50:20.498Z"
     },
     {
@@ -2752,7 +2752,7 @@
       "slug": "wuff",
       "name": "WUFF",
       "path": "data/conventions/wuff.json",
-      "sha256": "8bb784bbdbe295e6b7b39cb9c8597b028106cfe93c75317b85561097751bf1e3",
+      "sha256": "af93f70e1ed1500e6157a8a7367bedfd7223f847478d52a8075204ad94cfd41d",
       "lastModified": "2026-11-01T17:09:01.300Z"
     },
     {
@@ -2760,7 +2760,7 @@
       "slug": "yunyou-island",
       "name": "Yunyou Island",
       "path": "data/conventions/yunyou-island.json",
-      "sha256": "d5212f1060f638c472f331ba3f7b6f7f8e3892f725b0be3ed01965bfc99dfee3",
+      "sha256": "e11416f45d6f839a480ad0cc0b783a67278a7e249ce0478b40c85c95316784af",
       "lastModified": "2026-11-01T17:19:37.164Z"
     },
     {
@@ -2768,7 +2768,7 @@
       "slug": "zampacon",
       "name": "Zampacon",
       "path": "data/conventions/zampacon.json",
-      "sha256": "379249f584384cf151f07574d0f148bfd525b3f7f4124fa208f4c57af0c3458d",
+      "sha256": "cc314d04d7cfc68ec1543f524d21f4b4fd20aa3d0a632b7aeb471fed05547b87",
       "lastModified": "2026-11-01T17:20:38.711Z"
     },
     {
@@ -2776,7 +2776,7 @@
       "slug": "zillercon",
       "name": "Zillercon",
       "path": "data/conventions/zillercon.json",
-      "sha256": "cc5b1701d5211816ea03883e27271810eba3f7f1aed5e3d5ba0b6ec16ce7401b",
+      "sha256": "2b391681da9e763466a445bc96ff8f43a377b526e5119f97362fdfe0ddf6a6ee",
       "lastModified": "2026-11-01T17:13:07.288Z"
     },
     {
@@ -2784,7 +2784,7 @@
       "slug": "zodiacon",
       "name": "ZodiaCon",
       "path": "data/conventions/zodiacon.json",
-      "sha256": "64f00fe7a1883a06ccdaeba8a756013c607550f431c1df0fb22d9900015b6dcc",
+      "sha256": "c0f58e6a722f6a1a5d1ba7fe984ebe71068fa11f7a7a116c7fa03f6346eb2d88",
       "lastModified": "2026-11-01T17:11:17.358Z"
     },
     {
@@ -2792,7 +2792,7 @@
       "slug": "zoniecon",
       "name": "ZonieCon",
       "path": "data/conventions/zoniecon.json",
-      "sha256": "60e50744ba67a12dee93757aeddbcd81c6261cb470d4804ec248721d6a25a350",
+      "sha256": "9d7648d4b39d6b3eb9becda4c88e98e7a1cf2bed5ef9da88d3a5969cc03d769e",
       "lastModified": "2026-11-01T17:19:38.104Z"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgp007hiae0y82f03d2",
   "slug": "nackte-furry-camping-con",
   "name": "Nackte Furry Camping Con",
@@ -22,6 +22,8 @@
       "slug": "nackte-furry-camping-con-2024",
       "name": "Nackte Furry Camping Con",
       "url": "https://consurf.net/nackte-furry-camping-con-2024",
+      "theme": null,
+      "description": "The first event was held March 29 to 31, 2024, at Camp Nackte in Stockdale, Texas, with 55 announced attendees.",
       "address": "Camp Nackte, 1891 County Road 412, Stockdale, TX 78160, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": 55,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3n01fqian0ys42lh0q",
       "slug": "nackte-furry-camping-con-2025",
       "name": "Nackte Furry Camping Con",
       "url": "https://consurf.net/nackte-furry-camping-con-2025",
+      "theme": null,
+      "description": "The second event was held March 28 to 30, 2025, at Camp Nackte, with 54 announced attendees.",
       "address": "Camp Nackte, 1891 County Road 412, Stockdale, TX 78160, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": 54,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,7 +74,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

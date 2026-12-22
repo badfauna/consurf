@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgl0055iae0jny9w2j6",
   "slug": "calfurry",
   "name": "Calfurry",
@@ -22,6 +22,8 @@
       "slug": "calfurry-2025",
       "name": "Calfurry",
       "url": "https://consurf.net/calfurry-2025",
+      "theme": "Calfurry",
+      "description": "The first Calfurry was held May 16 to 18, 2025, at the Glenmore Inn & Convention Centre in Calgary. It had 1,168 attendees and raised C$10,000 for Furball Force Animal Rescue.",
       "address": "Calgary, AB, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Edmonton",
       "attendeeCount": 1168,
       "fursuiterCount": null,
+      "paradeCount": 267,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 10000,
       "charityName": "Furball Force Animal Rescue",
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3h017lian0d92dwy2b",
       "slug": "calfurry-2026",
       "name": "Calfurry",
       "url": "https://consurf.net/calfurry-2026",
+      "theme": "Midway Mayhem",
+      "description": "Calfurry 2026 was themed \"Midway Mayhem\". It had 1,563 attendees and raised C$8,500 for Furball Force Animal Rescue.",
       "address": "Calgary, AB, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "America/Edmonton",
       "attendeeCount": 1563,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 8500,
       "charityName": "Furball Force Animal Rescue",
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmtqolmso0085p601zmf97j87",
       "slug": "calfurry-2027",
       "name": "Calfurry",
       "url": "https://consurf.net/calfurry-2027",
+      "theme": "Fly The Furiendly Skies",
+      "description": "Calfurry 2027 is scheduled for August 13 to 15, 2027, with the announced theme \"The Furiendly Skies\".",
       "address": "Hyatt Regency Calgary, 700 Centre Street South, Calgary, AB T2G 5P6, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": "America/Edmonton",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -87,7 +104,8 @@
       "sources": [],
       "createdAt": "2026-09-07T03:28:58.536Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

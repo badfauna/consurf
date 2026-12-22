@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgp007uiae08tad5xjl",
   "slug": "party-along-with-anthro-indonesia",
   "name": "Party Along With Anthro Indonesia",
@@ -22,6 +22,8 @@
       "slug": "party-along-with-anthro-indonesia-2019",
       "name": "Party Along With Anthro Indonesia",
       "url": "https://consurf.net/party-along-with-anthro-indonesia-2019",
+      "theme": null,
+      "description": "PAWAI 2019 was held July 27 at YELLO Manggarai Jakarta, themed \"Urban Jungle\", with Bandung artists Koku Boku Boo and MinTea as Guests of Honour. It featured two community panels, a Guest of Honor panel, a group photo and fursuit games, with around 120 attendees.",
       "address": "YELLO Hotel, Jalan Minangkabau Timur Raya 9, Setiabudi, South Jakarta 12970, JK, Indonesia",
       "country": "IDN",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Asia/Jakarta",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -42,13 +47,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3100olian00tcfr81s",
       "slug": "party-along-with-anthro-indonesia-2020",
       "name": "Party Along With Anthro Indonesia",
       "url": "https://consurf.net/party-along-with-anthro-indonesia-2020",
+      "theme": null,
+      "description": null,
       "address": "Luminor Hotel, Jalan Mangga Besar Raya, Taman Sari, West Jakarta 11150, Java, Indonesia",
       "country": "IDN",
       "category": "ON_SITE",
@@ -58,7 +66,10 @@
       "timezone": "Asia/Jakarta",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -66,7 +77,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

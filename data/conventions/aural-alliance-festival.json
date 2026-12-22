@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmhnxy2yy0004ia94e60qemzc",
   "slug": "aural-alliance-festival",
   "name": "Aural Alliance Festival",
@@ -22,6 +22,8 @@
       "slug": "aural-alliance-festival-2024",
       "name": "Aural Alliance Festival",
       "url": "https://consurf.net/aural-alliance-festival-2024",
+      "theme": null,
+      "description": "The first Aural Alliance Festival was held August 27 to 28, 2024, at the Kulturzentrum Faust in Hannover, with more than 200 attendees. Musicians Whsprs and Ivycomb and performers CaseJackal and Mailpup were guests of honor, and voice actor Sean Chiplock attended as a celebrity guest. Live performances included artists from M.A.J.I.C. Records and from Aural Alliance itself.",
       "address": "Kulturzentrum Faust, Berdingstraße, 30451 Hanover, Germany",
       "country": "DEU",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/Berlin",
       "attendeeCount": 200,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -44,7 +49,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

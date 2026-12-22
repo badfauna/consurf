@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgo006ziae01r4ts3l0",
   "slug": "ibercon",
   "name": "Ibercon",
@@ -22,6 +22,8 @@
       "slug": "ibercon-2025",
       "name": "Ibercon",
       "url": "https://consurf.net/ibercon-2025",
+      "theme": "2025",
+      "description": "The first Ibercon was held May 1 to 4, 2025, at Rafael Hoteles Atocha in Madrid, themed \"First Con\", with La Gatoteca as its charity.",
       "address": "Rafaelhoteles Atocha, Calle de Méndez Álvaro, 30, 28045 Madrid, Spain",
       "country": "ESP",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/Madrid",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": "La Gatoteca",
       "onlinePlatforms": [],
@@ -58,13 +63,16 @@
           "currency": "EUR",
           "rateCutoff": null
         }
-      ]
+      ],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3j01apian0r7mezbh8",
       "slug": "ibercon-2026",
       "name": "Ibercon",
       "url": "https://consurf.net/ibercon-2026",
+      "theme": "Y2K Nostalgia",
+      "description": "The second Ibercon was scheduled for April 30 to May 3, 2026, at the Novotel Madrid Center, themed \"Y2K Nostalgia\". Furry streamer Max Fluffy was a Guest of Honor, and the charity was Cruz Roja Española.",
       "address": "Novotel Madrid Center, Calle de O'Donnell, 53, 28009 Madrid, Spain",
       "country": "ESP",
       "category": "ON_SITE",
@@ -74,7 +82,10 @@
       "timezone": "Europe/Madrid",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": "Cruz Roja Española",
       "onlinePlatforms": [],
@@ -116,13 +127,16 @@
           "currency": "EUR",
           "rateCutoff": null
         }
-      ]
+      ],
+      "importantDates": []
     },
     {
       "id": "cmvo84o350008k601wuhp5fo7",
       "slug": "ibercon-2027",
       "name": "Ibercon",
       "url": "https://consurf.net/ibercon-2027",
+      "theme": "Summerween",
+      "description": "",
       "address": "Hotel Occidental Aranjuez, Plaza de la Unesco, 2, 28300 Aranjuez, Spain",
       "country": "ESP",
       "category": "ON_SITE",
@@ -132,7 +146,10 @@
       "timezone": "Europe/Madrid",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -159,7 +176,8 @@
           "currency": "EUR",
           "rateCutoff": null
         }
-      ]
+      ],
+      "importantDates": []
     }
   ]
 }

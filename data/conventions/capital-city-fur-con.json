@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgl005biae08agiz7i3",
   "slug": "capital-city-fur-con",
   "name": "Capital City Fur Con",
@@ -22,6 +22,8 @@
       "slug": "capital-city-fur-con-2020",
       "name": "Capital City Fur Con",
       "url": "https://consurf.net/capital-city-fur-con-2020",
+      "theme": null,
+      "description": "The only Capital City Fur Con was held January 2 to 5, 2020, at the Hilton Harrisburg, with the theme \"Candy Shop\". Tuners the Wolf, Saphi, Xusho Wolf, Riley the Fox, Odin Wolf and Made Fur You were the guests of honor.",
       "address": "Hilton Harrisburg, Strawberry Street, Harrisburg, PA 17126, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/New_York",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": "ALS Association",
       "onlinePlatforms": [],
@@ -46,7 +51,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

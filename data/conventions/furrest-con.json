@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmmfsmzx400bomo01mm4gs34y",
   "slug": "furrest-con",
   "name": "Furrest Con",
@@ -22,6 +22,8 @@
       "slug": "furrest-con-2025",
       "name": "Furrest Con",
       "url": "https://consurf.net/furrest-con-2025",
+      "theme": "2025",
+      "description": "",
       "address": "Myla, 08124, Ukraine",
       "country": "UKR",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/Kyiv",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-05-13T01:26:04.499Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmnwjllwl003smc01d286ugau",
       "slug": "furrest-con-2026",
       "name": "Furrest Con",
       "url": "https://consurf.net/furrest-con-2026",
+      "theme": "Wild West",
+      "description": "",
       "address": "Borisfen, Kyiv, 04176, Ukraine",
       "country": "UKR",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "Europe/Kyiv",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -118,7 +129,8 @@
           "currency": "UAH",
           "rateCutoff": "2026-05-31T00:00:00.000Z"
         }
-      ]
+      ],
+      "importantDates": []
     }
   ]
 }

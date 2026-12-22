@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgp0079iae0iis8l9yy",
   "slug": "maltese-fur-con",
   "name": "Maltese Fur-Con",
@@ -22,6 +22,8 @@
       "slug": "maltese-fur-con-2014",
       "name": "Maltese Fur-Con",
       "url": "https://consurf.net/maltese-fur-con-2014",
+      "theme": null,
+      "description": "The Maltese Fur-Con was held August 1 to 3, 2014, at the Boston Logan Hilton Hotel, built around a convention-wide mystery. It had 197 attendees and raised $247.81 for War Dogs.",
       "address": "Hilton Boston Logan Airport, 1 Hotel Drive, Boston, MA 02128, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 197,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 247.81,
       "charityName": "War Dogs",
       "onlinePlatforms": [],
@@ -39,7 +44,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

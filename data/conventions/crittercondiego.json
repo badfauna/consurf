@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmhnz036g0007ia943jaxs2ob",
   "slug": "crittercondiego",
   "name": "CritterConDiego",
@@ -22,6 +22,8 @@
       "slug": "crittercondiego-2000",
       "name": "CritterConDiego",
       "url": "https://consurf.net/crittercondiego-2000",
+      "theme": null,
+      "description": null,
       "address": "San Diego, CA, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Los_Angeles",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3r01jsian02twztfwr",
       "slug": "crittercondiego-2001",
       "name": "CritterConDiego",
       "url": "https://consurf.net/crittercondiego-2001",
+      "theme": null,
+      "description": null,
       "address": "Holiday Inn On The Bay, San Diego, CA, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "America/Los_Angeles",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3r01jtian0dum20m2q",
       "slug": "crittercondiego-2002",
       "name": "CritterConDiego",
       "url": "https://consurf.net/crittercondiego-2002",
+      "theme": null,
+      "description": null,
       "address": "San Diego, CA, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": "America/Los_Angeles",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -87,7 +104,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

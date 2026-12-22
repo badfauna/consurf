@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgq007xiae0bdhdrm8o",
   "slug": "pawsome",
   "name": "Pawsome",
@@ -22,6 +22,8 @@
       "slug": "pawsome-2024",
       "name": "Pawsome",
       "url": "https://consurf.net/pawsome-2024",
+      "theme": "Furry, Unconventional",
+      "description": "The first Pawsome was held October 4 to 7, 2024, at the Bowden Hall Hotel in Gloucester, themed \"Furry, Unconventional\". It sold out the venue's capacity with 228 attendees.",
       "address": "Mercure Gloucester Bowden Hall, Upton St Leonards, Gloucestershire, ENG, United Kingdom",
       "country": "GBR",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/London",
       "attendeeCount": 228,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3f015uian02xvr37jn",
       "slug": "pawsome-2025",
       "name": "Pawsome",
       "url": "https://consurf.net/pawsome-2025",
+      "theme": "Lights, Camera, Action!",
+      "description": "Pawsome 2025 was held October 3 to 6 at the Bowden Hall Hotel, themed \"Lights, Camera, Action!\", with Candy Coated as Guest of Honor. It raised £4,300 for Brook.",
       "address": "Mercure Gloucester Bowden Hall, Upton St Leonards, Gloucestershire, ENG, United Kingdom",
       "country": "GBR",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "Europe/London",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 4393.75,
       "charityName": "Brook",
       "onlinePlatforms": [],
@@ -65,13 +76,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3h017nian0y2pdkq4w",
       "slug": "pawsome-2026",
       "name": "Pawsome",
       "url": "https://consurf.net/pawsome-2026",
+      "theme": "Beach Party",
+      "description": "Pawsome 2026 was scheduled for October 2 to 5 at the Bowden Hall Hotel, themed \"Tiki\", with Pinky Fennec as Guest of Honor and Holly Hedge Animal Sanctuary as the charity.",
       "address": "Mercure Gloucester Bowden Hall, Upton St Leonards, Gloucestershire, ENG, United Kingdom",
       "country": "GBR",
       "category": "ON_SITE",
@@ -81,7 +95,10 @@
       "timezone": "Europe/London",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": "Holly Hedge Animal Sanctuary",
       "onlinePlatforms": [],
@@ -111,13 +128,16 @@
           "currency": "GBP",
           "rateCutoff": null
         }
-      ]
+      ],
+      "importantDates": []
     },
     {
       "id": "cmxl1pyz6008vlh017c4x0zx0",
       "slug": "pawsome-2027",
       "name": "Pawsome",
       "url": "https://consurf.net/pawsome-2027",
+      "theme": "2027",
+      "description": "Pawsome returns in 2027 with the same vibe from 2026. While 2027 won't feature a theme or GoH, the event will double down on the excellent atmosphere it promoted during 2026: UK's biggest furry house party where everyone is invited.",
       "address": "Bowden Hall, Bondend Road, Upton St. Leonards, GL4 8ED, United Kingdom",
       "country": "GBR",
       "category": "ON_SITE",
@@ -127,7 +147,10 @@
       "timezone": "Europe/London",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -137,7 +160,8 @@
       ],
       "createdAt": "2026-12-12T23:28:28.242Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

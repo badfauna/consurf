@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmwsechmn006hnc01po7djrfx",
   "slug": "wildout",
   "name": "WildOut",
@@ -22,6 +22,8 @@
       "slug": "wildout-2026",
       "name": "WildOut",
       "url": "https://consurf.net/wildout-2026",
+      "theme": "Back2Fun",
+      "description": "Introducing Back2Fun, the very first WildOut event!\r\nWhat are you waiting for? Let the beat of the ‘90s take over!\r\n\r\n🎉 Two exclusive venues are waiting for you, including a full-blown club right inside the hotel! Join us for a weekend packed with music, fun, and pure vintage energy!",
       "address": "Via Ponte Nuovo, 42, Pieve di Cento, Bologna, Emilia-Romagna 40066, Italy",
       "country": "ITA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/Rome",
       "attendeeCount": 83,
       "fursuiterCount": 46,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 5,
+      "artistCount": 5,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -41,13 +46,16 @@
       ],
       "createdAt": "2026-11-22T22:49:10.403Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmwseevk9006jnc014hzayy8k",
       "slug": "wildout-2027",
       "name": "WildOut",
       "url": "https://consurf.net/wildout-2027",
+      "theme": "Wild in the woods",
+      "description": "WildOut presents “Wild in the Woods”. For three days, we look forward to welcoming you to an atmosphere where the thrill of mystery and adventure blends with relaxation and fun. You won’t have to think about anything other than switching off and making new friends!\r\n\r\nOur staff prepared everything you need to keep you entertained and help you socialise: video games, board games, a disco open all night (or at least until you run out of energy!) and, of course, a fursuit lounge for anyone who wants to wear their fursuit!\r\n\r\nGet ready for an unforgettable weekend, filled with laughter round the campfire, good company and that feeling of excitement that only an adventure with friends can bring… provided your inexperience doesn’t play any nasty tricks on you! :D",
       "address": "Via Ponte Nuovo, 42, Pieve di Cento, Bologna, Emilia-Romagna 40066",
       "country": "ITA",
       "category": "ON_SITE",
@@ -57,7 +65,10 @@
       "timezone": "Europe/Rome",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": "Fuori le Zampe ODV",
       "onlinePlatforms": [],
@@ -86,7 +97,8 @@
           "currency": "EUR",
           "rateCutoff": null
         }
-      ]
+      ],
+      "importantDates": []
     }
   ]
 }

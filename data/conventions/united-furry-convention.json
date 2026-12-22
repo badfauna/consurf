@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmw849j210000ql012oa61jfy",
   "slug": "united-furry-convention",
   "name": "United Furry Convention",
@@ -22,6 +22,8 @@
       "slug": "united-furry-convention-2026",
       "name": "United Furry Convention",
       "url": "https://consurf.net/united-furry-convention-2026",
+      "theme": "Haunted House",
+      "description": "The first iteration of United Furry Convention was horror themed. With 188 participants, this event debut the UFC name in the Russian Federation. This edition being the premiere, as pointed out by their FAQ, was an invitation only con.",
       "address": "Druzhba Holiday Resort - Gromkovo, Bogorodsky Urban Okrug, Moscow Oblast",
       "country": "RUS",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": null,
       "attendeeCount": 188,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -60,13 +65,16 @@
           "currency": "RUB",
           "rateCutoff": null
         }
-      ]
+      ],
+      "importantDates": []
     },
     {
       "id": "cmw84r6kb000cql018x8h4f48",
       "slug": "united-furry-convention-2027",
       "name": "United Furry Convention",
       "url": "https://consurf.net/united-furry-convention-2027",
+      "theme": "2027",
+      "description": "The second iteration of UFC is set to be in March 11th, 2027. Location and theme not announced yet.",
       "address": "Moscow Oblast, Russia",
       "country": "RUS",
       "category": "ON_SITE",
@@ -76,7 +84,10 @@
       "timezone": "Europe/Moscow",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -86,7 +97,8 @@
       ],
       "createdAt": "2026-11-08T17:52:40.955Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

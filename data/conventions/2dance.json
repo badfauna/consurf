@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmnwk0g800049mc011x2mi3in",
   "slug": "2dance",
   "name": "2Dance",
@@ -22,6 +22,8 @@
       "slug": "2dance-2026",
       "name": "2Dance",
       "url": "https://consurf.net/2dance-2026",
+      "theme": "2026",
+      "description": "",
       "address": "Giesendahlhalle, Im Giesendahl 15, 59071 Hamm, Germany",
       "country": "DEU",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/Berlin",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,7 +44,8 @@
       "sources": [],
       "createdAt": "2026-04-13T02:09:58.104Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

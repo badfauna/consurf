@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmny3q9ew000qsb01c8urtdg8",
   "slug": "muzzled",
   "name": "MUZZLED",
@@ -22,6 +22,8 @@
       "slug": "muzzled-2025",
       "name": "MUZZLED",
       "url": "https://consurf.net/muzzled-2025",
+      "theme": "2025",
+      "description": "",
       "address": "209 Geary Avenue, Old Toronto, Toronto, ON M6H 2C1, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Toronto",
       "attendeeCount": 250,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -46,13 +51,16 @@
           "currency": "CAD",
           "rateCutoff": null
         }
-      ]
+      ],
+      "importantDates": []
     },
     {
       "id": "cmoen3zoo000wmn01p41usz8z",
       "slug": "muzzled-2026-01",
       "name": "MUZZLED",
       "url": "https://consurf.net/muzzled-2026-01",
+      "theme": "2026",
+      "description": "",
       "address": "209 Geary Avenue, Old Toronto, Toronto, ON M6H 2C1, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -62,7 +70,10 @@
       "timezone": "America/Toronto",
       "attendeeCount": 200,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -70,13 +81,16 @@
       "sources": [],
       "createdAt": "2026-04-25T17:55:30.024Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmny3ym6i000ssb01npxrsh2k",
       "slug": "muzzled-2026",
       "name": "MUZZLED",
       "url": "https://consurf.net/muzzled-2026",
+      "theme": "2026",
+      "description": "",
       "address": "The Dopamine Lounge, 2415 Yonge Street, North Toronto, Toronto, ON M4P 2H5, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -86,7 +100,10 @@
       "timezone": "America/Toronto",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -101,13 +118,16 @@
           "currency": "CAD",
           "rateCutoff": null
         }
-      ]
+      ],
+      "importantDates": []
     },
     {
       "id": "cmo4p0ode0005kf01xpscb2to",
       "slug": "muzzled-2026-06",
       "name": "MUZZLED",
       "url": "https://consurf.net/muzzled-2026-06",
+      "theme": "Toronto Pride 2026",
+      "description": "Furries yearn for the rave 👏  So we are happy to announce an EVEN BIGGER VENUE for our pride event, with a 750 person capacity we are excited to be able to host even more of you critters",
       "address": "The Parkdale Hall, 1605 Queen Street West, Suite 3, Toronto, ON M6R 1A9, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -117,7 +137,10 @@
       "timezone": "America/Toronto",
       "attendeeCount": 600,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -131,6 +154,13 @@
           "amount": 30,
           "currency": "CAD",
           "rateCutoff": null
+        }
+      ],
+      "importantDates": [
+        {
+          "id": "cmokivm4x0005mw01chaxpb30",
+          "description": "Ticket Sales Start",
+          "datetime": "2026-05-02T13:00:00.000Z"
         }
       ]
     }

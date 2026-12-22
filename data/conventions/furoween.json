@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgn0064iae02cp03ynz",
   "slug": "furoween",
   "name": "Furoween",
@@ -22,6 +22,8 @@
       "slug": "furoween-2017",
       "name": "Furoween",
       "url": "https://consurf.net/furoween-2017",
+      "theme": null,
+      "description": "Furoween 2017, the first full convention, was held October 27 to 29 at the Best Western Gustaf Fröding Hotel and Konferens in Karlstad, Sweden. Uncle Kage was Guest of Honour, and the charity was Djurskyddet Karlstad, an animal shelter mainly for cats and dogs.",
       "address": "Best Western Gustaf Fröding Hotell & Konferens, Karlstad, Sweden",
       "country": "SWE",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/Berlin",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": "Djurskyddet Karlstad",
       "onlinePlatforms": [],
@@ -41,7 +46,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

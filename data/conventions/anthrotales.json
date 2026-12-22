@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgl004xiae0fp5i5048",
   "slug": "anthrotales",
   "name": "AnthroTales",
@@ -22,6 +22,8 @@
       "slug": "anthrotales-2026",
       "name": "AnthroTales",
       "url": "https://consurf.net/anthrotales-2026",
+      "theme": "The Solstice Symphony",
+      "description": "The first AnthroTales was held May 14 to 17, 2026, at the Van der Valk Hotel Mons Congrès & Spa in Mons, Belgium, with the theme \"The Solstice Symphony\". About 207 people attended.",
       "address": "Mons, WHT, Belgium",
       "country": "BEL",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/Brussels",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmsi5g8ho003wp601bxhdapi2",
       "slug": "anthrotales-2027",
       "name": "AnthroTales",
       "url": "https://consurf.net/anthrotales-2027",
+      "theme": "The Theater of Falsehood",
+      "description": "AnthroTales 2027 has been announced with the theme \"The Theater of Falsehood\".",
       "address": "Mons, WHT, Belgium",
       "country": "BEL",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "Europe/Brussels",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,7 +74,8 @@
       "sources": [],
       "createdAt": "2026-08-06T23:31:02.268Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

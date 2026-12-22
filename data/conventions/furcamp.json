@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgg001iiae0meniht14",
   "slug": "furcamp",
   "name": "FURCAMP",
@@ -22,6 +22,8 @@
       "slug": "furcamp-2019",
       "name": "Furcamp",
       "url": "https://consurf.net/furcamp-2019",
+      "theme": "The Return of the Vikings",
+      "description": "The first FURCAMP, themed \"The Return of the Vikings\", had 46 attendees.",
       "address": "Ribeirão Grande, SP, Brazil",
       "country": "BRA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Sao_Paulo",
       "attendeeCount": 46,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3i018yian05gvotw3p",
       "slug": "furcamp-2020",
       "name": "Furcamp",
       "url": "https://consurf.net/furcamp-2020",
+      "theme": "Cycle of Magic",
+      "description": "FURCAMP 2020, themed \"Cycle of Magic\", had 64 attendees.",
       "address": "Ribeirão Grande, SP, Brazil",
       "country": "BRA",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "America/Sao_Paulo",
       "attendeeCount": 64,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3i018zian0rv6yhfu2",
       "slug": "furcamp-2023",
       "name": "Furcamp",
       "url": "https://consurf.net/furcamp-2023",
+      "theme": "The Machine Revolution",
+      "description": "FURCAMP 2023, themed \"The Machine Revolution\", was held February 18 to 21 in Ribeirão Grande, São Paulo, and was the first edition after the pandemic pause. The story was set in a world of steam and brass where automatons had gained consciousness, and attendees had to recover an artifact called the Heart of the Machines. It had 112 attendees.",
       "address": "Ribeirão Grande, SP, Brazil",
       "country": "BRA",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": "America/Sao_Paulo",
       "attendeeCount": 112,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -87,13 +104,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3a00zkian0ysec3ng2",
       "slug": "furcamp-2024",
       "name": "Furcamp",
       "url": "https://consurf.net/furcamp-2024",
+      "theme": "Neon Nights",
+      "description": "FURCAMP 2024, themed \"Neon Nights\", had 126 attendees.",
       "address": "Ribeirão Grande, SP, Brazil",
       "country": "BRA",
       "category": "ON_SITE",
@@ -103,7 +123,10 @@
       "timezone": "America/Sao_Paulo",
       "attendeeCount": 126,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -111,13 +134,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3d013aian0acvo8tyw",
       "slug": "furcamp-2025",
       "name": "Furcamp",
       "url": "https://consurf.net/furcamp-2025",
+      "theme": null,
+      "description": null,
       "address": "Ribeirão Grande, SP, Brazil",
       "country": "BRA",
       "category": "ON_SITE",
@@ -127,7 +153,10 @@
       "timezone": "America/Sao_Paulo",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -135,13 +164,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3g016xian04aeqhnzw",
       "slug": "furcamp-2026",
       "name": "Furcamp",
       "url": "https://consurf.net/furcamp-2026",
+      "theme": "Legacy of the Corsairs",
+      "description": "FURCAMP 2026 was held February 14 to 17, 2026, over the Carnival holiday, at Acampamento Terra do Saber Premium in Cajamar, São Paulo. The story theme was \"Legacy of the Corsairs\", a pirate adventure. It had 171 attendees and raised R$2,474.70 for charity.",
       "address": "Acampamento Terra do Saber Premium, Cajamar - SP, Brazil",
       "country": "BRA",
       "category": "ON_SITE",
@@ -151,7 +183,10 @@
       "timezone": "America/Sao_Paulo",
       "attendeeCount": 171,
       "fursuiterCount": 31,
+      "paradeCount": 0,
+      "volunteerCount": 5,
       "vendorCount": 14,
+      "artistCount": 0,
       "charityRaised": 2474.7,
       "charityName": null,
       "onlinePlatforms": [],
@@ -166,13 +201,16 @@
           "isMain": true
         }
       ],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmlsvwd1c0007lc01sbaffgc3",
       "slug": "furcamp-2027",
       "name": "Furcamp",
       "url": "https://consurf.net/furcamp-2027",
+      "theme": "Galactic Groove",
+      "description": "FURCAMP 2027 is scheduled for February 5 to 9 at Acampamento Aruanã in Embu-Guaçu, São Paulo, with the theme \"Galactic Groove\".",
       "address": "Acampamento Aruanã, Rua João Antônio Carlos, 250, Embu-Guaçu - SP, Brazil",
       "country": "BRA",
       "category": "ON_SITE",
@@ -182,7 +220,10 @@
       "timezone": "America/Sao_Paulo",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -235,6 +276,13 @@
           "amount": 1250,
           "currency": "BRL",
           "rateCutoff": null
+        }
+      ],
+      "importantDates": [
+        {
+          "id": "cmql3hr3c00f5lh014ug3t2mz",
+          "description": "Live Furcamp - youtube.com/@furcamp",
+          "datetime": "2026-06-20T19:00:00.000Z"
         }
       ]
     }

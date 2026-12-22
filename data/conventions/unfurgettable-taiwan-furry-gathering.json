@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgr008siae02um75izu",
   "slug": "unfurgettable-taiwan-furry-gathering",
   "name": "Unfurgettable Taiwan Furry Gathering",
@@ -22,6 +22,8 @@
       "slug": "unfurgettable-taiwan-furry-gathering-2025",
       "name": "Unfurgettable Taiwan Furry Gathering",
       "url": "https://consurf.net/unfurgettable-taiwan-furry-gathering-2025",
+      "theme": "School Festival",
+      "description": "The first UTFG was held July 19 to 20, 2025, at the Sheraton Hsinchu Hotel, themed \"School Carnival\", with ROOFxLOOP as Guest of Honor. It had 2,010 attendees and raised a total of NT$702,950 for the Be Kind to Animal Association and the Leopard Cat Association of Taiwan.",
       "address": "Sheraton Hsinchu Hotel, 265 Dong Section 1, Guangming 6th Road, Zhubei City 302, Taiwan",
       "country": "TWN",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Asia/Taipei",
       "attendeeCount": 2010,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 702950,
       "charityName": "Be Kind to Animal Association, Leopard Cat Association of Taiwan",
       "onlinePlatforms": [],
@@ -41,13 +46,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmkt5iiek0010qg01ycweq2zk",
       "slug": "unfurgettable-taiwan-furry-gathering-2026",
       "name": "Unfurgettable Taiwan Furry Gathering",
       "url": "https://consurf.net/unfurgettable-taiwan-furry-gathering-2026",
+      "theme": "World Journey",
+      "description": "UTFG 2026 was themed \"World Journey\". It had 2,480 attendees and raised NT$1,159,300 for the Leopard Cat Association of Taiwan.",
       "address": "Sheraton Hsinchu Hotel, 265 Dong Section 1, Guangming 6th Road, Zhubei City 302, Taiwan",
       "country": "TWN",
       "category": "ON_SITE",
@@ -57,7 +65,10 @@
       "timezone": "Asia/Taipei",
       "attendeeCount": 2480,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 1159300,
       "charityName": "Leopard Cat Association of Taiwan",
       "onlinePlatforms": [],
@@ -65,13 +76,16 @@
       "sources": [],
       "createdAt": "2026-01-25T03:00:37.676Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmuc4qg1x002fp601y5xbjn3m",
       "slug": "unfurgettable-taiwan-furry-gathering-2027",
       "name": "Unfurgettable Taiwan Furry Gathering",
       "url": "https://consurf.net/unfurgettable-taiwan-furry-gathering-2027",
+      "theme": "Radiant Stellar",
+      "description": "",
       "address": "Sheraton Hsinchu Hotel, 265 Dong Section 1, Guangming 6th Road, Zhubei City 302, Taiwan",
       "country": "TWN",
       "category": "ON_SITE",
@@ -81,7 +95,10 @@
       "timezone": "Asia/Taipei",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -89,7 +106,8 @@
       "sources": [],
       "createdAt": "2026-09-22T03:43:46.629Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

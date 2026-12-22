@@ -23,7 +23,7 @@
       "format": "uri"
     },
     "schemaVersion": {
-      "const": 3
+      "const": 4
     },
     "release": {
       "type": "string",

@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmho1az6r000bia94r8bpff4z",
   "slug": "f3con",
   "name": "F3 Convention",
@@ -22,6 +22,8 @@
       "slug": "f3con-2012",
       "name": "F3 Convention",
       "url": "https://consurf.net/f3con-2012",
+      "theme": "Escape From the Zoo",
+      "description": "The first F3 Convention was held December 14 to 16, 2012, at the Howard Johnson Inn and Convention Center in Springfield, Missouri, themed \"Escape From the Zoo\". Artist Hazard and fursuiters Calamity Cougar and Okidoki Coyote were Guests of Honor. It had 123 attendees and raised $348 for Safari's Interactive Animal Sanctuary.",
       "address": "Springfield, MO, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": 123,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 348,
       "charityName": "Safari's Interactive Animal Sanctuary",
       "onlinePlatforms": [],
@@ -43,13 +48,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3r01kaian04anaxkjy",
       "slug": "f3con-2013",
       "name": "F3 Convention",
       "url": "https://consurf.net/f3con-2013",
+      "theme": "Part Deux: 80's Remixed!",
+      "description": "F3 Convention 2013 was held December 13 to 16 in Branson, Missouri, themed \"Part Deux: 80's Remixed!\". Bucktown Tiger was Guest of Honor, with special guests A Dozen Dead Furs, Tracer Moonshadow and The Furry Drama Show. It had 55 attendees, 20 of them in the fursuit parade, and raised over $800 for the National Tiger Sanctuary.",
       "address": "Branson, MO, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -59,7 +67,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": 55,
       "fursuiterCount": null,
+      "paradeCount": 20,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 1021.75,
       "charityName": "National Tiger Sanctuary",
       "onlinePlatforms": [],
@@ -69,13 +80,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3r01kbian0ron2qxul",
       "slug": "f3con-2014",
       "name": "F3 Convention",
       "url": "https://consurf.net/f3con-2014",
+      "theme": "Memes: It C4m3 Fr0m teh Intarwebz!!1",
+      "description": "F3 Convention 2014 was held November 20 to 23 in Springfield, Missouri, themed \"Memes: It C4m3 Fr0m teh Intarwebz!!1\". OzFoxes and Telephone were Guests of Honor, with special guests including Furry Drama Show, Tracer Moonshadow, Bucktown Tiger and Bound by Fire, who presented a poi-spinning show.",
       "address": "Springfield, MO, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -85,7 +99,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -96,7 +113,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

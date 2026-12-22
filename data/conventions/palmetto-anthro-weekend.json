@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cms9ungdr006pp601z9vgwgqh",
   "slug": "palmetto-anthro-weekend",
   "name": "Palmetto Anthro Weekend",
@@ -22,6 +22,8 @@
       "slug": "palmetto-anthro-weekend-2027",
       "name": "Palmetto Anthro Weekend",
       "url": "https://consurf.net/palmetto-anthro-weekend-2027",
+      "theme": "2027",
+      "description": "We'll have a weekend packed FULL of events and activities, including a full dealers den and artist alley, fursuit runway, panels, fursuit dance competition, and so much more!! Featuring our guest of honor, Wyviryn from Lexington, South Carolina! Come and explore over 8,500 square feet of event space, not including the very spacious lobby, and amenities such as a complimentary shuttle, 2 on-site restaurants, and a bar serving furry-based drinks during the convention",
       "address": "Crowne Plaza Greenville, 851 Congaree Road, Greenville, SC 29607, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -41,7 +46,8 @@
       "sources": [],
       "createdAt": "2026-08-01T04:07:29.020Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgm005qiae04kta9tyl",
   "slug": "free-fur-all",
   "name": "Free Fur All",
@@ -22,6 +22,8 @@
       "slug": "free-fur-all-2022",
       "name": "Free Fur All",
       "url": "https://consurf.net/free-fur-all-2022",
+      "theme": "Getting Back to Our Routes",
+      "description": "The first Free Fur All was held July 29 to 31, 2022, at the Glenpool Conference Center in Glenpool, Oklahoma, with the slogan \"Getting Back to Our Routes\", based on Route 66. Comedian and performer 2, The Ranting Gryphon, was Guest of Honor.",
       "address": "Glenpool, OK, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": 207,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 8000,
       "charityName": null,
       "onlinePlatforms": [],
@@ -44,13 +49,16 @@
       ],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3800xjian0mhykqmur",
       "slug": "free-fur-all-2023",
       "name": "Free Fur All",
       "url": "https://consurf.net/free-fur-all-2023",
+      "theme": "Be my Wingman",
+      "description": "Free Fur All 2023 was held July 28 to 30, themed \"Be my Wingman\". Artist, animator and podcaster Jasonafex and artist Kabier were Guests of Honor, and the charity was Lady Safaris' Zoo.",
       "address": "Glenpool, OK, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -60,7 +68,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": 69,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 6030.13,
       "charityName": "Lady Safaris' Zoo",
       "onlinePlatforms": [],
@@ -73,13 +84,16 @@
       ],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3b010vian0275cqipb",
       "slug": "free-fur-all-2024",
       "name": "Free Fur All",
       "url": "https://consurf.net/free-fur-all-2024",
+      "theme": "Cyberpunk",
+      "description": null,
       "address": "Glenpool, OK, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -89,7 +103,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -97,7 +114,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

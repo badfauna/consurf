@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgq008ciae0hvu5ua49",
   "slug": "santiago-anthro-fest",
   "name": "Santiago Anthro Fest",
@@ -22,6 +22,8 @@
       "slug": "santiago-anthro-fest-2025",
       "name": "Santiago Anthro Fest",
       "url": "https://consurf.net/santiago-anthro-fest-2025",
+      "theme": "Cazadores de la Verdad",
+      "description": "The first Santiago Anthro Fest was held starting February 21, 2025, with the mystery theme \"Cazadores de la Verdad\" (\"Truth Hunters\").",
       "address": "Santiago, RM, Chile",
       "country": "CHL",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Santiago",
       "attendeeCount": 550,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 1844827.59,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3g016zian0j7ltivaw",
       "slug": "santiago-anthro-fest-2026",
       "name": "Santiago Anthro Fest",
       "url": "https://consurf.net/santiago-anthro-fest-2026",
+      "theme": "Cyber Metropolis",
+      "description": "Santiago Anthro Fest 2026 was scheduled for February 26 to March 1, themed \"Cyber Metropolis\" in a cyberpunk style.",
       "address": "Santiago, RM, Chile",
       "country": "CHL",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "America/Santiago",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmucrrs1r003bp601q1l4vq5i",
       "slug": "santiago-anthro-fest-2027",
       "name": "Santiago Anthro Fest",
       "url": "https://consurf.net/santiago-anthro-fest-2027",
+      "theme": "Starlight Stakes",
+      "description": "",
       "address": "Santiago, RM, Chile",
       "country": "CHL",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": "America/Santiago",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -87,7 +104,8 @@
       "sources": [],
       "createdAt": "2026-09-22T14:28:40.000Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

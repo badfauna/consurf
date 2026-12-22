@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmua2rto1001fp601jjao4c8z",
   "slug": "fox-den-con",
   "name": "Fox Den Con",
@@ -22,6 +22,8 @@
       "slug": "fox-den-con-2027",
       "name": "Fox Den Con",
       "url": "https://consurf.net/fox-den-con-2027",
+      "theme": "Cult Of The Fox",
+      "description": "For eons the furries have toiled under the thumb of the normies. But on a casual hike through rural Egypt, our glorious prophet Whiskersnoot found a holy scroll that told of a special furry who would usher in a golden age for furries everywhere. Her name is Maggie, and with your help, we can summon her! The scroll didn’t specify what sort of ritual would attract her to our realm, however, and our three Sages disagree on how to attempt it. So join us and help us decide how to summon The Great Vixen!",
       "address": "DoubleTree by Hilton Hotel Denver, 3203 Quebec Street, Denver, CO 80207, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Denver",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -62,7 +67,8 @@
           "currency": "USD",
           "rateCutoff": null
         }
-      ]
+      ],
+      "importantDates": []
     }
   ]
 }

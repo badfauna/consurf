@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgl0058iae0s9fxzcuf",
   "slug": "cmt",
   "name": "Camp Mani-Toebeans",
@@ -22,6 +22,8 @@
       "slug": "camp-mani-toebeans-2023",
       "name": "Camp Mani-Toebeans",
       "url": "https://consurf.net/camp-mani-toebeans-2023",
+      "theme": "It came from the Red River…",
+      "description": null,
       "address": "Onanole, MB, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Winnipeg",
       "attendeeCount": 19,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3h018eian0qncqeikq",
       "slug": "camp-mani-toebeans-2024",
       "name": "Camp Mani-Toebeans",
       "url": "https://consurf.net/camp-mani-toebeans-2024",
+      "theme": "Uh-OwO!",
+      "description": null,
       "address": "Onanole, MB, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "America/Winnipeg",
       "attendeeCount": 25,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3f0155ian020nr2ohi",
       "slug": "camp-mani-toebeans-2025",
       "name": "Camp Mani-Toebeans",
       "url": "https://consurf.net/camp-mani-toebeans-2025",
+      "theme": "Fur Ever After",
+      "description": null,
       "address": "Onanole, MB, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": "America/Winnipeg",
       "attendeeCount": 33,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -87,13 +104,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmlv4b5cc000uqj01uv7g2d06",
       "slug": "cmt-2026",
       "name": "Camp Mani-Toebeans",
       "url": "https://consurf.net/cmt-2026",
+      "theme": "Bean Me Up!",
+      "description": "Camp Mani-Toebeans 2026 was scheduled for the September long weekend at Camp Wasaga, with the theme \"Bean Me Up\".",
       "address": "Onanole, MB R0J 1N0, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -103,7 +123,10 @@
       "timezone": "America/Winnipeg",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -111,7 +134,8 @@
       "sources": [],
       "createdAt": "2026-02-20T16:42:09.229Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmhnxfisv0003ia94gkhpdunf",
   "slug": "anthroirish",
   "name": "AnthroIrish",
@@ -22,6 +22,8 @@
       "slug": "anthroirish-2023",
       "name": "AnthroIrish",
       "url": "https://consurf.net/anthroirish-2023",
+      "theme": "2023",
+      "description": "The first Anthro Irish was held August 5 to 6, 2023, at the Clayton Hotel Cork City, with Casey Explosion as Guest of Honor. Attendance was 131, with 29 fursuiters in the group photo, and €432 was donated to the Irish Blood Transfusion Service in memory of Finlay Power (Finlay Fox).",
       "address": "The Clayton Hotel Cork City  10 Lapp's Quay, Centre, Cork, T12 RD6E, Éireprings, Cork, Ireland",
       "country": "IRL",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/Dublin",
       "attendeeCount": 131,
       "fursuiterCount": 29,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": "Irish Blood Transfusion Service",
       "onlinePlatforms": [],
@@ -41,13 +46,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3q01j7ian08p755nmv",
       "slug": "anthroirish-2024",
       "name": "AnthroIrish",
       "url": "https://consurf.net/anthroirish-2024",
+      "theme": "Faery Tail Creatures",
+      "description": "Anthro Irish 2 was held August 3 to 4, 2024, for the first time at the Metropole Hotel in Cork. The theme was \"Faery Tail Creatures\", and LadyNightlight was Guest of Honor. Attendees raised €695 for Feed West Cork.",
       "address": "The Metropole Hotel Cork City MacCurtain Street Cork T23 EEC3 Éire. ",
       "country": "IRL",
       "category": "ON_SITE",
@@ -57,7 +65,10 @@
       "timezone": "Europe/Dublin",
       "attendeeCount": 240,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 695,
       "charityName": "Feed West Cork",
       "onlinePlatforms": [],
@@ -67,13 +78,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3q01j8ian0426l11zt",
       "slug": "anthroirish-2025",
       "name": "AnthroIrish",
       "url": "https://consurf.net/anthroirish-2025",
+      "theme": "Rebel's Space Adventure",
+      "description": "Anthro Irish 3 took place July 26 to 27, 2025, at the Metropole Hotel in Cork, with the theme \"Rebel's Space Adventure\" and Zuki as Guest of Honor.",
       "address": "The Metropole Hotel Cork City MacCurtain Street Cork T23 EEC3 Éire. ",
       "country": "IRL",
       "category": "ON_SITE",
@@ -83,7 +97,10 @@
       "timezone": "Europe/Dublin",
       "attendeeCount": 300,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 1000,
       "charityName": null,
       "onlinePlatforms": [],
@@ -93,13 +110,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3q01j9ian0wn6tv3do",
       "slug": "anthroirish-2026",
       "name": "AnthroIrish",
       "url": "https://consurf.net/anthroirish-2026",
+      "theme": "Rebel's Pirate Party",
+      "description": "This year, we are thrilled to be home in The Metropole Hotel Cork City on Saturday August 1st and Sunday August 2nd for “Rebel’s Pirate Party”.\r\n\r\nGrab yer maties and join the party on deck! Our Guest of Honour for 2026 is Reskell (they/them).",
       "address": "The Metropole Hotel, Harleys Street, Cork, County Cork, Ireland",
       "country": "IRL",
       "category": "ON_SITE",
@@ -109,7 +129,10 @@
       "timezone": "Europe/Dublin",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -119,7 +142,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cms7yonqo0062p601v93a4rsu",
   "slug": "pawtucky",
   "name": "Pawtucky Fur Con",
@@ -22,6 +22,8 @@
       "slug": "pawtucky-2026",
       "name": "Pawtucky Fur Con",
       "url": "https://consurf.net/pawtucky-2026",
+      "theme": "The Furry Revolution",
+      "description": "Pawtucky is starting a revolution by bringing a new convention to Kentucky, and you can be a part of it! What does \"Furry Revolution\" mean to you? Is it the Revolutionary War? The French Revolution? British boy bands? \r\nWhatever it is, we hope you'll join and make this a great weekend! Viva la Fandom!",
       "address": "Hilton Garden Inn, 110 Grandstand Drive, Georgetown, KY 40324, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/New_York",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -58,7 +63,8 @@
           "currency": "USD",
           "rateCutoff": null
         }
-      ]
+      ],
+      "importantDates": []
     }
   ]
 }

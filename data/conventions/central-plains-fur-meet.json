@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgj003wiae0pvfc4dx4",
   "slug": "central-plains-fur-meet",
   "name": "Central Plains Fur Meet",
@@ -22,6 +22,8 @@
       "slug": "central-plains-fur-meet-2010",
       "name": "Central Plains Fur Meet",
       "url": "https://consurf.net/central-plains-fur-meet-2010",
+      "theme": null,
+      "description": "The first Central Plains Fur Meet was held May 29 to 30, 2010, at the Cheney Lake campground near Cheney, Kansas, with 22 people preregistered.",
       "address": "Cheney, KS, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2l006bian0gjac3g6a",
       "slug": "central-plains-fur-meet-2011",
       "name": "Central Plains Fur Meet",
       "url": "https://consurf.net/central-plains-fur-meet-2011",
+      "theme": null,
+      "description": "Central Plains Fur Meet 2011 was held June 25 to 26 at the Lake Afton campgrounds near Wichita, with 24 people preregistered. Luthien Nightwolf was Guest of Honor.",
       "address": "Goddard, KS, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -65,13 +76,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2l0077ian0891tya5s",
       "slug": "central-plains-fur-meet-2012",
       "name": "Central Plains Fur Meet",
       "url": "https://consurf.net/central-plains-fur-meet-2012",
+      "theme": null,
+      "description": "Central Plains Fur Meet 2012 was held May 18 to 20 at Lake Afton, with a rented air-conditioned pavilion for dances and a raffle. There were 36 people preregistered, and Wolfaya was Guest of Honor.",
       "address": "Goddard, KS, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -81,7 +95,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -91,13 +108,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2m008dian0ke1ia6ha",
       "slug": "central-plains-fur-meet-2013",
       "name": "Central Plains Fur Meet",
       "url": "https://consurf.net/central-plains-fur-meet-2013",
+      "theme": null,
+      "description": "Central Plains Fur Meet 2013 was held May 16 to 19, with Zahzu as Guest of Honor and badges designed by Zahzu.",
       "address": "Goddard, KS, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -107,7 +127,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -117,13 +140,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2o009qian0rxxmfe41",
       "slug": "central-plains-fur-meet-2014",
       "name": "Central Plains Fur Meet",
       "url": "https://consurf.net/central-plains-fur-meet-2014",
+      "theme": null,
+      "description": "Central Plains Fur Meet 2014 was held May 22 to 25 at Lake Afton, Kansas, with Blitz Victor Foxtrot and Idle Valley as Guests of Honor and a $20 basic registration fee to help cover the pavilion rental.",
       "address": "Goddard, KS, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -133,7 +159,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -144,7 +173,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

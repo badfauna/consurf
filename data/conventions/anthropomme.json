@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmga0008iae0zq1b5ltt",
   "slug": "anthropomme",
   "name": "AnthroPomme",
@@ -22,6 +22,8 @@
       "slug": "anthropomme-2020",
       "name": "AnthroPomme",
       "url": "https://consurf.net/anthropomme-2020",
+      "theme": null,
+      "description": "The first AnthroPomme was held July 17 to 19, 2020, at the Gîte du Drugeon, with 50 attendees. Activities included a furwalk, a forest excursion, swimming in the river, a visit to a cider house and dances, with help from Breizh Furs. A group drawing by the artist FurryViza commemorated the event.",
       "address": "La Bouëxière, BRE, France",
       "country": "FRA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/Paris",
       "attendeeCount": 50,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3o01g6ian0brxrq5yi",
       "slug": "anthropomme-2022",
       "name": "AnthroPomme",
       "url": "https://consurf.net/anthropomme-2022",
+      "theme": null,
+      "description": "AnthroPomme 2 was held July 15 to 17, 2022, at the Gîte du Drugeon, with 60 attendees. Events included panels, gaming, a snack exchange and karaoke. An association was formed with NormandiFurs to help organize the event.",
       "address": "La Bouëxière, BRE, France",
       "country": "FRA",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "Europe/Paris",
       "attendeeCount": 60,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3o01g7ian019mu0pdp",
       "slug": "anthropomme-2025",
       "name": "AnthroPomme",
       "url": "https://consurf.net/anthropomme-2025",
+      "theme": null,
+      "description": "AnthroPomme 3 was held July 12 to 14, 2025, at the Gîte du Drugeon, with 60 attendees. Events included an arcade room, an escape game, two tabletop role-playing sessions, a swimming excursion in a forest creek and the yearly cider brewery visit, with a food truck for the first dinner. Organization was delegated to Bretagne Furs.",
       "address": "La Bouëxière, BRE, France",
       "country": "FRA",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": "Europe/Paris",
       "attendeeCount": 60,
       "fursuiterCount": 21,
+      "paradeCount": null,
+      "volunteerCount": 21,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -87,13 +104,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3o01g8ian0sf56ioxv",
       "slug": "anthropomme-2026",
       "name": "AnthroPomme",
       "url": "https://consurf.net/anthropomme-2026",
+      "theme": null,
+      "description": "Come spend a convivial week end among furries in a guesthouse in the Breton countryside ! Featuring varied panels such as TTRPG one-shots, a karaoke session, a dance initiation session and other activities such as a guided tour of the local traditional breton cider brewery and a forest hike.",
       "address": "La Bouëxière, BRE, France",
       "country": "FRA",
       "category": "ON_SITE",
@@ -103,7 +123,10 @@
       "timezone": "Europe/Paris",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -130,6 +153,13 @@
           "amount": 94,
           "currency": "EUR",
           "rateCutoff": "2026-05-10T00:00:00.000Z"
+        }
+      ],
+      "importantDates": [
+        {
+          "id": "cmovsd77q005smw01repddaj7",
+          "description": "Registration opens",
+          "datetime": "2026-05-10T21:00:00.000Z"
         }
       ]
     }

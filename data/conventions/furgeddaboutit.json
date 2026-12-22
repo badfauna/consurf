@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgm005ziae0bvfxi9dz",
   "slug": "furgeddaboutit",
   "name": "Furgeddaboutit",
@@ -22,6 +22,8 @@
       "slug": "furgeddaboutit-2025",
       "name": "Furgeddaboutit",
       "url": "https://consurf.net/furgeddaboutit-2025",
+      "theme": "Controlled Burn",
+      "description": "The first Furgeddaboutit was held May 2 to 4, 2025, at the DoubleTree Suites in Mount Laurel, New Jersey, themed \"Controlled Burn\". Fursuiters Jay the Gryphon and Gadget and Gizmo were guests of honor. It had 638 attendees and raised $8,260.23 for the Cedar Run Wildlife Refuge.",
       "address": "Doubletree Suites By Hilton Hotel Mt. Laurel, Ramblewood, NJ, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 638,
       "fursuiterCount": 169,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 8260.23,
       "charityName": "Cedar Run Wildlife Refuge",
       "onlinePlatforms": [],
@@ -43,13 +48,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmkc1ez7m0015qk01irt6oh8r",
       "slug": "furgeddaboutit-2026",
       "name": "Furgeddaboutit",
       "url": "https://consurf.net/furgeddaboutit-2026",
+      "theme": "Don’t You FURGeddabout Me: All About the 80s!",
+      "description": "Furgeddaboutit 2026 was held April 23 to 26 at the DoubleTree Fairfield Hotel & Suites, themed \"Don't You Furgeddabout Me!: All About the 80s!\". Fursuit makers Glitzy Fox and Roxi Wheels were guests of honor. It had 1,101 attendees and raised $11,899.94 for the Cedar Run Wildlife Refuge.",
       "address": "Mount Laurel Township, Mount Laurel, NJ, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -59,7 +67,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 1101,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 16,
+      "artistCount": 0,
       "charityRaised": 11899.84,
       "charityName": "Cedar Run Wildlife Refuge",
       "onlinePlatforms": [],
@@ -102,13 +113,16 @@
           "currency": "USD",
           "rateCutoff": null
         }
-      ]
+      ],
+      "importantDates": []
     },
     {
       "id": "cmolrewy1000nmw014zvh7inr",
       "slug": "furgeddaboutit-2027",
       "name": "Furgeddaboutit",
       "url": "https://consurf.net/furgeddaboutit-2027",
+      "theme": "Cosa Nostra: This furry thing of ours",
+      "description": "Furgeddaboutit 2027 will be held at the Dolce by Wyndham Parsippany in New Jersey, themed \"Cosa Nostra: This Furry Thing of Ours\", with fursuiter Astra Kitty as guest of honor.",
       "address": "Mount Laurel Township, Mount Laurel, NJ, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -118,7 +132,10 @@
       "timezone": "America/New_York",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -128,7 +145,8 @@
       "sources": [],
       "createdAt": "2026-04-30T17:30:21.385Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

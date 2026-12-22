@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgb000biae0mwtlgi1y",
   "slug": "itty-bitty-fur-con",
   "name": "Itty Bitty Fur Con",
@@ -22,6 +22,8 @@
       "slug": "itty-bitty-fur-con-2017",
       "name": "Itty Bitty Fur Con",
       "url": "https://consurf.net/itty-bitty-fur-con-2017",
+      "theme": null,
+      "description": "The first Itty Bitty Fur Con was held July 22 to 23, 2017, at the Mesa Convention Center, with Deanna Biesemeyer, Chalk and Mischief Makers as Guests of Honor. It had 427 attendees and raised $5,531 for Rockstar Canine Rescue and Sanctuary.",
       "address": "Mesa Convention Center, 263 North Center Street, Mesa, AZ 85201, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Phoenix",
       "attendeeCount": 427,
       "fursuiterCount": 71,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 5331,
       "charityName": "Rockstar Canine Rescue and Sanctuary",
       "onlinePlatforms": [],
@@ -43,13 +48,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2v00i3ian0gb91soz3",
       "slug": "itty-bitty-fur-con-2018",
       "name": "Itty Bitty Fur Con",
       "url": "https://consurf.net/itty-bitty-fur-con-2018",
+      "theme": null,
+      "description": "Itty Bitty Fur Con 2018 was held July 21 to 22 at the Mesa Convention Center, with Heads & Tails Studio, Chu, Na-il and Redstorm Fursuits as Guests of Honor. It had 613 attendees and raised about $8,000 for Retired Paws.",
       "address": "Mesa Convention Center, 263 North Center Street, Mesa, AZ 85201, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -59,7 +67,10 @@
       "timezone": "America/Phoenix",
       "attendeeCount": 618,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 8000,
       "charityName": "Retired Paws",
       "onlinePlatforms": [],
@@ -72,13 +83,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2x00kzian0kfxllh81",
       "slug": "itty-bitty-fur-con-2019",
       "name": "Itty Bitty Fur Con",
       "url": "https://consurf.net/itty-bitty-fur-con-2019",
+      "theme": null,
+      "description": "Itty Bitty Fur Con 2019 was held July 20 to 21 at the Mesa Convention Center, with Living Carousel, Smol Fuzz and Yaegerarts as Guests of Honor. It had 627 attendees.",
       "address": "Mesa Convention Center, 263 North Center Street, Mesa, AZ 85201, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -88,7 +102,10 @@
       "timezone": "America/Phoenix",
       "attendeeCount": 627,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -100,13 +117,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3300r3ian08zp423yp",
       "slug": "itty-bitty-fur-con-2021",
       "name": "Itty Bitty Fur Con",
       "url": "https://consurf.net/itty-bitty-fur-con-2021",
+      "theme": null,
+      "description": null,
       "address": "Mesa Convention Center, 263 North Center Street, Mesa, AZ 85201, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -116,7 +136,10 @@
       "timezone": "America/Phoenix",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -124,7 +147,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

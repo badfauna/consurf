@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgn006iiae0vb4yyvsd",
   "slug": "furryteaparty",
   "name": "FurryTeaParty",
@@ -22,6 +22,8 @@
       "slug": "furryteaparty-2024",
       "name": "FurryTeaParty",
       "url": "https://consurf.net/furryteaparty-2024",
+      "theme": null,
+      "description": null,
       "address": "TAi Urban Resort, Kaohsiung City, Taiwan",
       "country": "TWN",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": null,
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,7 +44,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

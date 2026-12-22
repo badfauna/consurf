@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgk004fiae0k4hu72o1",
   "slug": "spokanthro",
   "name": "SpokAnthro",
@@ -22,6 +22,8 @@
       "slug": "spokanthro-2019",
       "name": "SpokAnthro",
       "url": "https://consurf.net/spokanthro-2019",
+      "theme": "The Ancient Lands",
+      "description": "The first SpokAnthro, \"The Ancient Lands\", was held August 23 to 25, 2019, in Spokane, with Shariea and Trishy as Guests of Honor. It had 348 attendees and raised $1,060 for All Heart Infusion.",
       "address": "Ruby River Hotel, 700 North Division Street, Spokane, WA 99202, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Los_Angeles",
       "attendeeCount": 348,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 1060,
       "charityName": "All Heart Infusion",
       "onlinePlatforms": [],
@@ -42,13 +47,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3100okian0mlnrr2yy",
       "slug": "spokanthro-2020",
       "name": "SpokAnthro",
       "url": "https://consurf.net/spokanthro-2020",
+      "theme": "Circus of Fluff",
+      "description": null,
       "address": "Ruby River Hotel, 700 North Division Street, Spokane, WA 99202, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -58,7 +66,10 @@
       "timezone": "America/Los_Angeles",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -66,7 +77,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cms6pigsw003gp60106y0jy5w",
   "slug": "furraymi",
   "name": "Fur Raymi",
@@ -22,6 +22,8 @@
       "slug": "furraymi-2023",
       "name": "Fur Raymi",
       "url": "https://consurf.net/furraymi-2023",
+      "theme": "2023",
+      "description": "",
       "address": "Club Lawn Tennis de la Exposición, República de Chile Avenue 254, Jesús María, Jesús María 15083, Peru",
       "country": "PER",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Lima",
       "attendeeCount": 351,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -46,13 +51,16 @@
           "currency": "PEN",
           "rateCutoff": null
         }
-      ]
+      ],
+      "importantDates": []
     },
     {
       "id": "cms6qr0oz0042p601sb6d7i6j",
       "slug": "furraymi-2024",
       "name": "Fur Raymi",
       "url": "https://consurf.net/furraymi-2024",
+      "theme": "Furcircus Extravaganza",
+      "description": "",
       "address": "Centro de Convenciones Festiva, Alfonso Ugarte Avenue 1439, Urbanización Cercado de Lima, Lima 15083, Peru",
       "country": "PER",
       "category": "ON_SITE",
@@ -62,7 +70,10 @@
       "timezone": "America/Lima",
       "attendeeCount": 423,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 3,
       "vendorCount": 26,
+      "artistCount": 15,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -89,13 +100,16 @@
           "currency": "PEN",
           "rateCutoff": null
         }
-      ]
+      ],
+      "importantDates": []
     },
     {
       "id": "cms6qjuvc003yp601sbbvarlv",
       "slug": "furraymi-2025",
       "name": "Fur Raymi",
       "url": "https://consurf.net/furraymi-2025",
+      "theme": "Tails to the past",
+      "description": "Los invitamos a esta nueva edición de FurRaymi, donde reviviremos la época de los 80´s y 90´s\r\n¡Nos vemos el Sábado 2 de Agosto, en el Centro de Convenciones FESTIVA",
       "address": "Centro de Convenciones Festiva, Alfonso Ugarte Avenue 1439, Urbanización Cercado de Lima, Lima 15083, Peru",
       "country": "PER",
       "category": "ON_SITE",
@@ -105,7 +119,10 @@
       "timezone": "America/Lima",
       "attendeeCount": 502,
       "fursuiterCount": null,
+      "paradeCount": 32,
+      "volunteerCount": null,
       "vendorCount": 44,
+      "artistCount": 16,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -113,13 +130,16 @@
       "sources": [],
       "createdAt": "2026-07-29T23:48:29.064Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cms6pkepy003kp601urrat1nl",
       "slug": "furraymi-2026",
       "name": "Fur Raymi",
       "url": "https://consurf.net/furraymi-2026",
+      "theme": "Caso Matusita",
+      "description": "Fur Raymi returns August 8-9, 2026 at the Centro de Convenciones FESTIVA in Lima, with the theme \"Caso Matusita\", a nod to a famous Peruvian haunted-house story.",
       "address": "Centro de Convenciones Festiva, Alfonso Ugarte Avenue 1439, Urbanización Cercado de Lima, Lima 15083, Peru",
       "country": "PER",
       "category": "ON_SITE",
@@ -129,7 +149,10 @@
       "timezone": "America/Lima",
       "attendeeCount": 550,
       "fursuiterCount": 0,
+      "paradeCount": 30,
+      "volunteerCount": 5,
       "vendorCount": 50,
+      "artistCount": 26,
       "charityRaised": 3500,
       "charityName": null,
       "onlinePlatforms": [],
@@ -137,7 +160,8 @@
       "sources": [],
       "createdAt": "2026-07-29T23:20:55.175Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

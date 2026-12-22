@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgr0091iae0qe3wrgxq",
   "slug": "wuellas-furfest",
   "name": "Wüellas FurFest",
@@ -22,6 +22,8 @@
       "slug": "wuellas-furfest-2024",
       "name": "Wüellas FurFest",
       "url": "https://consurf.net/wuellas-furfest-2024",
+      "theme": null,
+      "description": "The first Wüellas FurFest was held November 2 to 3, 2024, at the Hotel Cumbres Lastarria in Santiago.",
       "address": "Español, Pasaje Lastarria 70 104, 832 0000 Santiago, Chile",
       "country": "CHL",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Santiago",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmkt7qj1p0028qg01s9synbxw",
       "slug": "wuellas-furfest-2026",
       "name": "Wüellas FurFest",
       "url": "https://consurf.net/wuellas-furfest-2026",
+      "theme": "Fauna Mágica",
+      "description": "Our friends have stepped into a Chile where the mythical is real. Foxes, snakes, birds and goats roam its landscapes... also living clothes and furniture! These are among the country's most fantastic treasures. Join your friends on this enchanting journey and discover the magic that lives in this land.\r\n\r\nThe event was set in Los Condes, hosted in the Radisson Blu Plaza El Bosque.",
       "address": "Radisson Blu Plaza El Bosque, Av. Manquehue Norte 656, Las Condes, SG, Chile",
       "country": "CHL",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "America/Santiago",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -67,7 +78,8 @@
       "sources": [],
       "createdAt": "2026-01-25T04:02:50.989Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

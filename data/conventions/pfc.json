@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmkzoa3p90000p001r93kvc5p",
   "slug": "pfc",
   "name": "Purple Clouds Festival",
@@ -22,6 +22,8 @@
       "slug": "pfc-2025",
       "name": "Purple Clouds Festival",
       "url": "https://consurf.net/pfc-2025",
+      "theme": "2025",
+      "description": "The first Purple Clouds Festival was held August 8 to 11, 2025, in Hude, Germany, with 164 attendees.",
       "address": "HS Lifestyle Club, Bremer Straße 24, 27798 Hude (Oldenburg), Germany",
       "country": "DEU",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/Berlin",
       "attendeeCount": 164,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-29T16:37:49.611Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmkzohtyq0004p001ca7ah57q",
       "slug": "pfc-2026",
       "name": "Purple Clouds Festival",
       "url": "https://consurf.net/pfc-2026",
+      "theme": "2026",
+      "description": "Purple Clouds Festival 2026, the second, had registered at least 242 attendees by January 20, 2026, with a limit of 325.",
       "address": "HS Lifestyle Club, Bremer Straße 24, 27798 Hude (Oldenburg), Germany",
       "country": "DEU",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "Europe/Berlin",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,7 +74,8 @@
       "sources": [],
       "createdAt": "2026-01-29T16:38:35.763Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

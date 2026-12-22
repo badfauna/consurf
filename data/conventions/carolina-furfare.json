@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgc000eiae00wr24w16",
   "slug": "carolina-furfare",
   "name": "Carolina Furfare",
@@ -22,6 +22,8 @@
       "slug": "blue-ridge-furfare-2020",
       "name": "Blue Ridge Furfare",
       "url": "https://consurf.net/blue-ridge-furfare-2020",
+      "theme": "Prom Weekend",
+      "description": null,
       "address": "Asheville, NC, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 639,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3200qiian0yjqz4s4g",
       "slug": "blue-ridge-furfare-2021",
       "name": "Blue Ridge Furfare",
       "url": "https://consurf.net/blue-ridge-furfare-2021",
+      "theme": "80's Retro Revive",
+      "description": null,
       "address": "Virtual",
       "country": "USA",
       "category": "MOVED_ONLINE",
@@ -55,7 +63,10 @@
       "timezone": null,
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3400t3ian0iouhz2a8",
       "slug": "blue-ridge-furfare-2022",
       "name": "Blue Ridge Furfare",
       "url": "https://consurf.net/blue-ridge-furfare-2022",
+      "theme": "The Great Outdoors",
+      "description": null,
       "address": "Crowne Plaza Hotels & Resorts Asheville, 1 Resort Drive, Asheville, NC 28806, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 883,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 4610,
       "charityName": null,
       "onlinePlatforms": [],
@@ -87,13 +104,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3700wbian02hcrvj9r",
       "slug": "blue-ridge-furfare-2023",
       "name": "Blue Ridge Furfare",
       "url": "https://consurf.net/blue-ridge-furfare-2023",
+      "theme": "Mainfurrame Meltdown",
+      "description": null,
       "address": "Virtual",
       "country": "USA",
       "category": "MOVED_ONLINE",
@@ -103,7 +123,10 @@
       "timezone": null,
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -111,13 +134,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3c011zian06r40pw6u",
       "slug": "carolina-furfare-2024",
       "name": "Carolina Furfare",
       "url": "https://consurf.net/carolina-furfare-2024",
+      "theme": null,
+      "description": null,
       "address": "Hickory Metro Convention Center, 13th Avenue Drive Southeast, Hickory, NC 28603, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -127,7 +153,10 @@
       "timezone": "America/New_York",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -135,13 +164,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3f016aian0cncutv2c",
       "slug": "carolina-furfare-2025",
       "name": "Carolina Furfare",
       "url": "https://consurf.net/carolina-furfare-2025",
+      "theme": "Medieval in the Mountains",
+      "description": "The first Carolina Furfare was held November 6 to 9, 2025, at the Hickory Metro Convention Center in Hickory, North Carolina, themed \"Medieval in the Mountains\". Nicole was Guest of Honor. It had 1,134 attendees, with 332 fursuiters in the parade, and raised $10,114 for the Rescue Tails Animal Sanctuary.",
       "address": "Hickory Metro Convention Center, 13th Avenue Drive Southeast, Hickory, NC 28603, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -151,7 +183,10 @@
       "timezone": "America/New_York",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": "Rescue Tails Animal Sanctuary",
       "onlinePlatforms": [],
@@ -161,13 +196,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmkt8iqks002mqg019p5l9cmf",
       "slug": "carolina-furfare-2026",
       "name": "Carolina Furfare",
       "url": "https://consurf.net/carolina-furfare-2026",
+      "theme": "Cryptid Catastrophe",
+      "description": "Join Petal and Aster October 1-4, 2026 at the Hickory Metro Convention Center in Hickory, NC to start off your spooky season with a Cryptid Catastrophe!",
       "address": "Hickory Metro Convention Center, 13th Avenue Drive Southeast, Hickory, NC 28603, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -177,7 +215,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": "Rescue Tails Animal Sanctuary",
       "onlinePlatforms": [],
@@ -266,6 +307,13 @@
           "amount": 220,
           "currency": "USD",
           "rateCutoff": "2026-08-05T00:00:00.000Z"
+        }
+      ],
+      "importantDates": [
+        {
+          "id": "cmqfyu88g006zlh01iz5rdxlb",
+          "description": "Hotel Booking Deadline",
+          "datetime": "2026-09-17T00:00:00.000Z"
         }
       ]
     }

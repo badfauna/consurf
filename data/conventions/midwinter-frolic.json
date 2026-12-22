@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgp007diae0qcfp4g0b",
   "slug": "midwinter-frolic",
   "name": "Midwinter Frolic",
@@ -22,6 +22,8 @@
       "slug": "midwinter-frolic-2022",
       "name": "MidWinter Frolic",
       "url": "https://consurf.net/midwinter-frolic-2022",
+      "theme": null,
+      "description": "The first Midwinter Frolic was scheduled for January 21 to 23, 2022, at Whitewater State Park, Altura, Minnesota, as a furry-specific reboot of Werecamp by MNFurs.",
       "address": "Altura, MN, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3700vxian0rw7u09ih",
       "slug": "midwinter-frolic-2023",
       "name": "MidWinter Frolic",
       "url": "https://consurf.net/midwinter-frolic-2023",
+      "theme": null,
+      "description": null,
       "address": "Altura, MN, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3a00zeian05jh8sgqh",
       "slug": "midwinter-frolic-2024",
       "name": "MidWinter Frolic",
       "url": "https://consurf.net/midwinter-frolic-2024",
+      "theme": "2024",
+      "description": "",
       "address": "Altura, MN, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": 80,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -87,13 +104,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3d0130ian0gce20gm2",
       "slug": "midwinter-frolic-2025",
       "name": "MidWinter Frolic",
       "url": "https://consurf.net/midwinter-frolic-2025",
+      "theme": null,
+      "description": null,
       "address": "Altura, MN, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -103,7 +123,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": 80,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -111,13 +134,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmq64w958001dlh01n0qr8ag4",
       "slug": "midwinter-frolic-2026",
       "name": "Midwinter Frolic",
       "url": "https://consurf.net/midwinter-frolic-2026",
+      "theme": "2026",
+      "description": "",
       "address": "Altura, MN 55910, Winona County, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -127,7 +153,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": 92,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -135,13 +164,16 @@
       "sources": [],
       "createdAt": "2026-06-09T04:22:51.213Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmq64hknn0015lh01ztx1avhj",
       "slug": "midwinter-frolic-2027",
       "name": "Midwinter Frolic",
       "url": "https://consurf.net/midwinter-frolic-2027",
+      "theme": "2027",
+      "description": "",
       "address": "Altura, MN 55910, Winona County, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -151,7 +183,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -172,7 +207,8 @@
           "currency": "USD",
           "rateCutoff": null
         }
-      ]
+      ],
+      "importantDates": []
     }
   ]
 }

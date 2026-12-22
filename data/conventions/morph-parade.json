@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgg0022iae0jbl0bk64",
   "slug": "morph-parade",
   "name": "Morph Parade",
@@ -22,6 +22,8 @@
       "slug": "morph-parade-2015",
       "name": "Morph Parade",
       "url": "https://consurf.net/morph-parade-2015",
+      "theme": null,
+      "description": "The first Morph Parade was held November 7, 2015, from 10am to 3pm at the KV Mansion on Sukhumvit 81, Bangkok, with a general theme.",
       "address": "KV Mansion at Sukumvit 81, Bangkok, Thailand",
       "country": "THA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Asia/Jakarta",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3p01hjian0y5tnoy41",
       "slug": "morph-parade-2016",
       "name": "Morph Parade",
       "url": "https://consurf.net/morph-parade-2016",
+      "theme": "Halloween",
+      "description": null,
       "address": "ITF Silom Palace, Bangkok, Thailand",
       "country": "THA",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": null,
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3p01hkian0qb6jdwmq",
       "slug": "morph-parade-2017",
       "name": "Morph Parade",
       "url": "https://consurf.net/morph-parade-2017",
+      "theme": "Otome",
+      "description": "The second Morph Parade, themed \"Halloween\", was planned for October 29, 2016, and was rescheduled to February 4, 2017, following the death of King Bhumibol Adulyadej. It was held on the 35th floor of the ITF Silom Palace, Bangkok.",
       "address": "ITF Silom Palace, Bangkok, Thailand",
       "country": "THA",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": null,
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -87,13 +104,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3p01hlian0eo4fnc1r",
       "slug": "morph-parade-2018",
       "name": "Morph Parade",
       "url": "https://consurf.net/morph-parade-2018",
+      "theme": "Furry Idol",
+      "description": "The fourth Morph Parade was held October 28, 2018, on the 35th floor of the ITF Silom Palace, Bangkok, themed \"Furry Idol\".",
       "address": "ITF Silom Palace, Bangkok, Thailand",
       "country": "THA",
       "category": "ON_SITE",
@@ -103,7 +123,10 @@
       "timezone": null,
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -111,13 +134,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3p01hmian0z6ua3oj5",
       "slug": "morph-parade-2019",
       "name": "Morph Parade",
       "url": "https://consurf.net/morph-parade-2019",
+      "theme": "Isekai",
+      "description": "The fifth Morph Parade was held December 1, 2019, at the ITF Silom Palace, Bangkok, themed \"Isekai\".",
       "address": "ITF Silom Palace, Bangkok, Thailand",
       "country": "THA",
       "category": "ON_SITE",
@@ -127,7 +153,10 @@
       "timezone": null,
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -135,7 +164,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

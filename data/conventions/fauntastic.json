@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgi002wiae06guafax4",
   "slug": "fauntastic",
   "name": "Fauntastic",
@@ -22,6 +22,8 @@
       "slug": "fauntastic-2019",
       "name": "Fauntastic",
       "url": "https://consurf.net/fauntastic-2019",
+      "theme": "Celtic Tales",
+      "description": "The first Fauntastic, \"Celtic Tales\", was held May 30 to June 2, 2019, at the Hôtel Vallée Bleue in Montalieu-Vercieu, France. It had 174 attendees, 87 of them fursuiters.",
       "address": "Aquaparc Vallée Bleue, 38390 Montalieu-Vercieu, France",
       "country": "FRA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/Paris",
       "attendeeCount": 174,
       "fursuiterCount": 87,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3500tdian01a08k9lo",
       "slug": "fauntastic-2022",
       "name": "Fauntastic",
       "url": "https://consurf.net/fauntastic-2022",
+      "theme": "Night of the Yōkai",
+      "description": "Fauntastic 2022, \"Night of the Yōkai\", was held April 15 to 18 at the Double Tree Hilton Lyon Eurexpo in Saint-Priest, Rhône, after postponements from 2020. It had 286 attendees.",
       "address": "Golden Tulip Lyon Eurexpo, Saint-Priest, Rhône, France",
       "country": "FRA",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "Europe/Paris",
       "attendeeCount": 286,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3700wiian0e9pof9ju",
       "slug": "fauntastic-2023",
       "name": "Fauntastic",
       "url": "https://consurf.net/fauntastic-2023",
+      "theme": "Wild in the street",
+      "description": "Fauntastic 2023, the third, was held April 7 to 11 at the Novotel Lyon Bron Eurexpo in Saint-Priest, themed \"Wild in the street\". It had 338 attendees, 144 of them fursuiters.",
       "address": "DoubleTree Lyon Eurexpo, Cours du Troisième Millénaire, 69800 Saint-Priest, France",
       "country": "FRA",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": "Europe/Paris",
       "attendeeCount": 338,
       "fursuiterCount": 144,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -87,13 +104,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3a00zvian04euupo87",
       "slug": "fauntastic-2024",
       "name": "Fauntastic",
       "url": "https://consurf.net/fauntastic-2024",
+      "theme": "Camp Critters",
+      "description": "Fauntastic 2024, the fourth, was held March 29 to April 2 at the Novotel Lyon Bron Eurexpo, themed \"Camp Critters\". It had 488 registered attendees, 204 of them fursuiters.",
       "address": "Hôtel Novotel Lyon Bron Eurexpo, Bron, France",
       "country": "FRA",
       "category": "ON_SITE",
@@ -103,7 +123,10 @@
       "timezone": "Europe/Paris",
       "attendeeCount": 488,
       "fursuiterCount": 204,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -111,13 +134,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3d013oian0etn4rz1g",
       "slug": "fauntastic-2025",
       "name": "Fauntastic",
       "url": "https://consurf.net/fauntastic-2025",
+      "theme": "Lati's mewstery Dungeon",
+      "description": "Fauntastic 2025 was themed \"Mewstery Dungeon\" and had about 500 attendees.",
       "address": "Novotel Lyon Bron, 69500 Bron, France",
       "country": "FRA",
       "category": "ON_SITE",
@@ -127,7 +153,10 @@
       "timezone": "Europe/Paris",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -135,13 +164,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3g0177ian0tnao0ou2",
       "slug": "fauntastic-2026",
       "name": "Fauntastic",
       "url": "https://consurf.net/fauntastic-2026",
+      "theme": "Space Groove",
+      "description": "Fauntastic 2026 was themed \"Space Groove\".",
       "address": "Novotel Lyon Bron, 69500 Bron, France",
       "country": "FRA",
       "category": "ON_SITE",
@@ -151,7 +183,10 @@
       "timezone": "Europe/Paris",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -184,6 +219,18 @@
           "currency": "EUR",
           "rateCutoff": null
         }
+      ],
+      "importantDates": [
+        {
+          "id": "cmmv5xx9e000jti01yi1calfz",
+          "description": "Learn fursuit making Deadline",
+          "datetime": "2026-03-18T12:59:00.000Z"
+        },
+        {
+          "id": "cmmv5zgn4000nti01753hzaqc",
+          "description": "Dance Competition Deadline",
+          "datetime": "2026-03-22T12:59:00.000Z"
+        }
       ]
     },
     {
@@ -191,6 +238,8 @@
       "slug": "fauntastic-2027",
       "name": "Fauntastic",
       "url": "https://consurf.net/fauntastic-2027",
+      "theme": "Concrete Garden",
+      "description": "",
       "address": "Novotel Lyon Bron, 69500 Bron, France",
       "country": "FRA",
       "category": "ON_SITE",
@@ -200,7 +249,10 @@
       "timezone": "Europe/Paris",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -208,7 +260,19 @@
       "sources": [],
       "createdAt": "2026-08-06T23:35:17.489Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": [
+        {
+          "id": "cmsngxa91000ep6012y9tr1mi",
+          "description": "Registration (Convention Pass)",
+          "datetime": "2026-11-28T20:00:00.000Z"
+        },
+        {
+          "id": "cmsngxxni000ip6018ri6ruti",
+          "description": "Registration (Day Pass)",
+          "datetime": "2026-11-29T20:00:00.000Z"
+        }
+      ]
     }
   ]
 }

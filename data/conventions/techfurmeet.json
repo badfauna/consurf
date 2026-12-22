@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmleh5egm002alx01ld6k3jex",
   "slug": "techfurmeet",
   "name": "TechFurMeet",
@@ -22,6 +22,8 @@
       "slug": "techfurmeet-2026",
       "name": "TechFurMeet",
       "url": "https://consurf.net/techfurmeet-2026",
+      "theme": "2026",
+      "description": "",
       "address": "19, 11264, 588 54 Řásná, Czechia",
       "country": "CZE",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/Prague",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,7 +44,8 @@
       "sources": [],
       "createdAt": "2026-02-09T01:11:06.492Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

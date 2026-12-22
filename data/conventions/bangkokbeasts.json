@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmlegmaee001xlx01x7i2x6ak",
   "slug": "bangkokbeasts",
   "name": "BangkokBeasts",
@@ -22,6 +22,8 @@
       "slug": "bangkokbeasts-2023",
       "name": "BangkokBeasts",
       "url": "https://consurf.net/bangkokbeasts-2023",
+      "theme": "Tailtopia",
+      "description": "The first BangkokBeasts took place on November 11, 2023, at the Bangkok Art and Culture Centre, themed \"Tailtopia\", with Betsuto as Guest of Honor. There were 257 attendees, who donated ฿5,200 to Wildlife of Thailand.",
       "address": "Bangkok Art and Culture Centre, 939, Rama I Road, Pathum Wan District, 10330, Thailand",
       "country": "THA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Asia/Jakarta",
       "attendeeCount": 257,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 5200,
       "charityName": "Wildlife of Thailand",
       "onlinePlatforms": [],
@@ -41,13 +46,16 @@
       "sources": [],
       "createdAt": "2026-02-09T01:03:07.646Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmlegv0es0023lx01dv82wbj5",
       "slug": "bangkokbeasts-2024",
       "name": "BangkokBeasts",
       "url": "https://consurf.net/bangkokbeasts-2024",
+      "theme": "Stage Fighter",
+      "description": "The second BangkokBeasts was held in November 2024 at the World Siam Stadium in Bangkok, themed \"Stage Fighter\", with Cheetahpaws as Guest of Honor. There were 371 attendees, who donated ฿26,080 to Wildlife of Thailand.",
       "address": "Huai Khwang District, 10310, Thailand",
       "country": "THA",
       "category": "ON_SITE",
@@ -57,7 +65,10 @@
       "timezone": "Asia/Jakarta",
       "attendeeCount": 371,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 26080,
       "charityName": "Wildlife of Thailand",
       "onlinePlatforms": [],
@@ -67,13 +78,16 @@
       "sources": [],
       "createdAt": "2026-02-09T01:01:26.357Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmlegszwf0021lx01phnrzxpd",
       "slug": "bangkokbeasts-2025",
       "name": "BangkokBeasts",
       "url": "https://consurf.net/bangkokbeasts-2025",
+      "theme": "The Furtune Teller",
+      "description": "BangkokBeasts 2025 has been announced with the theme \"The Furtune Teller\".",
       "address": "Embassy of Luxembourg, 1, Sathon Tai Road, Sathon District, BM 10120, Thailand",
       "country": "THA",
       "category": "ON_SITE",
@@ -83,7 +97,10 @@
       "timezone": "Asia/Jakarta",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -91,13 +108,16 @@
       "sources": [],
       "createdAt": "2026-02-09T00:59:52.383Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmlegqnt7001zlx01ud13x5wn",
       "slug": "bangkokbeasts-2026",
       "name": "BangkokBeasts",
       "url": "https://consurf.net/bangkokbeasts-2026",
+      "theme": "Furbidden Vault",
+      "description": "A hidden legend is rising once more. A grand adventure is about to begin. Guided by the prophecy of the cards of fate, this year Arun, Khamin, and Nova are leading us into a brand-new adventure within a forbidden temple—where astonishing secrets await discovery!!!",
       "address": "Embassy of Luxembourg, 1, Sathon Tai Road, Sathon District, BM 10120, Thailand",
       "country": "THA",
       "category": "ON_SITE",
@@ -107,7 +127,10 @@
       "timezone": "Asia/Jakarta",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -146,7 +169,8 @@
           "currency": "THB",
           "rateCutoff": null
         }
-      ]
+      ],
+      "importantDates": []
     }
   ]
 }

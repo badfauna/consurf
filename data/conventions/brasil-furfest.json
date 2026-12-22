@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgf000viae0201083tc",
   "slug": "brasil-furfest",
   "name": "Brasil FurFest",
@@ -22,6 +22,8 @@
       "slug": "brasil-furfest-2016",
       "name": "Brasil FurFest",
       "url": "https://consurf.net/brasil-furfest-2016",
+      "theme": "Furries in Santos",
+      "description": "The first Brasil FurFest, \"Furries in Santos\", was held September 9 to 11, 2016, at the Mercure Santos Hotel. El Ranno and Latin Vixen were Guests of Honor. It gathered 169 furries, 54 of them fursuiters, from five countries, and raised BRL 435.45 for charity.",
       "address": "Mercure Santos Hotel, Avenida Washington Luiz 565, Boqueirão, Santos - SP, 11045-500, Brazil",
       "country": "BRA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Sao_Paulo",
       "attendeeCount": 169,
       "fursuiterCount": 54,
+      "paradeCount": 48,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 435.45,
       "charityName": "MAPAN – Movimento de Apoio aos Protetores de Animais e da Natureza",
       "onlinePlatforms": [],
@@ -51,13 +56,16 @@
           "isMain": false
         }
       ],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2t00frian0vw5qa9nq",
       "slug": "brasil-furfest-2017",
       "name": "Brasil FurFest",
       "url": "https://consurf.net/brasil-furfest-2017",
+      "theme": "Furries in Space",
+      "description": "The second Brasil FurFest, \"Furries in Space\", was held in August 2017 at the Mercure Santos Hotel, opening on the evening of August 25. Igor Cebarros and Felipe Marcantonio were Guests of Honor. The convention raised BRL 2,668.10 for charity.",
       "address": "Mercure Santos Hotel, Avenida Washington Luiz 565, Boqueirão, Santos - SP, 11045-500, Brazil",
       "country": "BRA",
       "category": "ON_SITE",
@@ -67,7 +75,10 @@
       "timezone": "America/Sao_Paulo",
       "attendeeCount": 287,
       "fursuiterCount": 0,
+      "paradeCount": 107,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 2668.1,
       "charityName": "SOS Vida Pet Baixada Santista",
       "onlinePlatforms": [],
@@ -80,13 +91,16 @@
       ],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2v00ifian0pgwj9xkh",
       "slug": "brasil-furfest-2018",
       "name": "Brasil FurFest",
       "url": "https://consurf.net/brasil-furfest-2018",
+      "theme": "Lights! Cameras! Furries!",
+      "description": "Brasil FurFest 2018, \"Lights! Cameras! Furries!\", was held August 17 to 19 at the Mercure Santos Hotel, with a cinema theme. Scottish musician Fox Amoore and Crash Azarel were Guests of Honor. It had 431 attendees and raised BRL 12,359.15 for charity.",
       "address": "Mercure Santos Hotel, Avenida Washington Luiz 565, Boqueirão, Santos - SP, 11045-500, Brazil",
       "country": "BRA",
       "category": "ON_SITE",
@@ -96,7 +110,10 @@
       "timezone": "America/Sao_Paulo",
       "attendeeCount": 431,
       "fursuiterCount": 0,
+      "paradeCount": 115,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 12359.15,
       "charityName": "SOS Vida Pet Litoral",
       "onlinePlatforms": [],
@@ -109,13 +126,16 @@
       ],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2y00lkian08ttd7k0u",
       "slug": "brasil-furfest-2019",
       "name": "Brasil FurFest",
       "url": "https://consurf.net/brasil-furfest-2019",
+      "theme": "Furtropolis, Brazil",
+      "description": "Brasil FurFest 2019, themed \"Furtropolis, Brazil\", took place August 23 to 25 at the Mercure Santos Hotel, with the convention space decorated as a fictional furry city. Pepper Coyote and Zeng Tiger were Guests of Honor. The edition drew 571 attendees from eight countries and raised BRL 11,000 for SOS Vida Pet Litoral. Rain in Santos led the organizers to replace the fursuit parade with a fursuit photo session.",
       "address": "Mercure Santos Hotel, Avenida Washington Luiz 565, Boqueirão, Santos - SP, 11045-500, Brazil",
       "country": "BRA",
       "category": "ON_SITE",
@@ -125,7 +145,10 @@
       "timezone": "America/Sao_Paulo",
       "attendeeCount": 571,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 11000,
       "charityName": "SOS Vida Pet Litoral",
       "onlinePlatforms": [],
@@ -138,13 +161,16 @@
       ],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3100omian0hqm21jso",
       "slug": "brasil-furfest-2020",
       "name": "Brasil FurFest",
       "url": "https://consurf.net/brasil-furfest-2020",
+      "theme": null,
+      "description": "The fifth Brasil FurFest, themed \"A Haunted Hotel\", was planned for July 31 to August 2, 2020, at the Mercure Santos Hotel with Uncle Kage as Guest of Honor, but the COVID-19 pandemic forced the organizers to postpone it. In its place they held BFF Night, a single evening of online programming on the original dates, which raised BRL 7,300 for charity.",
       "address": "Mercure Santos Hotel, Avenida Washington Luiz 565, Boqueirão, Santos - SP, 11045-500, Brazil",
       "country": "BRA",
       "category": "MOVED_ONLINE",
@@ -154,7 +180,10 @@
       "timezone": "America/Sao_Paulo",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 7300,
       "charityName": null,
       "onlinePlatforms": [],
@@ -164,13 +193,16 @@
       ],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3300r1ian0q7sbspou",
       "slug": "brasil-furfest-2021",
       "name": "Brasil FurFest",
       "url": "https://consurf.net/brasil-furfest-2021",
+      "theme": null,
+      "description": "Brasil FurFest 2021 was held online as BFF Online 2021, around July 16 to 18, with 244 attendees. It raised BRL 26,000 (about USD 4,975) for charity, and the in-person convention was postponed to 2022 with Uncle Kage as Guest of Honor.",
       "address": "Mercure Santos Hotel, Avenida Washington Luiz 565, Boqueirão, Santos - SP, 11045-500, Brazil",
       "country": "BRA",
       "category": "MOVED_ONLINE",
@@ -180,7 +212,10 @@
       "timezone": "America/Sao_Paulo",
       "attendeeCount": 244,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 26000,
       "charityName": null,
       "onlinePlatforms": [],
@@ -190,13 +225,16 @@
       ],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3500u3ian0nv54aejn",
       "slug": "brasil-furfest-2022",
       "name": "Brasil FurFest",
       "url": "https://consurf.net/brasil-furfest-2022",
+      "theme": "The Fantastic Candy Factory",
+      "description": "Brasil FurFest 2022, \"The Fantastic Candy Factory\", brought the convention back in person, July 15 to 17, at a new venue, the Sheraton Hotel in Santos. Uncle Kage was Guest of Honor. It had 872 registered attendees from 11 countries, with 184 fursuits in the parade, and raised BRL 33,570.69 for charity.",
       "address": "Sheraton Santos Hotel - Santos, SP, Brazil",
       "country": "BRA",
       "category": "ON_SITE",
@@ -206,7 +244,10 @@
       "timezone": "America/Sao_Paulo",
       "attendeeCount": 872,
       "fursuiterCount": null,
+      "paradeCount": 184,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 33570.69,
       "charityName": "SOS Vida Pet Litoral",
       "onlinePlatforms": [],
@@ -225,13 +266,16 @@
           "isMain": false
         }
       ],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3800xeian0dv6i44ir",
       "slug": "brasil-furfest-2023",
       "name": "Brasil FurFest",
       "url": "https://consurf.net/brasil-furfest-2023",
+      "theme": "Furry University",
+      "description": "Brasil FurFest 2023, \"Furry University\", was held July 14 to 16 at the Sheraton Santos Hotel. Ash Coyote was Guest of Honor and filmed scenes for an episode of his series The Fandom during the convention. The fursuit parade, which had a DJ for the first time, counted 205 fursuits. The edition drew a record 911 attendees from 12 countries and raised BRL 26,574.13 for SOS Vida Pet Litoral.",
       "address": "Sheraton Santos Hotel - Santos, SP, Brazil",
       "country": "BRA",
       "category": "ON_SITE",
@@ -241,7 +285,10 @@
       "timezone": "America/Sao_Paulo",
       "attendeeCount": 911,
       "fursuiterCount": null,
+      "paradeCount": 205,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 26574.13,
       "charityName": "SOS Vida Pet Litoral",
       "onlinePlatforms": [],
@@ -260,13 +307,16 @@
           "isMain": false
         }
       ],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3b010rian0wxp4sltl",
       "slug": "brasil-furfest-2024",
       "name": "Brasil FurFest",
       "url": "https://consurf.net/brasil-furfest-2024",
+      "theme": "Haunted Hotel",
+      "description": "Brasil FurFest 2024, \"Haunted Hotel\", took place July 19 to 21 at the Sheraton Santos Hotel, which the convention booked in full for the first time, making room for its first pool party. Telephone was Guest of Honor. The edition had 1,121 attendees, 281 fursuiters in the parade and more than 60 activities, and raised BRL 32,136.93 for SOS Vida Pet Litoral.",
       "address": "Sheraton Santos Hotel - Santos, SP, Brazil",
       "country": "BRA",
       "category": "ON_SITE",
@@ -276,7 +326,10 @@
       "timezone": "America/Sao_Paulo",
       "attendeeCount": 1121,
       "fursuiterCount": null,
+      "paradeCount": 281,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 32136.93,
       "charityName": "SOS Vida Pet Litoral",
       "onlinePlatforms": [],
@@ -295,13 +348,16 @@
           "isMain": false
         }
       ],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3e014nian0wp5zjmib",
       "slug": "brasil-furfest-2025",
       "name": "Brasil FurFest",
       "url": "https://consurf.net/brasil-furfest-2025",
+      "theme": "Heroes & Villains",
+      "description": "Brasil FurFest 2025, \"Heroes & Villains\", moved the convention from Santos to the Hotel Nacional Inn Jaraguá in downtown São Paulo, July 18 to 20. Aurora Bloom was Guest of Honor. The edition counted 1,356 attendees and 346 fursuiters in the parade, and its charity campaign raised BRL 46,100 for SOS Vida Pet Litoral. The 2026 theme, \"Ain't No Time, Bro!\", was announced at the closing ceremony.",
       "address": "Hotel Nacional Inn, Avenida Cásper Líbero 125, Santa Ifigênia, São Paulo - SP, 01033-001, Brazil",
       "country": "BRA",
       "category": "ON_SITE",
@@ -311,7 +367,10 @@
       "timezone": "America/Sao_Paulo",
       "attendeeCount": 1356,
       "fursuiterCount": 0,
+      "paradeCount": 346,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 46100,
       "charityName": "SOS Vida Pet Litoral",
       "onlinePlatforms": [],
@@ -323,13 +382,16 @@
       ],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmkc2f5z5001jqk01spvvh1uu",
       "slug": "brasil-furfest-2026",
       "name": "Brasil FurFest",
       "url": "https://consurf.net/brasil-furfest-2026",
+      "theme": "Ain’t No Time, Bro!",
+      "description": "Brasil FurFest 2026, \"Ain't No Time, Bro!\", marked the convention's 10th anniversary and was held July 17 to 19 at the Premium Hotel in Campinas, São Paulo, with the Sleep Inn Paulínia as overflow hotel. Illumi-Nation Cyberwear and Astra were Guests of Honor, and the time-travel story was led by the mascots Bombom and Cacau. The edition had 1,512 attendees and raised BRL 75,000 for charity.",
       "address": "Premium Hotel, Rua Novotel, Vila Padre Anchieta, Campinas - SP, 13067-360, Brazil",
       "country": "BRA",
       "category": "ON_SITE",
@@ -339,7 +401,10 @@
       "timezone": "America/Sao_Paulo",
       "attendeeCount": 1512,
       "fursuiterCount": 0,
+      "paradeCount": 319,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 75000,
       "charityName": null,
       "onlinePlatforms": [],
@@ -408,13 +473,16 @@
           "currency": "BRL",
           "rateCutoff": null
         }
-      ]
+      ],
+      "importantDates": []
     },
     {
       "id": "cmvemmmq2001pp20164qv6rii",
       "slug": "brasil-furfest-2027",
       "name": "Brasil FurFest",
       "url": "https://consurf.net/brasil-furfest-2027",
+      "theme": "Conspiracy Theories",
+      "description": "Brasil FurFest 2027, themed \"Conspiracy Theories\", is scheduled for September 10 to 12, 2027, at CENACON Nacional Inn convention center in Poços de Caldas, Minas Gerais, with the all-inclusive Hotel Vilage Inn as main hotel and the Golden Park as overflow hotel. Austrian musician WHSPRS and Brazilian fursuit maker Paciulo are Guests of Honor, and voice actor Guilherme Briggs is a special guest.",
       "address": "Av. Vereador Edmundo Cardillo, 3500, Jardim Del Rey, Poços de Caldas - MG, 37706-106, Brazil",
       "country": "BRA",
       "category": "ON_SITE",
@@ -424,7 +492,10 @@
       "timezone": "America/Sao_Paulo",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -493,6 +564,23 @@
           "amount": 11500,
           "currency": "BRL",
           "rateCutoff": null
+        }
+      ],
+      "importantDates": [
+        {
+          "id": "cmvemze0w0037p201cqwrplv5",
+          "description": "Last day for Regular Prices",
+          "datetime": "2027-02-28T12:59:00.000Z"
+        },
+        {
+          "id": "cmvfnqpag000npc012468up1e",
+          "description": "Last day for 2nd tranche (+25 BRL extra)",
+          "datetime": "2027-05-31T12:59:00.000Z"
+        },
+        {
+          "id": "cmvfnwcb4000vpc01b69p3dkt",
+          "description": "Last day for 3rd tranche (+50 BRL extra)",
+          "datetime": "2027-08-10T12:59:00.000Z"
         }
       ]
     }

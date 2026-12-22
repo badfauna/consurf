@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgj003tiae07gon1axd",
   "slug": "eufuria",
   "name": "Eufuria",
@@ -22,6 +22,8 @@
       "slug": "eufuria-2023",
       "name": "Eufuria Mini-Con",
       "url": "https://consurf.net/eufuria-2023",
+      "theme": null,
+      "description": "Eufuria Mini-Con 2023, the first, was held July 22, 2023, at Cafe Euphoria in Troy, New York. It sold out two weeks ahead because of fire code restrictions, with 65 attendees.",
       "address": "Café Euphoria, 225 River Street, City of Troy, NY 12180, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 65,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3b010sian08wxz1xz7",
       "slug": "eufuria-2024",
       "name": "Eufuria",
       "url": "https://consurf.net/eufuria-2024",
+      "theme": null,
+      "description": "Eufuria 2024 was held July 19 to 20 at the Albany Capital Center in Albany, New York, with Royalty as Guest of Honor. It had 430 attendees, and the charity was the American Foundation for Suicide Prevention.",
       "address": "Albany Capital Center, 55 Eagle Street, City of Albany, NY 12244, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 430,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": "American Foundation for Suicide Prevention",
       "onlinePlatforms": [],
@@ -65,13 +76,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3e014kian0mmbhds1h",
       "slug": "eufuria-2025",
       "name": "Eufuria",
       "url": "https://consurf.net/eufuria-2025",
+      "theme": "Solarpunk",
+      "description": "Eufuria 2025 was held at the Albany Capital Center, with Hearth Fox as Guest of Honor and \"Solarpunk\" as the first theme for a Eufuria event. It had 764 attendees, with 155 fursuiters in the parade, and raised $4,459 for Prism Counseling and Advocacy, an LGBT counseling service in Albany.",
       "address": "Albany Capital Center, 55 Eagle Street, City of Albany, NY 12244, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -81,7 +95,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 764,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 4459.47,
       "charityName": "Prism Counseling and Advocacy",
       "onlinePlatforms": [],
@@ -91,13 +108,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmkc19mik000zqk01pybhjbmw",
       "slug": "eufuria-2026",
       "name": "Eufuria",
       "url": "https://consurf.net/eufuria-2026",
+      "theme": "The Black Pawrade",
+      "description": "",
       "address": "Albany Capital Center, 55 Eagle Street, City of Albany, NY 12244, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -107,7 +127,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 1191,
       "fursuiterCount": 276,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 18,
+      "artistCount": 0,
       "charityRaised": 5929.97,
       "charityName": "Prism Counseling & Advocacy",
       "onlinePlatforms": [],
@@ -124,13 +147,16 @@
           "isMain": true
         }
       ],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cms2i7ino004mlh01zdtksbau",
       "slug": "eufuria-2027",
       "name": "Eufuria",
       "url": "https://consurf.net/eufuria-2027",
+      "theme": "Area 518: Aliens in Albany!",
+      "description": "",
       "address": "Albany Capital Center, 55 Eagle Street, City of Albany, NY 12244, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -140,7 +166,10 @@
       "timezone": "America/New_York",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -148,7 +177,8 @@
       "sources": [],
       "createdAt": "2026-07-27T00:43:51.733Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmmguqtgv00brmo01yn8gal7w",
   "slug": "fall-fur-fair",
   "name": "Fall Fur Fair",
@@ -22,6 +22,8 @@
       "slug": "fall-fur-fair-2026",
       "name": "Fall Fur Fair",
       "url": "https://consurf.net/fall-fur-fair-2026",
+      "theme": "2026",
+      "description": "",
       "address": "25 Summer Street, Kingston, MA 02364, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/New_York",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,7 +44,8 @@
       "sources": [],
       "createdAt": "2026-03-07T21:46:42.490Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

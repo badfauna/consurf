@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgn0062iae0701axv8m",
   "slug": "furmit",
   "name": "FurMIT",
@@ -22,6 +22,8 @@
       "slug": "furmit-2020",
       "name": "FurMIT",
       "url": "https://consurf.net/furmit-2020",
+      "theme": null,
+      "description": "The first FurMIT was held on November 21, 2020, with 540 attendees.",
       "address": "Crowne Plaza Tainan, AN IHG Hotel, Anbei Road, Anping District, Tainan 708, Taiwan",
       "country": "TWN",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Asia/Taipei",
       "attendeeCount": 540,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3500tzian0husul0jr",
       "slug": "furmit-2022",
       "name": "FurMIT",
       "url": "https://consurf.net/furmit-2022",
+      "theme": "Dawn Of Destiny",
+      "description": "FurMIT 2022 was themed \"Dawn Of Destiny\" and had 765 attendees.",
       "address": "Grand Royal Hotel, Miaoli County, Toufen City, Taiwan",
       "country": "TWN",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "Asia/Taipei",
       "attendeeCount": 765,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3800xaian028wzcnqp",
       "slug": "furmit-2023",
       "name": "FurMIT",
       "url": "https://consurf.net/furmit-2023",
+      "theme": "Bet On MIT",
+      "description": "FurMIT 2023 was themed \"Bet On MIT\" and had 1,279 attendees.",
       "address": "Grand Royal Hotel, Miaoli County, Toufen City, Taiwan",
       "country": "TWN",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": "Asia/Taipei",
       "attendeeCount": 1279,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -87,13 +104,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3b010mian0bnq0dll7",
       "slug": "furmit-2024",
       "name": "FurMIT",
       "url": "https://consurf.net/furmit-2024",
+      "theme": "Golden Furry Film Festival",
+      "description": "FurMIT 2024, the final edition, was held July 13 to 14, themed \"Golden Furry Film Festival\". It had 1,804 attendees.",
       "address": "Lishin Hot Spring Resort, Anmin, Tainan City, Taiwan",
       "country": "TWN",
       "category": "ON_SITE",
@@ -103,7 +123,10 @@
       "timezone": "Asia/Taipei",
       "attendeeCount": 1804,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -111,7 +134,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

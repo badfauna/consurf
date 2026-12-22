@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgq008eiae0dup79459",
   "slug": "slofluffcon",
   "name": "SloFluffCon",
@@ -22,6 +22,8 @@
       "slug": "slofluffcon-2023",
       "name": "SloFluffCon",
       "url": "https://consurf.net/slofluffcon-2023",
+      "theme": "Secret Agents",
+      "description": "The first SloFluffCon was held August 19 to 22, 2023, at Hotel Evropa in Celje, themed \"Secret Agents\", with 96 attendees from around the world.",
       "address": "Hotel Evropa, Krekov trg 4, 3000 Celje, Slovenia",
       "country": "SVN",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/Belgrade",
       "attendeeCount": 96,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3b011cian0f6jfm3kf",
       "slug": "slofluffcon-2024",
       "name": "SloFluffCon",
       "url": "https://consurf.net/slofluffcon-2024",
+      "theme": "Mystery at the Hotel",
+      "description": "SloFluffCon 2024 was held August 24 to 27 at Hotel Evropa in Celje, themed \"Mystery at the Hotel\", with Uncle Kage as Guest of Honor. It had 168 attendees.",
       "address": "Hotel Evropa, Krekov trg 4, 3000 Celje, Slovenia",
       "country": "SVN",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "Europe/Belgrade",
       "attendeeCount": 168,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -65,13 +76,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3n01fjian0l15xcgh6",
       "slug": "slofluffcon-2026",
       "name": "SloFluffCon",
       "url": "https://consurf.net/slofluffcon-2026",
+      "theme": "Atomic Future",
+      "description": "SloFluffCon 2026 was held in Ljubljana at the Grand Hotel Union and an adjacent hotel, its first year in the capital, themed \"Atomic Future\", with Thabo Meerkat as Guest of Honor. It had 172 attendees.",
       "address": "Grand Hotel Union Eurostars, Miklošičeva cesta 1, 1000 Ljubljana, Slovenia",
       "country": "SVN",
       "category": "ON_SITE",
@@ -81,7 +95,10 @@
       "timezone": "Europe/Belgrade",
       "attendeeCount": 172,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -91,13 +108,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmpshr5g8001lrt01uz87ifld",
       "slug": "slofluffcon-2027",
       "name": "SloFluffCon",
       "url": "https://consurf.net/slofluffcon-2027",
+      "theme": "Everyday Heroes",
+      "description": "Hang on a minute. What are all these construction signs doing all over our lobby? Reflective vests mandatory? Well at least everything is clean and spotless! No trash in sight! Only one group of people could have done all that...",
       "address": "Grand Hotel Union Eurostars, Miklošičeva cesta 1, 1000 Ljubljana, Slovenia",
       "country": "SVN",
       "category": "ON_SITE",
@@ -107,7 +127,10 @@
       "timezone": "Europe/Belgrade",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -141,6 +164,13 @@
           "amount": 270,
           "currency": "EUR",
           "rateCutoff": null
+        }
+      ],
+      "importantDates": [
+        {
+          "id": "cmpshsv7i001prt01qzvb1oih",
+          "description": "Registration opens",
+          "datetime": "2026-07-05T00:00:00.000Z"
         }
       ]
     }

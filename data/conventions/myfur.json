@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmoq2iw3s0020mw01lwzsaiz6",
   "slug": "myfur",
   "name": "MYFurCon",
@@ -22,6 +22,8 @@
       "slug": "myfur-2026",
       "name": "MYFur",
       "url": "https://consurf.net/myfur-2026",
+      "theme": "MyFur’s Got Talent",
+      "description": "",
       "address": "Hotel Armada, 12 Jalan SS 15/4B, Pusat Bandar Subang Jaya, 47500 Subang Jaya City Council, Selangor, Malaysia",
       "country": "MYS",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Asia/Singapore",
       "attendeeCount": 500,
       "fursuiterCount": 160,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -58,13 +63,16 @@
           "currency": "MYR",
           "rateCutoff": null
         }
-      ]
+      ],
+      "importantDates": []
     },
     {
       "id": "cmoq2o0q7002amw01f64t8b2y",
       "slug": "myfur-2027",
       "name": "MYFur",
       "url": "https://consurf.net/myfur-2027",
+      "theme": "FurGear",
+      "description": "",
       "address": "Dorsett Grand Subang, Section 52, 46200 Petaling Jaya, Selangor, Malaysia",
       "country": "MYS",
       "category": "ON_SITE",
@@ -74,7 +82,10 @@
       "timezone": "Asia/Singapore",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -82,7 +93,8 @@
       "sources": [],
       "createdAt": "2026-05-03T17:56:26.671Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

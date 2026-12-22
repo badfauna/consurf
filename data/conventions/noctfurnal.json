@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgp007miae0m3lh6ijr",
   "slug": "noctfurnal",
   "name": "Noctfurnal",
@@ -22,6 +22,8 @@
       "slug": "noctfurnal-2025",
       "name": "Noctfurnal",
       "url": "https://consurf.net/noctfurnal-2025",
+      "theme": "2025",
+      "description": "The first Noctfurnal was held July 18 to 20, 2025, in Carsonville, Michigan, with 130 attendees.",
       "address": "Hi-Way Drive-In Theater, 2778 East Sanilac Road, Carsonville, MI 48419, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Detroit",
       "attendeeCount": 130,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmlk9fr7q0001sa01nj71ku0h",
       "slug": "noctfurnal-2026",
       "name": "Noctfurnal",
       "url": "https://consurf.net/noctfurnal-2026",
+      "theme": "2026",
+      "description": "Noctfurnal 2026 was planned for July 17 to 19 in Carsonville, with standard tickets at $75 ($65 early bird) and sponsor tickets at $100.",
       "address": "Hi-Way Drive-In Theater, 2778 East Sanilac Road, Carsonville, MI 48419, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "America/Detroit",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,7 +74,8 @@
       "sources": [],
       "createdAt": "2026-02-13T02:20:14.340Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

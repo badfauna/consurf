@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmp2vqn6h001nlf01cx1lltrb",
   "slug": "maw",
   "name": "Michigan Anthro Weekend",
@@ -22,6 +22,8 @@
       "slug": "maw-2026",
       "name": "Michigan Anthro Weekend",
       "url": "https://consurf.net/maw-2026",
+      "theme": "2026",
+      "description": "The first Michigan Anthro Weekend was held October 1 to 4, 2026, at the Sheraton Grand Rapids Airport Hotel, themed \"The Pilot Episode\", with fursuiter and performer Little Alpha Pup as Guest of Honor. It had 1,295 attendees and raised $12,000 for the Grand Rapids Trans Foundation.",
       "address": "Sheraton Grand Rapids Airport Hotel, 5700 28th Street Southeast, Grand Rapids, MI 49546, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Detroit",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": "Grand Rapids Trans Foundation",
       "onlinePlatforms": [],
@@ -72,7 +77,8 @@
           "currency": "USD",
           "rateCutoff": null
         }
-      ]
+      ],
+      "importantDates": []
     }
   ]
 }

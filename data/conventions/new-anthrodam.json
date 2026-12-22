@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmpzowsr5000mlh0185lme7zf",
   "slug": "new-anthrodam",
   "name": "New Anthrodam",
@@ -22,6 +22,8 @@
       "slug": "new-anthrodam-2026",
       "name": "New Anthrodam",
       "url": "https://consurf.net/new-anthrodam-2026",
+      "theme": "2026",
+      "description": "The first New Anthrodam is planned for November 19 to 22, 2026, in Brooklyn, New York, supporting Prism Counseling & Advocacy.",
       "address": "New York Marriott at the Brooklyn Bridge, 333 Adams Street, Brooklyn, New York, NY 11201, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 1062,
       "fursuiterCount": 0,
+      "paradeCount": 248,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 10213.96,
       "charityName": "Prism Counseling & Advocacy",
       "onlinePlatforms": [],
@@ -77,7 +82,8 @@
           "currency": "USD",
           "rateCutoff": null
         }
-      ]
+      ],
+      "importantDates": []
     }
   ]
 }

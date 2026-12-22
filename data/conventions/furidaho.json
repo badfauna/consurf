@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgn0061iae0nta319ai",
   "slug": "furidaho",
   "name": "FurIdaho",
@@ -22,6 +22,8 @@
       "slug": "furidaho-2012",
       "name": "FurIdaho",
       "url": "https://consurf.net/furidaho-2012",
+      "theme": null,
+      "description": "The first FurIdaho was held March 23 to 25, 2012, in Boise. Artists Kadath and Mokusei Kaze, DJs PWN_3 and Househead, Fur What It's Worth, Fantastic Journeys Publishing and the comedy troupe Fine Young Deviants were guests. It had 253 attendees.",
       "address": "Boise, ID, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Boise",
       "attendeeCount": 253,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -42,13 +47,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2m0084ian0038mzyww",
       "slug": "furidaho-2013",
       "name": "FurIdaho",
       "url": "https://consurf.net/furidaho-2013",
+      "theme": "Furries in Time and Space",
+      "description": "FurIdaho 2013 was held March 8 to 10, themed \"Furries in Time and Space\" after the television series Doctor Who. Guests were the Fur What It's Worth podcasters, the Idaho comedy troupe The Fine Young Deviants and artist Mokusei Kaze.",
       "address": "Holiday Inn Boise Airport, Boise, ID, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -58,7 +66,10 @@
       "timezone": "America/Boise",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -68,7 +79,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

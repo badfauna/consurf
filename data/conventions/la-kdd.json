@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmv0b1bpz000moz01ya1f5lu7",
   "slug": "la-kdd",
   "name": "LA KDD",
@@ -22,6 +22,8 @@
       "slug": "la-kdd-2026",
       "name": "LA KDD",
       "url": "https://consurf.net/la-kdd-2026",
+      "theme": "2026",
+      "description": "",
       "address": "Hotel Ilunion Pío XII, Avenida de Pío XII, 77, Chamartín, 28016 Madrid, Spain",
       "country": "ESP",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/Madrid",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -64,7 +69,8 @@
           "currency": "EUR",
           "rateCutoff": null
         }
-      ]
+      ],
+      "importantDates": []
     }
   ]
 }

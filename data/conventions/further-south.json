@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmkt6uslp001uqg01mvj46dqw",
   "slug": "further-south",
   "name": "Further South",
@@ -22,6 +22,8 @@
       "slug": "further-south-2025",
       "name": "Further South",
       "url": "https://consurf.net/further-south-2025",
+      "theme": "2025",
+      "description": "The first Further South was held March 15 to 17, 2025, at the Holiday Inn Portsmouth, with over 80 tickets sold.",
       "address": "Pembroke Road, Portsmouth, PO1 2TA, United Kingdom",
       "country": "GBR",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/London",
       "attendeeCount": 45,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 400.11,
       "charityName": "Trans Pride Portsmouth",
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-03-13T14:33:57.611Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmkt6wibh001wqg01f5fo7ifn",
       "slug": "further-south-2026",
       "name": "Further South",
       "url": "https://consurf.net/further-south-2026",
+      "theme": "2026",
+      "description": "Further South is an up-and-coming furry convention by the seaside — celebrating community, art, fursuits, and sun-soaked fun!\r\n\r\nHosted in the heart of Portsmouth, where historic docks meet rolling waves and golden sunsets. Join us for our second year running and come make it down further south!",
       "address": "Pembroke Road, Portsmouth, PO1 2TA, United Kingdom",
       "country": "GBR",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "Europe/London",
       "attendeeCount": 60,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 375.32,
       "charityName": "",
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-01-25T03:39:30.365Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmsi5ohm80048p601ncju12v7",
       "slug": "further-south-2027",
       "name": "Further South",
       "url": "https://consurf.net/further-south-2027",
+      "theme": "2027",
+      "description": "Further South is a small, cosy, up-and-coming furry convention; celebrating the community, art, and talent within the fandom!\r\n\r\nHosted in the heart of Portsmouth, where historic docks meet rolling waves and golden sunsets. Join us for our third year running and come make it down further south!",
       "address": "Pembroke Road, Portsmouth, PO1 2TA, United Kingdom",
       "country": "GBR",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": "Europe/London",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -99,6 +116,13 @@
           "amount": 25,
           "currency": "GBP",
           "rateCutoff": null
+        }
+      ],
+      "importantDates": [
+        {
+          "id": "cmxl3fqdv009rlh01clxvngo6",
+          "description": "Opening of Registration",
+          "datetime": "2026-06-01T00:00:00.000Z"
         }
       ]
     }

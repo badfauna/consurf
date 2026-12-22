@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgp007riae0zy6jwo1j",
   "slug": "otterdance",
   "name": "Otterdance",
@@ -22,6 +22,8 @@
       "slug": "otterdance-2020",
       "name": "Otterdance",
       "url": "https://consurf.net/otterdance-2020",
+      "theme": null,
+      "description": null,
       "address": "WORM, Boomgaardsstraat, 3012 XD Rotterdam, Netherlands",
       "country": "NLD",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/Brussels",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3500tvian0bc19v8e3",
       "slug": "otterdance-2022",
       "name": "Otterdance",
       "url": "https://consurf.net/otterdance-2022",
+      "theme": null,
+      "description": "The first Otterdance was held July 3, 2022, in the Central Station space at WORM in Rotterdam, with about 50 attendees and DJs Pup Jaffa, Duzzled and Lynn Drumm. It was originally planned as Otterdance I for March 29, 2020, and was postponed during the COVID-19 pandemic.",
       "address": "WORM, Boomgaardsstraat, 3012 XD Rotterdam, Netherlands",
       "country": "NLD",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "Europe/Brussels",
       "attendeeCount": 50,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3700vzian017f91ebi",
       "slug": "otterdance-2023",
       "name": "Otterdance",
       "url": "https://consurf.net/otterdance-2023",
+      "theme": null,
+      "description": "Otterdance 2 was held Saturday, January 21, 2023, at Roodkapje, about 300 metres from Rotterdam Centraal station, and sold out all 150 tickets. The DJs were Gothicat, Mayk, Vegaz and Lynn Drumm.",
       "address": "Rotterdam, ZH, Netherlands",
       "country": "NLD",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": "Europe/Brussels",
       "attendeeCount": 150,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -87,13 +104,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3800wzian0tb11uxh9",
       "slug": "otterdance-2023-12",
       "name": "Otterdance",
       "url": "https://consurf.net/otterdance-2023-12",
+      "theme": null,
+      "description": "Otterdance 4, also called \"amsterdance\", was held December 9, 2023, at Akhnaton in Amsterdam, its first event outside Rotterdam, from 19:00 to 01:00. It sold out 180 tickets and featured a dance battle for the first time, with DJs Arkifel, AlphaRacc and Lynn Drumm. It was announced that the City of Rotterdam had granted €7,000 for Stichting Otterdam to produce the Otterdam Furry Arts Festival in autumn 2024.",
       "address": "Rotterdam, ZH, Netherlands",
       "country": "NLD",
       "category": "ON_SITE",
@@ -103,7 +123,10 @@
       "timezone": "Europe/Brussels",
       "attendeeCount": 200,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -111,13 +134,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3c012qian04r5slijc",
       "slug": "otterdance-2024",
       "name": "Otterdance",
       "url": "https://consurf.net/otterdance-2024",
+      "theme": null,
+      "description": null,
       "address": "Akhnaton, Nieuwezijds Kolk 25, 1012 PV Amsterdam, Netherlands",
       "country": "NLD",
       "category": "ON_SITE",
@@ -127,7 +153,10 @@
       "timezone": "Europe/Brussels",
       "attendeeCount": 205,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": 25,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -135,7 +164,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

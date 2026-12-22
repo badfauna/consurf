@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmhnwxcq40001ia942i0mjwfw",
   "slug": "all-fur-fun",
   "name": "All Fur Fun",
@@ -22,6 +22,8 @@
       "slug": "all-fur-fun-2007",
       "name": "All Fur Fun",
       "url": "https://consurf.net/all-fur-fun-2007",
+      "theme": "2007",
+      "description": "The first All Fur Fun ran from March 30 to April 1, 2007, at the Ridpath Hotel in Spokane, with artist Katie Hofgard (WolfNymph) as Guest of Honor. About 110 people attended. Features included a dealers' den, art show and voice auction, crafting and fursuiting events, a fursuit parade, a dance and an ice cream social.",
       "address": "Otis Hotel, West Railroad Alley, Spokane, WA 99201, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Los_Angeles",
       "attendeeCount": 110,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -41,13 +46,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3q01j3ian0y7ffg6on",
       "slug": "all-fur-fun-2008",
       "name": "All Fur Fun",
       "url": "https://consurf.net/all-fur-fun-2008",
+      "theme": "Pajama Party",
+      "description": "All Fur Fun 2008 was held April 18 to 20 at the Ridpath Hotel with a \"Pajama Party\" theme. FoxyFennec was Guest of Honor, and 165 people attended.",
       "address": "Otis Hotel, West Railroad Alley, Spokane, WA 99201, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -57,7 +65,10 @@
       "timezone": "America/Los_Angeles",
       "attendeeCount": 165,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -67,13 +78,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3q01j4ian0bh29drsn",
       "slug": "all-fur-fun-2009",
       "name": "All Fur Fun",
       "url": "https://consurf.net/all-fur-fun-2009",
+      "theme": "Rome",
+      "description": "All Fur Fun 2009 took place May 15 to 17 at the Mirabeau Park Hotel & Convention Center in Spokane Valley. Flinters was Guest of Honor, with Wicked Sairah as special guest, and about 195 people attended, including around 50 fursuiters. The 2008 Ursa Major Awards were announced at the convention.",
       "address": "Spokane, WA, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -83,7 +97,10 @@
       "timezone": "America/Los_Angeles",
       "attendeeCount": 197,
       "fursuiterCount": 50,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -93,7 +110,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmg90002iae0y7xannp0",
   "slug": "montana-anthro-ski-weekend",
   "name": "Montana Anthro Ski Weekend",
@@ -22,6 +22,8 @@
       "slug": "montana-anthro-ski-weekend-2020",
       "name": "Montana Anthro Ski Weekend",
       "url": "https://consurf.net/montana-anthro-ski-weekend-2020",
+      "theme": null,
+      "description": "Montana Anthro Ski Weekend 2020 was held February 8 to 9 at the Great Divide Ski Area outside Helena, with 26 attendees.",
       "address": "Helena, MT, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Denver",
       "attendeeCount": 26,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3o01g3ian085jumi89",
       "slug": "montana-anthro-ski-weekend-2023",
       "name": "Montana Anthro Ski Weekend",
       "url": "https://consurf.net/montana-anthro-ski-weekend-2023",
+      "theme": null,
+      "description": "Montana Anthro Ski Weekend 2023 was held February 25 to 26 at Bridger Bowl outside Bozeman, with 32 registered attendees, 15 of them fursuiters.",
       "address": "Bridger Bowl Ski Foundation, 851 Bridger Drive, Bozeman, MT 59715, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "America/Denver",
       "attendeeCount": 32,
       "fursuiterCount": 15,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3o01g4ian0hdmhink6",
       "slug": "montana-anthro-ski-weekend-2024",
       "name": "Montana Anthro Ski Weekend",
       "url": "https://consurf.net/montana-anthro-ski-weekend-2024",
+      "theme": null,
+      "description": "Montana Anthro Ski Weekend 2024 was held February 10 to 11 at Bridger Bowl, with over 30 registrations.",
       "address": "Bridger Bowl Ski Foundation, 851 Bridger Drive, Bozeman, MT 59715, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": "America/Denver",
       "attendeeCount": 30,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -87,13 +104,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmkt73a8h0020qg01pysqxac6",
       "slug": "montana-anthro-ski-weekend-2026",
       "name": "Montana Anthro Ski Weekend",
       "url": "https://consurf.net/montana-anthro-ski-weekend-2026",
+      "theme": "2026",
+      "description": "",
       "address": "Bridger Bowl Ski Foundation, 851 Bridger Drive, Bozeman, MT 59715, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -103,7 +123,10 @@
       "timezone": "America/Denver",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -111,13 +134,16 @@
       "sources": [],
       "createdAt": "2026-01-25T03:44:46.482Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmxj7bily007elh012ro06bm6",
       "slug": "montana-anthro-ski-weekend-2027",
       "name": "Montana Anthro Ski Weekend",
       "url": "https://consurf.net/montana-anthro-ski-weekend-2027",
+      "theme": "2027",
+      "description": "",
       "address": "Bridger Bowl Ski Foundation, 851 Bridger Drive, Bozeman, MT 59715, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -127,7 +153,10 @@
       "timezone": "America/Denver",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -135,7 +164,8 @@
       "sources": [],
       "createdAt": "2026-12-11T16:29:39.189Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

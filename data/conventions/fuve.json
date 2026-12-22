@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgh0024iae0hlkvmf6b",
   "slug": "fuve",
   "name": "Furry Vietnam Eternity",
@@ -22,6 +22,8 @@
       "slug": "fuve-2022",
       "name": "FUVE",
       "url": "https://consurf.net/fuve-2022",
+      "theme": "The melody of winter",
+      "description": "The first FUVE was held December 18, 2022, themed \"The melody of winter\", with about 150 attendees.",
       "address": "Thông Tấn Xã Việt Nam, 116-118, Nguyen Thi Minh Khai, Phường Bến Thành, Thủ Đức, HC 71009, Vietnam",
       "country": "VNM",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Asia/Ho_Chi_Minh",
       "attendeeCount": 150,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3o01fwian0p3gxcze6",
       "slug": "fuve-2023",
       "name": "FUVE",
       "url": "https://consurf.net/fuve-2023",
+      "theme": "Sweet Halloween",
+      "description": "FUVE 2023 was themed \"Sweet Halloween\" and had about 250 attendees.",
       "address": "Thông Tấn Xã Việt Nam, 116-118, Nguyen Thi Minh Khai, Phường Bến Thành, Thủ Đức, HC 71009, Vietnam",
       "country": "VNM",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "Asia/Ho_Chi_Minh",
       "attendeeCount": 250,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3b0117ian06acj7oty",
       "slug": "fuve-2024",
       "name": "FUVE",
       "url": "https://consurf.net/fuve-2024",
+      "theme": "The Soirée of Detective",
+      "description": "FUVE 2024 was themed \"The Soirée of Detective\" and had about 300 attendees.",
       "address": "Thông Tấn Xã Việt Nam, 116-118, Nguyen Thi Minh Khai, Phường Bến Thành, Thủ Đức, HC 71009, Vietnam",
       "country": "VNM",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": "Asia/Ho_Chi_Minh",
       "attendeeCount": 300,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -87,13 +104,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3o01fyian0jink5xdy",
       "slug": "fuve-2025",
       "name": "FUVE",
       "url": "https://consurf.net/fuve-2025",
+      "theme": "Beyond the Stars",
+      "description": "FUVE 2025 was themed \"Beyond the Stars\", with CheetahPaws and Tenkitsune as guests of honor. It had 329 attendees.",
       "address": "Thông Tấn Xã Việt Nam, 116-118, Nguyen Thi Minh Khai, Phường Bến Thành, Thủ Đức, HC 71009, Vietnam",
       "country": "VNM",
       "category": "ON_SITE",
@@ -103,7 +123,10 @@
       "timezone": "Asia/Ho_Chi_Minh",
       "attendeeCount": 329,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -114,13 +137,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmnrlp3vn0003mc01sh9v6num",
       "slug": "fuve-2026",
       "name": "Furry Vietnam Eternity",
       "url": "https://consurf.net/fuve-2026",
+      "theme": "Breeze of Homeland",
+      "description": "FUVE 2026 was themed \"Gió Đồng - Breeze of Homeland\", with Gintan as guest of honor. It had 450 attendees.",
       "address": "253, Nguyễn Văn Trỗi, Phường Phú Nhuận, Thủ Đức, 72217, Vietnam",
       "country": "VNM",
       "category": "ON_SITE",
@@ -130,7 +156,10 @@
       "timezone": "Asia/Ho_Chi_Minh",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -140,7 +169,8 @@
       "sources": [],
       "createdAt": "2026-04-09T14:57:13.956Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

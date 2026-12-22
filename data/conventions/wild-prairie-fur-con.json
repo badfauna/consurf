@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgi003aiae0an8fghcv",
   "slug": "wild-prairie-fur-con",
   "name": "Wild Prairie Fur Con",
@@ -22,6 +22,8 @@
       "slug": "wild-prairie-fur-con-2018",
       "name": "Wild Prairie Fur Con",
       "url": "https://consurf.net/wild-prairie-fur-con-2018",
+      "theme": null,
+      "description": "The first Wild Prairie Fur Con was held August 11 to 12, 2018, in Winnipeg, themed \"In a Galaxy Fur, Fur Away...\", with Amara Fox and Mojito as Guests of Honor. It had 181 attendees and raised $1,037.65 for Craig Street Cats.",
       "address": "Canad Inns Destination Centre Polo Park, Polo Park, Winnipeg, MB, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Winnipeg",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": "Craig Street Cats",
       "onlinePlatforms": [],
@@ -42,13 +47,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2y00lfian0sfm0z5x8",
       "slug": "wild-prairie-fur-con-2019",
       "name": "Wild Prairie Fur Con",
       "url": "https://consurf.net/wild-prairie-fur-con-2019",
+      "theme": null,
+      "description": "Wild Prairie Fur Con 2019 was held in August in Winnipeg, themed \"Furassic Park\", with Vallhund and Klace as Guests of Honor. It had 211 attendees and raised $1,612 for Craig Street Cats.",
       "address": "Radisson Hotel Winnipeg Downtown, 288 Portage Avenue, Winnipeg, MB R3C 0B8, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -58,7 +66,10 @@
       "timezone": "America/Winnipeg",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": "Craig Street Cats",
       "onlinePlatforms": [],
@@ -69,13 +80,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3100osian0hifv8326",
       "slug": "wild-prairie-fur-con-2020",
       "name": "Wild Prairie Fur Con",
       "url": "https://consurf.net/wild-prairie-fur-con-2020",
+      "theme": null,
+      "description": null,
       "address": "Radisson Hotel Winnipeg Downtown, 288 Portage Avenue, Winnipeg, MB R3C 0B8, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -85,7 +99,10 @@
       "timezone": "America/Winnipeg",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -93,13 +110,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3600ugian06eqmk335",
       "slug": "wild-prairie-fur-con-2022",
       "name": "Wild Prairie Fur Con",
       "url": "https://consurf.net/wild-prairie-fur-con-2022",
+      "theme": null,
+      "description": "Wild Prairie Fur Con 2022 was held in August in Winnipeg, themed \"Tropical Paw-radise\", with Silent Ravyn and Tempe O'Kun as Guests of Honor. It had 291 attendees and raised $3,314.90 for D'Arcy's ARC.",
       "address": "Radisson Hotel Winnipeg Downtown, 288 Portage Avenue, Winnipeg, MB R3C 0B8, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -109,7 +129,10 @@
       "timezone": "America/Winnipeg",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": "D'Arcy's ARC",
       "onlinePlatforms": [],
@@ -120,13 +143,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3800xpian0m2vs1kyk",
       "slug": "wild-prairie-fur-con-2023",
       "name": "Wild Prairie Fur Con",
       "url": "https://consurf.net/wild-prairie-fur-con-2023",
+      "theme": null,
+      "description": "Wild Prairie Fur Con 2023, the last, was held August 11 to 13 in Winnipeg, themed \"Adventures in Furry Land\", with Black's Sideshow and Cassidy Civet as Guests of Honor. It had 326 attendees and raised $5,424.50 for D'Arcy's ARC.",
       "address": "Radisson Hotel Winnipeg Downtown, 288 Portage Avenue, Winnipeg, MB R3C 0B8, Canada",
       "country": "CAN",
       "category": "ON_SITE",
@@ -136,7 +162,10 @@
       "timezone": "America/Winnipeg",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": "D'Arcy's ARC",
       "onlinePlatforms": [],
@@ -147,7 +176,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

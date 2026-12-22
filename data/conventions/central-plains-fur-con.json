@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgm005diae0oo3fg528",
   "slug": "central-plains-fur-con",
   "name": "Central Plains Fur Con",
@@ -22,6 +22,8 @@
       "slug": "central-plains-fur-con-2013",
       "name": "Central Plains Fur Con",
       "url": "https://consurf.net/central-plains-fur-con-2013",
+      "theme": "The Wizard of Pawz",
+      "description": "The first Central Plains Fur Con was held October 3 to 6, 2013, at the Drury Plaza Hotel Broadview in Wichita, themed \"The Wizard of Pawz\". Artist and writer Rukis was Guest of Honour.",
       "address": "Wichita, Wichita, KS 67202, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -41,13 +46,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2o00afian0c6iuon45",
       "slug": "central-plains-fur-con-2014",
       "name": "Central Plains Fur Con",
       "url": "https://consurf.net/central-plains-fur-con-2014",
+      "theme": "Furry Fantasy",
+      "description": "Central Plains Fur Con 2014 was held November 6 to 10 at the Drury Plaza Hotel Broadview, with the theme \"Furry Fantasy\", based on the Final Fantasy video game series. Artist Laura Garabedian was Guest of Honor.",
       "address": "Wichita, Wichita, KS 67202, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -57,7 +65,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -67,13 +78,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2q00c2ian04m7k9d5x",
       "slug": "central-plains-fur-con-2015",
       "name": "Central Plains Fur Con",
       "url": "https://consurf.net/central-plains-fur-con-2015",
+      "theme": "Food!",
+      "description": "Central Plains Fur Con 2015 was held November 5 to 8 at the Drury Plaza Hotel Broadview, themed \"Food!\", with Vantid as Guest of Honour. It had 83 attendees.",
       "address": "Wichita, Wichita, KS 67202, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -83,7 +97,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": 83,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -93,13 +110,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2r00dmian04escjlxc",
       "slug": "central-plains-fur-con-2016",
       "name": "Central Plains Fur Con",
       "url": "https://consurf.net/central-plains-fur-con-2016",
+      "theme": "RPG and DnD",
+      "description": null,
       "address": "Wichita, Wichita, KS 67202, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -109,7 +129,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -117,7 +140,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

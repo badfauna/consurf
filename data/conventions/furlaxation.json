@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmho1q92t000cia944w1gt76z",
   "slug": "furlaxation",
   "name": "Furlaxation",
@@ -22,6 +22,8 @@
       "slug": "furlaxation-2012",
       "name": "Furlaxation",
       "url": "https://consurf.net/furlaxation-2012",
+      "theme": null,
+      "description": "The first Furlaxation was held September 28 to 30, 2012, at the Ramada Plaza Inn and Conference Center in Columbus, themed \"Furmaggedon\". Yappy Fox was Guest of Honor, with Uncle Kage as special guest.",
       "address": "Columbus, OH, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 241,
       "fursuiterCount": null,
+      "paradeCount": 43,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 590.7,
       "charityName": null,
       "onlinePlatforms": [],
@@ -42,13 +47,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3r01kdian0dy1o1f3r",
       "slug": "furlaxation-2013",
       "name": "Furlaxation",
       "url": "https://consurf.net/furlaxation-2013",
+      "theme": "Furries in Camelot",
+      "description": "Furlaxation 2013 was held September 6 to 8 at the Ramada Plaza Inn, themed \"Furries in Camelot\". Vermy Fox and Revit were Guests of Honor. Registered attendance was 384, the convention's peak.",
       "address": "Columbus, OH, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -58,7 +66,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 384,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -69,13 +80,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3s01keian0k85w3h4p",
       "slug": "furlaxation-2014",
       "name": "Furlaxation",
       "url": "https://consurf.net/furlaxation-2014",
+      "theme": "Murder Mysteries",
+      "description": "Furlaxation 2014, the third and final edition, was held September 12 to 14 in Columbus, themed around murder mysteries. 2, The Ranting Gryphon, SyberFox and Firestorm Six were guests of honor, and 188 people attended.",
       "address": "Columbus, OH, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -85,7 +99,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 188,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -98,7 +115,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

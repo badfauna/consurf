@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgr0094iae0u3e7v7zg",
   "slug": "confurence-east",
   "name": "ConFurence East",
@@ -22,6 +22,8 @@
       "slug": "confurence-east-1994",
       "name": "Furtasticon",
       "url": "https://consurf.net/confurence-east-1994",
+      "theme": null,
+      "description": "Furtasticon, a prototype furry convention, was held November 18 to 20, 1994, at the Holiday Inn in Philadelphia, organized on a few months' notice by Trish Ny. It grew out of a need for a separate event from the Philcon science fiction convention and helped establish a furry presence on the East Coast. Attendance was 230.",
       "address": "Holiday Inn Phildephia City Line, Philadelphia, PA",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 230,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2f0009ian0zi6a7bj7",
       "slug": "confurence-east-1995",
       "name": "ConFurence East",
       "url": "https://consurf.net/confurence-east-1995",
+      "theme": null,
+      "description": "The first ConFurence East was held October 13 to 15, 1995, at the Holiday Inn Jetport in Elizabeth, New Jersey, near Newark airport, with Vicky Wyman and S. Andrew Swann as guests of honor. It had 449 attendees, and 795 pieces in the art show brought nearly $11,000 in sales. Almost $1,000 was raised for Wolf Park, a nature study preserve in Indiana.",
       "address": "Elizabeth, NJ, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 449,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 1000,
       "charityName": "Wolf Park",
       "onlinePlatforms": [],
@@ -66,13 +77,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2f000cian07kokawhb",
       "slug": "confurence-east-1996",
       "name": "ConFurence East",
       "url": "https://consurf.net/confurence-east-1996",
+      "theme": null,
+      "description": "ConFurence East 1996 was held November 15 to 17 at the Holiday Inn Independence in Independence, Ohio, near Cleveland, again chaired by Trish Ny. Susan Van Camp, Paul Kidd and Andrew Bates of White Wolf Game Studios were guests of honor. Art show sales rose to $12,400 from 596 pieces, and $3,000 was raised for charity.",
       "address": "Holiday Inn Cleveland-S Independence, Independence, OH, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -82,7 +96,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 500,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 3000,
       "charityName": "Wolf Park",
       "onlinePlatforms": [],
@@ -94,7 +111,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

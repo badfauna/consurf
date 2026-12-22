@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgp007oiae0lncv7pyz",
   "slug": "northern-michigan-furcamp",
   "name": "Northern Michigan FurCamp",
@@ -22,6 +22,8 @@
       "slug": "northern-michigan-furcamp-2023",
       "name": "Northern Michigan FurCamp",
       "url": "https://consurf.net/northern-michigan-furcamp-2023",
+      "theme": null,
+      "description": "The first public event was held June 9 to 11, 2023, at the Platte River Campground in Benzie County, Michigan, filling its campsite with 25 attendees.",
       "address": "Platte River Campground in Benzie County, MI",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": 25,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3900y6ian0tbx1q7ys",
       "slug": "northern-michigan-furcamp-2023-09",
       "name": "Northern Michigan FurCamp",
       "url": "https://consurf.net/northern-michigan-furcamp-2023-09",
+      "theme": null,
+      "description": "The event was held September 8 to 10, 2023, at the Lake Michigan Recreation Area in Free Soil, its now permanent location, filling its campsite with 50 attendees and raising $303 for the Skegemog Raptor Sanctuary.",
       "address": "Mud Lake, Free Soil, MI 49411, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "America/Detroit",
       "attendeeCount": 50,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 303,
       "charityName": "Skegemog Raptor Sanctuary",
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3b010iian09v0jdqqb",
       "slug": "northern-michigan-furcamp-2024",
       "name": "Northern Michigan FurCamp",
       "url": "https://consurf.net/northern-michigan-furcamp-2024",
+      "theme": null,
+      "description": "The event was held June 6 to 9, 2024, at Camp Carvela in Traverse City, a private summer camp with cabins, an art house, a private beach and more, with 52 attendees.",
       "address": "Traverse City, MI, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": "America/Detroit",
       "attendeeCount": 52,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -87,13 +104,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3b011jian0zmk3clv2",
       "slug": "northern-michigan-furcamp-2024-09",
       "name": "Northern Michigan FurCamp",
       "url": "https://consurf.net/northern-michigan-furcamp-2024-09",
+      "theme": null,
+      "description": "The event was held September 6 to 8, 2024, at the Lake Michigan Recreation Area in Free Soil, with 43 attendees, raising $358.41 for the Skegemog Raptor Sanctuary. It was announced that the event would become yearly.",
       "address": "Mud Lake, Free Soil, MI 49411, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -103,7 +123,10 @@
       "timezone": "America/Detroit",
       "attendeeCount": 43,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 358.41,
       "charityName": "Skegemog Raptor Sanctuary",
       "onlinePlatforms": [],
@@ -111,13 +134,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3s01kuian0s8fsu8ly",
       "slug": "northern-michigan-furcamp-2025",
       "name": "Northern Michigan FurCamp",
       "url": "https://consurf.net/northern-michigan-furcamp-2025",
+      "theme": null,
+      "description": "FurCamp Michigan 2025 was held June 5 to 8 at the Lake Michigan Recreation Area in Free Soil, with 89 attendees, raising $2,474 for the Skegemog Raptor Sanctuary.",
       "address": "Mud Lake, Free Soil, MI 49411, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -127,7 +153,10 @@
       "timezone": "America/Detroit",
       "attendeeCount": 89,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 2474,
       "charityName": "Skegemog Raptor Sanctuary",
       "onlinePlatforms": [],
@@ -135,7 +164,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

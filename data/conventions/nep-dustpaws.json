@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgp007jiae0q50r5kxy",
   "slug": "nep-dustpaws",
   "name": "NEP DustPaws",
@@ -22,6 +22,8 @@
       "slug": "nep-dustpaws-2007",
       "name": "NEP DustPaws",
       "url": "https://consurf.net/nep-dustpaws-2007",
+      "theme": "The Rise of Twilight",
+      "description": "NEP DustPaws 2007, \"The Rise of Twilight\", was held July 27 to 30 at the GlüderCamping in Solingen. It was organized by Solanacea and Tygar, with nine attendees and four day guests, and a convention shirt contest won by KuschelGarou.",
       "address": "Wasserwerk Glüder, 42659 Solingen, Germany",
       "country": "DEU",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/Berlin",
       "attendeeCount": 9,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2j003wian0aqkihl58",
       "slug": "nep-dustpaws-2008",
       "name": "NEP DustPaws",
       "url": "https://consurf.net/nep-dustpaws-2008",
+      "theme": null,
+      "description": "NEP DustPaws 2008 was held July 24 to 27, apparently also in Solingen, organized by Solanacea and Tygar with KuschelGarou, JosePaw and Cyberfox.",
       "address": "Wasserwerk Glüder, 42659 Solingen, Germany",
       "country": "DEU",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "Europe/Berlin",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,7 +74,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

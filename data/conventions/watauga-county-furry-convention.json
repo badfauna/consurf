@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgr008tiae01ig8ukov",
   "slug": "watauga-county-furry-convention",
   "name": "Watauga County Furry Convention",
@@ -22,6 +22,8 @@
       "slug": "watauga-county-furry-convention-2021",
       "name": "Watauga County Furry Convention",
       "url": "https://consurf.net/watauga-county-furry-convention-2021",
+      "theme": null,
+      "description": null,
       "address": "Sugar Grove, NC, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/New_York",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3700vkian0lkarj6yw",
       "slug": "watauga-county-furry-convention-2022",
       "name": "Watauga County Furry Convention",
       "url": "https://consurf.net/watauga-county-furry-convention-2022",
+      "theme": null,
+      "description": null,
       "address": "Sugar Grove, NC, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "America/New_York",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3c012dian0hhmpw5pw",
       "slug": "watauga-county-furry-convention-2024",
       "name": "Watauga County Furry Convention",
       "url": "https://consurf.net/watauga-county-furry-convention-2024",
+      "theme": null,
+      "description": null,
       "address": "George M. Holmes Convocation Center, 111 Rivers Street, Boone, NC 28608, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": "America/New_York",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -87,7 +104,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

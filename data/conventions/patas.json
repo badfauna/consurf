@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmkzpbr63000bp001oln3rqpp",
   "slug": "patas",
   "name": "Patas",
@@ -22,6 +22,8 @@
       "slug": "patas-2024",
       "name": "Patas",
       "url": "https://consurf.net/patas-2024",
+      "theme": "A Feira da Fruta",
+      "description": "",
       "address": "Sorocaba Park Hotel, Avenida Professor Joaquim Silva 205, Sorocaba - Southeast, 18085-000, Brazil",
       "country": "BRA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Sao_Paulo",
       "attendeeCount": 130,
       "fursuiterCount": 31,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 2090,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-29T17:02:46.196Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmkzpemnp000hp0016q38vhss",
       "slug": "patas-2025",
       "name": "Patas",
       "url": "https://consurf.net/patas-2025",
+      "theme": "Aprendiz de Feiticeiro",
+      "description": "",
       "address": "Sorocaba Park Hotel, Avenida Professor Joaquim Silva 205, Sorocaba - Southeast, 18085-000, Brazil",
       "country": "BRA",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "America/Sao_Paulo",
       "attendeeCount": 103,
       "fursuiterCount": 51,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 5360,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-01-29T17:04:05.942Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmkzpfhw3000lp001fgav0mc4",
       "slug": "patas-2026",
       "name": "Patas",
       "url": "https://consurf.net/patas-2026",
+      "theme": "GameFur",
+      "description": "",
       "address": "Sorocaba Park Hotel, Avenida Professor Joaquim Silva 205, Sorocaba - Southeast, 18085-000, Brazil",
       "country": "BRA",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": "America/Sao_Paulo",
       "attendeeCount": 372,
       "fursuiterCount": 118,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 28300.99,
       "charityName": null,
       "onlinePlatforms": [],
@@ -124,6 +141,13 @@
           "currency": "BRL",
           "rateCutoff": null
         }
+      ],
+      "importantDates": [
+        {
+          "id": "cmn57xq6v007pti01a0l9wxzc",
+          "description": "Launch - Live Stream",
+          "datetime": "2026-03-29T19:00:00.000Z"
+        }
       ]
     },
     {
@@ -131,6 +155,8 @@
       "slug": "patas-2027",
       "name": "Patas",
       "url": "https://consurf.net/patas-2027",
+      "theme": "Lendas do Furoeste",
+      "description": "Com dois hoteis e maior capacitade, Patas volta em 2027 com um tema faroeste, ou melhor dizendo FURoeste! Com convidados de honra Herutastic e Syd, criadores da famosa animação \"I think I like you\", Patas 2027 vem com o tema: Lendas do Furoeste",
       "address": "Golden Park Sorocaba & Convenções - Rodovia Senador José Ermírio de Moraes, Jardim Leocadia, Sorocaba - SP, 18087-125, Brazil",
       "country": "BRA",
       "category": "ON_SITE",
@@ -140,7 +166,10 @@
       "timezone": "America/Sao_Paulo",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -166,7 +195,8 @@
           "isMain": false
         }
       ],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

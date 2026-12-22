@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgp007tiae0c2wzpncv",
   "slug": "palmetto-fur-the-season",
   "name": "Palmetto Fur The Season",
@@ -22,6 +22,8 @@
       "slug": "palmetto-fur-the-season-2025-11",
       "name": "Palmetto Fur The Season",
       "url": "https://consurf.net/palmetto-fur-the-season-2025-11",
+      "theme": "The Haunted Halloween Bash",
+      "description": null,
       "address": "Greenville, SC, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/New_York",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3f0161ian0vej8pavx",
       "slug": "palmetto-fur-the-season-2025",
       "name": "Palmetto Fur The Season",
       "url": "https://consurf.net/palmetto-fur-the-season-2025",
+      "theme": "The Spring Festival",
+      "description": "Palmetto Fur The Season 0 was held April 20, 2025, from 10am to 5pm at the Big Oak Shelter in Palmetto Islands County Park, themed \"The Spring Festival\". It had 55 attendees from across the southeast and a handful of fursuiters, after the 50-person cap was lifted with help from Anthros of South Carolina.",
       "address": "Palmetto Islands County Big Dog Park, Mount Pleasant, SC 29464, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 55,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,7 +74,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

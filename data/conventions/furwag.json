@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgo006oiae0rt51qhoq",
   "slug": "furwag",
   "name": "FurWAG",
@@ -22,6 +22,8 @@
       "slug": "furwag-2013",
       "name": "FurWAG",
       "url": "https://consurf.net/furwag-2013",
+      "theme": "The Maiden Voyage!",
+      "description": "The first FurWAG was held October 4 to 6, 2013, at the Rendezvous Studio Hotel in Perth, themed \"The Maiden Voyage!\" on pirates. Writer Paul Kidd was Guest of Honour. It had 137 attendees.",
       "address": "Rendezvous Studio Hotel, Perth WA 6000, Australia",
       "country": "AUS",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Australia/Perth",
       "attendeeCount": 137,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 4800,
       "charityName": null,
       "onlinePlatforms": [],
@@ -41,13 +46,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2o00abian0hw5v7j05",
       "slug": "furwag-2014",
       "name": "FurWAG",
       "url": "https://consurf.net/furwag-2014",
+      "theme": "FurWAG 3000",
+      "description": "FurWAG 2014 was held October 3 to 5 at the Ibis Styles Hotel in Perth, themed \"FurWAG 3000\". Amadhia Albee and Blü were Guests of Honour. It had 177 attendees, including 40 fursuiters, and supported Painted Dog Conservation.",
       "address": "ibis Styles Perth, Northbridge, Western Australia, Australia",
       "country": "AUS",
       "category": "ON_SITE",
@@ -57,7 +65,10 @@
       "timezone": "Australia/Perth",
       "attendeeCount": 177,
       "fursuiterCount": 40,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": 5000,
       "charityName": "Painted Dog Conservation",
       "onlinePlatforms": [],
@@ -68,13 +79,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2q00buian0gzkodfs5",
       "slug": "furwag-2015",
       "name": "FurWAG",
       "url": "https://consurf.net/furwag-2015",
+      "theme": "Monster Ball",
+      "description": "FurWAG 2015 was held October 2 to 4 at the Ibis Styles Hotel in Perth, themed \"Monster Ball\", with artist Muttasaur as Guest of Honour.",
       "address": "ibis Styles Perth, Northbridge, Western Australia, Australia",
       "country": "AUS",
       "category": "ON_SITE",
@@ -84,7 +98,10 @@
       "timezone": "Australia/Perth",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -94,13 +111,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2r00dtian02zedeovb",
       "slug": "furwag-2016",
       "name": "FurWAG",
       "url": "https://consurf.net/furwag-2016",
+      "theme": "The Enchanted Forest",
+      "description": "FurWAG 2016, the final edition, was held September 30 to October 2 at the Great Southern Hotel in Perth, themed \"The Enchanted Forest\", with Silverfox5213 as Guest of Honour.",
       "address": "ibis Styles Perth, Northbridge, Western Australia, Australia",
       "country": "AUS",
       "category": "ON_SITE",
@@ -110,7 +130,10 @@
       "timezone": "Australia/Perth",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -120,7 +143,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

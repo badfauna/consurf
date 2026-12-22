@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgl0057iae0umgdk5kl",
   "slug": "camp-furst-state",
   "name": "Camp Furst State",
@@ -22,6 +22,8 @@
       "slug": "camp-furst-state-2009",
       "name": "Camp Furst State",
       "url": "https://consurf.net/camp-furst-state-2009",
+      "theme": null,
+      "description": "Camp Furst State I ran June 12 to 14, 2009, at Cape Henlopen State Park in Delaware, with about 15 campers.",
       "address": "Cape Henlopen State Park, Lewes, DE, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 15,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2k005dian0g03yxr5u",
       "slug": "camp-furst-state-2010",
       "name": "Camp Furst State",
       "url": "https://consurf.net/camp-furst-state-2010",
+      "theme": null,
+      "description": "Camp Furst State II ran June 11 to 13, 2010, with 20 campers. All campers received badges and t-shirts designed by Jess Hillard.",
       "address": "Cape Henlopen State Park, Lewes, DE, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 20,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2l006iian0lx9q1kml",
       "slug": "camp-furst-state-2011",
       "name": "Camp Furst State",
       "url": "https://consurf.net/camp-furst-state-2011",
+      "theme": null,
+      "description": "Camp Furst State III ran September 8 to 11, 2011, with 25 campers. Campers could register as a Camper, receiving a badge, or an Outdoorsman, receiving a badge and t-shirt.",
       "address": "Cape Henlopen State Park, Lewes, DE, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 25,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -87,13 +104,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2m007kian0f1m71fve",
       "slug": "camp-furst-state-2012",
       "name": "Camp Furst State",
       "url": "https://consurf.net/camp-furst-state-2012",
+      "theme": null,
+      "description": "Camp Furst State 4 ran September 6 to 9, 2012, with 16 campers, again offering the Camper and Outdoorsman registration options.",
       "address": "Cape Henlopen State Park, Lewes, DE, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -103,7 +123,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 16,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -111,13 +134,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2n008qian0laozl4h1",
       "slug": "camp-furst-state-2013",
       "name": "Camp Furst State",
       "url": "https://consurf.net/camp-furst-state-2013",
+      "theme": null,
+      "description": "Camp Furst State 5 ran September 19 to 22, 2013, with 22 campers, again with Camper and Outdoorsman options and t-shirts designed by Jess Hillard.",
       "address": "Cape Henlopen State Park, Lewes, DE, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -127,7 +153,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 22,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -135,7 +164,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

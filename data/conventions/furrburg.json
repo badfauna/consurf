@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmlhhezk0000blj0173wjzzlf",
   "slug": "furrburg",
   "name": "Furrburg",
@@ -22,6 +22,8 @@
       "slug": "furrburg-2024",
       "name": "Furrburg Fest",
       "url": "https://consurf.net/furrburg-2024",
+      "theme": "Paws & Lotuses",
+      "description": "",
       "address": "Villa Aksin'ino, 7В, Aksinyino, Odintsovo city district, Moscow, Russia",
       "country": "RUS",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/Moscow",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-02-12T21:44:58.529Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmlhhkit1000elj01nl5phc1a",
       "slug": "furrburg-2025",
       "name": "SkyFurrburg",
       "url": "https://consurf.net/furrburg-2025",
+      "theme": "Athens Games",
+      "description": "This summer we're hosting a convention that will immerse you in the lush gardens of Hellas.\r\n\r\nThe new Skyfurr will be held in an ancient setting. This time, our St. Petersburg friends from Furrburg, known for holding large furfests in the cultural capital. Some even call it SkyFurrburg.\r\n \r\nThe dates of the convention are from July 5 to 8, 2025, at the Aksinino villa.",
       "address": "Villa Aksin'ino, 7В, Aksinyino, Odintsovo city district, Moscow, Russia",
       "country": "RUS",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "Europe/Moscow",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-02-11T03:44:35.126Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmljzu0jl003jqt01xuf79jd4",
       "slug": "furrburg-2025-08",
       "name": "TrashCon",
       "url": "https://consurf.net/furrburg-2025-08",
+      "theme": "Game of the Beast",
+      "description": "",
       "address": "Villa Aksin'ino, 7В, Aksinyino, Odintsovo city district, Moscow, Russia",
       "country": "RUS",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": "Europe/Moscow",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -87,7 +104,8 @@
       "sources": [],
       "createdAt": "2026-02-12T21:51:23.457Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

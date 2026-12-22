@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgm005wiae0e90c77o5",
   "slug": "fureast",
   "name": "FurEast",
@@ -22,6 +22,8 @@
       "slug": "fureast-2024",
       "name": "FurEast",
       "url": "https://consurf.net/fureast-2024",
+      "theme": "2024",
+      "description": "The first FurEast was held August 1 to 3, 2024, in Strasbourg, with 200 attendees.",
       "address": "Citadines Eurométropole Strasbourg, 11 Allée de l'Euro, 67205 Oberhausbergen, France",
       "country": "FRA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/Paris",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3e014vian0496rgwl7",
       "slug": "fureast-2025",
       "name": "FurEast",
       "url": "https://consurf.net/fureast-2025",
+      "theme": " L'affaire Hilton",
+      "description": "FurEast 2025 was themed \"L'affaire Hilton\" (\"The Hilton Affair\") and had 225 attendees.",
       "address": "Hilton Strasbourg, 1 Avenue Herrenschmidt, 67001 Strasbourg, France",
       "country": "FRA",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "Europe/Paris",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmkja5xmp000yp401xw8q862t",
       "slug": "fureast-2026",
       "name": "FurEast",
       "url": "https://consurf.net/fureast-2026",
+      "theme": "Road to Valhalla",
+      "description": "Will you dare to answer the call of the North?\r\n\r\nWhether you're a seasoned warrior or embarking on your first voyage, Fureast welcomes all who seek adventure, creativity, and community. Don your finest armor, sharpen your craft, and prepare for an epic journey.",
       "address": "Hilton Strasbourg, 1 Avenue Herrenschmidt, 67001 Strasbourg, France",
       "country": "FRA",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": "Europe/Paris",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -94,7 +111,8 @@
           "isMain": true
         }
       ],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

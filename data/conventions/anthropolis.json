@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "bws7uxmzum1rjlvg888k7zlw",
   "slug": "anthropolis",
   "name": "Anthropolis",
@@ -22,6 +22,8 @@
       "slug": "anthropolis-2026",
       "name": "Anthropolis",
       "url": "https://consurf.net/anthropolis-2026",
+      "theme": "Día de los Muertos",
+      "description": "Anthropolis est la convention annuelle phare de Fur'Agora.\r\nPour cette édition 2026, nous vous proposons quatre jours d'immersion totale dans l'univers furry avec un programme riche en activités, découvertes et rencontres sur le thème 🌺Día de los Muertos🌺 !\r\n\r\nQue vous soyez artiste, fursuiter, amateur d'animations ou simplement curieux de découvrir notre communauté, Anthropolis propose un espace accueillant et bienveillant pour tous. Notre convention met l'accent sur la créativité, le partage et les rencontres au cœur des Vosges en pleine nature !",
       "address": "Bussang, GES, France",
       "country": "FRA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/Paris",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -65,13 +70,16 @@
           "currency": "EUR",
           "rateCutoff": null
         }
-      ]
+      ],
+      "importantDates": []
     },
     {
       "id": "cmnr5ctyy001ymt01esm67h03",
       "slug": "anthropolis-2027",
       "name": "Anthropolis",
       "url": "https://consurf.net/anthropolis-2027",
+      "theme": "Containment Breach: BIO HAZARD",
+      "description": "",
       "address": "Bussang, GES, France",
       "country": "FRA",
       "category": "ON_SITE",
@@ -81,7 +89,10 @@
       "timezone": "Europe/Paris",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -89,7 +100,8 @@
       "sources": [],
       "createdAt": "2026-04-09T07:19:47.386Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

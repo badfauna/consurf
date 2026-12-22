@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmwcip8tb0001rx01ly1qf60a",
   "slug": "furry-constellation-nippon",
   "name": "Furry Constellation Nippon",
@@ -22,6 +22,8 @@
       "slug": "furry-constellation-nippon-2027",
       "name": "Furry Constellation Nippon",
       "url": "https://consurf.net/furry-constellation-nippon-2027",
+      "theme": "2027",
+      "description": "Furry Constellation Nippon (FCN) is a new furry convention holding its first ever event in 2027. It serves as a gathering place for anyone who loves furry culture to connect, create, and enjoy diverse forms of self-expression.",
       "address": "TKP Tokyo Bay Makuhari Hall - 2-3 Hibino, Mihama-ku, Chiba-shi, Chiba 261-0021, Japan",
       "country": "JPN",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Asia/Tokyo",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": "Chiba Zoological Park",
       "onlinePlatforms": [],
@@ -57,6 +62,13 @@
           "amount": 35000,
           "currency": "JPY",
           "rateCutoff": null
+        }
+      ],
+      "importantDates": [
+        {
+          "id": "cmwciumlh000jrx01480njnwj",
+          "description": "Registration Deadline",
+          "datetime": "2027-03-14T12:59:00.000Z"
         }
       ]
     }

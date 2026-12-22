@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmhnylv420006ia942gv91snt",
   "slug": "ch-on",
   "name": "CH-on",
@@ -22,6 +22,8 @@
       "slug": "ch-on-2008",
       "name": "CH-on",
       "url": "https://consurf.net/ch-on-2008",
+      "theme": null,
+      "description": "The first CH-on was held June 12 to 15, 2008, at Morschach near Lake Lucerne, in a house allowing up to 40 participants.",
       "address": "Morschach, Lake Lucerne,  Switzerland",
       "country": "CHE",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/Zurich",
       "attendeeCount": 40,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3r01joian0hv0xhpq9",
       "slug": "ch-on-2009",
       "name": "CH-on",
       "url": "https://consurf.net/ch-on-2009",
+      "theme": null,
+      "description": "The second CH-on was held June 11 to 14, 2009, in Gysenstein near Bern, with a fursuit day and an artists' day with workshops. The convention fee was 170 CHF.",
       "address": "Gysenstein, BE, Switzerland",
       "country": "CHE",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "Europe/Zurich",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3r01jpian09rrf9d7b",
       "slug": "ch-on-2010",
       "name": "CH-on",
       "url": "https://consurf.net/ch-on-2010",
+      "theme": null,
+      "description": "CH-on 3 was held June 3 to 6, 2010, at Achsetten in Adelboden, with a shuttle bus from the station for pre-registered attendees. Registration cost CHF 170, 135 or 70 for three days, two days or a single day.",
       "address": "Adelboden, BE, Switzerland",
       "country": "CHE",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": "Europe/Zurich",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -87,13 +104,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3r01jqian0f8bffzmr",
       "slug": "ch-on-2011",
       "name": "CH-on",
       "url": "https://consurf.net/ch-on-2011",
+      "theme": null,
+      "description": "CH-on 4 was planned for June 23 to 26, 2011, at the same location as CH-on 3.",
       "address": "Adelboden, BE, Switzerland",
       "country": "CHE",
       "category": "ON_SITE",
@@ -103,7 +123,10 @@
       "timezone": "Europe/Zurich",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -111,7 +134,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

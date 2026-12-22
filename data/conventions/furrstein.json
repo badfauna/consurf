@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgn0068iae06kzxseo3",
   "slug": "furrstein",
   "name": "Furrstein",
@@ -22,6 +22,8 @@
       "slug": "furrstein-2020",
       "name": "Furrstein",
       "url": "https://consurf.net/furrstein-2020",
+      "theme": null,
+      "description": "A \"zero\" trial year of Furrstein was held October 9 to 11, 2020, at Hauenstein Castle, with no theme and a limited program. Attendance exceeded expectations, and it began a friendship between KRAZ z.s. and the Royal Mercenaries swordsman group.",
       "address": "Hauenštejn, 0132, 362 73 Krásný Les, Czechia",
       "country": "CZE",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/Prague",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3o01fuian04xhijtlz",
       "slug": "furrstein-2021",
       "name": "Furrstein",
       "url": "https://consurf.net/furrstein-2021",
+      "theme": "The Keys of the Castle Master",
+      "description": "Furrstein 2021 was held October 9 to 12 at Hauenstein Castle, effectively its first full year, with a con game called \"The Keys of the Castle Master\".",
       "address": "Hauenštejn, 0132, 362 73 Krásný Les, Czechia",
       "country": "CZE",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "Europe/Prague",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3n01ftian077ykkjmo",
       "slug": "furrstein-2022",
       "name": "Furrstein",
       "url": "https://consurf.net/furrstein-2022",
+      "theme": "School of Magic and Wizardry",
+      "description": "Furrstein 2022 was held September 8 to 11 at Hauenstein Castle, themed \"School of Magic and Wizardry\". Attendees were sorted into school houses that competed in a con game, and it was the first year with UV-illuminated t-shirts.",
       "address": "Hauenštejn, 0132, 362 73 Krásný Les, Czechia",
       "country": "CZE",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": "Europe/Prague",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -87,13 +104,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3n01fsian0qkmdj6yc",
       "slug": "furrstein-2023",
       "name": "Furrstein",
       "url": "https://consurf.net/furrstein-2023",
+      "theme": "Men in Thights",
+      "description": "Furrstein 2023 was held September 14 to 17, its first year at Castle and Fort Jindřichovice, themed \"Men in Thights\" after the Robin Hood parody film.",
       "address": "zámek Mšec, Valentova, 270 64 Mšec, Czechia",
       "country": "CZE",
       "category": "ON_SITE",
@@ -103,7 +123,10 @@
       "timezone": "Europe/Prague",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -111,13 +134,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3b011iian0jcwm6i8s",
       "slug": "furrstein-2024",
       "name": "Furrstein",
       "url": "https://consurf.net/furrstein-2024",
+      "theme": "Highlands",
+      "description": "Furrstein 2024 was held September 5 to 8 at Castle and Fort Jindřichovice, themed \"Highlands\", with programming built around old Scottish folklore and customs.",
       "address": "zámek Mšec, Valentova, 270 64 Mšec, Czechia",
       "country": "CZE",
       "category": "ON_SITE",
@@ -127,7 +153,10 @@
       "timezone": "Europe/Prague",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -135,13 +164,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3n01frian0xkqw2rtk",
       "slug": "furrstein-2025",
       "name": "Furrstein",
       "url": "https://consurf.net/furrstein-2025",
+      "theme": "Asterix and Obelix",
+      "description": "Furrstein 2025 was held September 4 to 7 at Castle and Fort Jindřichovice, themed \"Asterix and Obelix\".",
       "address": "zámek Mšec, Valentova, 270 64 Mšec, Czechia",
       "country": "CZE",
       "category": "ON_SITE",
@@ -151,7 +183,10 @@
       "timezone": "Europe/Prague",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -159,13 +194,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmlv4r0x4001iqj01puiwhxgk",
       "slug": "furrstein-2026",
       "name": "Furrstein",
       "url": "https://consurf.net/furrstein-2026",
+      "theme": "2026",
+      "description": "",
       "address": "Zámek Jindřichovice, Jindřichovice 1, 341 42 Kolinec",
       "country": "CZE",
       "category": "ON_SITE",
@@ -175,7 +213,10 @@
       "timezone": "Europe/Prague",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -195,6 +236,18 @@
           "amount": 4400,
           "currency": "CZK",
           "rateCutoff": null
+        }
+      ],
+      "importantDates": [
+        {
+          "id": "cms3ajybw000dp601wb8gv3hb",
+          "description": "Registration opens",
+          "datetime": "2026-07-10T20:00:00.000Z"
+        },
+        {
+          "id": "cms3anil5000hp6017ocgk1x6",
+          "description": "Registration closes",
+          "datetime": "2026-08-21T23:59:00.000Z"
         }
       ]
     }

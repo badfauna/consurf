@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cml6uekjo0008lx01g3k4yjv2",
   "slug": "furlingame",
   "name": "Furlingame",
@@ -22,6 +22,8 @@
       "slug": "furlingame-2026",
       "name": "Furlingame",
       "url": "https://consurf.net/furlingame-2026",
+      "theme": "Travel",
+      "description": "Get ready for an exciting Easter weekend with us at Furlingame 2026!\r\n\r\nA brand new convention finding its home in Burlingame, California. We’re only a stone’s throw away from San Francisco International Airport.\r\n\r\nJoin us from April 3rd to April 5th in 2026, for a weekend of fun, friendship, and community!",
       "address": "1333 Old Bayshore Highway, Burlingame, CA 94010, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Los_Angeles",
       "attendeeCount": 825,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 32,
+      "artistCount": 0,
       "charityRaised": 8057,
       "charityName": "National Institute of Canine Service and Training",
       "onlinePlatforms": [],
@@ -49,13 +54,16 @@
           "isMain": true
         }
       ],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmnor4d1i001hmt01aditku9j",
       "slug": "furlingame-2027",
       "name": "Furlingame",
       "url": "https://consurf.net/furlingame-2027",
+      "theme": "Ruby's Tropical Adventure",
+      "description": "Furlingame 2027 has been announced with the theme \"Ruby's Tropical Adventure\" and Esky, founder of FORFUN Bangkok, as Guest of Honor.",
       "address": "1333 Old Bayshore Highway, Burlingame, CA 94010, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -65,7 +73,10 @@
       "timezone": "America/Los_Angeles",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -76,7 +87,8 @@
       "sources": [],
       "createdAt": "2026-04-07T15:05:45.221Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

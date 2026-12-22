@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgk0046iae0xfdh7g4v",
   "slug": "furrypinas",
   "name": "FurryPinas",
@@ -22,6 +22,8 @@
       "slug": "furrypinas-2018",
       "name": "FurryPinas",
       "url": "https://consurf.net/furrypinas-2018",
+      "theme": "Press Start",
+      "description": "FurryPinas 2018, \"Press Start\", the first FurryPinas, was held May 19 to 20 at the SMX Convention Center, with a retro-gaming theme. Pocari Roo, Bapogichi and Liui were Guests of Honor. It had 1,542 attendees.",
       "address": "SMX Convention Center, Seashell Lane, Pasay, 1300 Metro Manila, Philippines",
       "country": "PHL",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Asia/Manila",
       "attendeeCount": 1542,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": "Hands of GOD Charity Works",
       "onlinePlatforms": [],
@@ -43,13 +48,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2x00kkian0t0x6ls95",
       "slug": "furrypinas-2019",
       "name": "FurryPinas",
       "url": "https://consurf.net/furrypinas-2019",
+      "theme": "Fun in the Sun",
+      "description": "FurryPinas 2019, \"Fun in the Sun\", was held June 8 to 9 at the Bayanihan Center, with a beach theme. Ace of Hearts Fox and Thanshuhai were Guests of Honor. It had 1,700 attendees from more than 10 countries and over 100 partners.",
       "address": "Bayanihan Center, Pioneer Street, Pasig, 1550 Metro Manila, Philippines",
       "country": "PHL",
       "category": "ON_SITE",
@@ -59,7 +67,10 @@
       "timezone": "Asia/Manila",
       "attendeeCount": 1700,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": "Hands of GOD Charity Works",
       "onlinePlatforms": [],
@@ -70,13 +81,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3000nxian0rflnyroj",
       "slug": "furrypinas-2020",
       "name": "FurryPinas",
       "url": "https://consurf.net/furrypinas-2020",
+      "theme": "Camp FurryPinas",
+      "description": null,
       "address": "Bayanihan Center, Pioneer Street, Pasig, 1550 Metro Manila, Philippines",
       "country": "PHL",
       "category": "ON_SITE",
@@ -86,7 +100,10 @@
       "timezone": "Asia/Manila",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -94,7 +111,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

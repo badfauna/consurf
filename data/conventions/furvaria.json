@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmkj8uvjm000cp40183cuyvyv",
   "slug": "furvaria",
   "name": "Furvaria",
@@ -22,6 +22,8 @@
       "slug": "furvaria-2025",
       "name": "Furvaria",
       "url": "https://consurf.net/furvaria-2025",
+      "theme": "Moon Base",
+      "description": "FURVARIA ONE: Moonbase, the first Furvaria, was held November 14 to 16, 2025, in Marxheim, with the theme \"We Are Gonna Steal the Moon\". The title referenced the Bavarian space program Bavaria One, and the theme appeared in the website, artwork, decorations and puzzles. It had 177 attendees and raised €2,770 for the Stiftung Ambulantes Kinderhospiz München through a charity tombola and auction.",
       "address": "Land-Steakhaus Bürger, Bayernstraße 16, Marxheim, 86688 Schweinspoint, Germany",
       "country": "DEU",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/Berlin",
       "attendeeCount": 177,
       "fursuiterCount": 131,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 2770,
       "charityName": "Stiftung Ambulantes Kinderhospiz München",
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-18T04:38:04.011Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmkj96k66000ip401hoxzv77n",
       "slug": "furvaria-2026",
       "name": "Furvaria",
       "url": "https://consurf.net/furvaria-2026",
+      "theme": "Retro Games",
+      "description": "From 11–14 June 2026, the Bavarian Furry Convention near Ingolstadt/Donauwörth, Germany, invites you back to the Land-Steakhaus Marxheim. Expect four days full of retro gaming flair, community fun, panels, workshops, fursuit activities, and a Dealers’ Den to explore. Join us for an unforgettable weekend of Furry mixed with creativity and nostalgia.",
       "address": "Land-Steakhaus Bürger, Bayernstraße 16, Marxheim, 86688 Schweinspoint, Germany",
       "country": "DEU",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "Europe/Berlin",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": "Tierschutzverein Donauwörth",
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-01-18T04:45:36.798Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmqepv5k9004jlh01tuiduhz9",
       "slug": "furvaria-2027",
       "name": "Furvaria",
       "url": "https://consurf.net/furvaria-2027",
+      "theme": "Knights and Rites",
+      "description": "Furvaria 2027 has been announced with the theme \"Knights and Rites\".",
       "address": "Land-Steakhaus Bürger, Bayernstraße 16, Marxheim, 86688 Schweinspoint, Germany",
       "country": "DEU",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": "Europe/Berlin",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -87,7 +104,8 @@
       "sources": [],
       "createdAt": "2026-06-15T04:32:01.256Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

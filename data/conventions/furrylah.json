@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmho6z3a3000fia94abkh65js",
   "slug": "furrylah",
   "name": "FurryLah",
@@ -22,6 +22,8 @@
       "slug": "furrylah-2015",
       "name": "FurryLah",
       "url": "https://consurf.net/furrylah-2015",
+      "theme": null,
+      "description": "The first FurryLah was held November 28 to 29, 2015, at the Bayview Hotel Singapore, Singapore's first furry convention.",
       "address": "Bayview Hotel, 30 Bencoolen Street, Singapore 189658, Singapore",
       "country": "SGP",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Asia/Singapore",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3s01koian0zub2lcf8",
       "slug": "furrylah-2016",
       "name": "FurryLah",
       "url": "https://consurf.net/furrylah-2016",
+      "theme": null,
+      "description": "FurryLah 2016 was held November 25 to 27 at the Quarters Hostel, with 17 furries from Singapore, Malaysia, Indonesia and the Philippines. Events included a presentation on Singapore's furry history, fursuit handler training and a fursuit walk to Merlion Park.",
       "address": "Bayview Hotel, 30 Bencoolen Street, Singapore 189658, Singapore",
       "country": "SGP",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "Asia/Singapore",
       "attendeeCount": 17,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,7 +74,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

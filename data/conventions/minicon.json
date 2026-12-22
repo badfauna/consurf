@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgg001riae06h6pi9e9",
   "slug": "minicon",
   "name": "MiniCon",
@@ -22,6 +22,8 @@
       "slug": "minicon-2024",
       "name": "MiniCon",
       "url": "https://consurf.net/minicon-2024",
+      "theme": null,
+      "description": null,
       "address": "Hlavatce, 1359, 391 73 Hlavatce, Czechia",
       "country": "CZE",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/Prague",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,7 +44,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgh002eiae0xeisfui3",
   "slug": "babyfur-con",
   "name": "Babyfur Con",
@@ -22,6 +22,8 @@
       "slug": "babyfur-con-2019",
       "name": "Cub Con",
       "url": "https://consurf.net/babyfur-con-2019",
+      "theme": null,
+      "description": "Cub Con, the origin of Babyfur Con, took place May 16 to 19, 2019, within Biggest Little Fur Con. It consisted of two adjoining hotel suites, two 18+ panels, a meet-and-greet for the babyfur and AB/DL community, and a \"diaper Twister\" event. The meet-and-greet drew over 150 attendees.",
       "address": "Grand Sierra Resort & Casino (formerly known as Reno Hilton), Reno, NV, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Los_Angeles",
       "attendeeCount": 150,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3p01hoian0dzfrqeyj",
       "slug": "babyfur-con-2020",
       "name": "Babyfur Con",
       "url": "https://consurf.net/babyfur-con-2020",
+      "theme": null,
+      "description": "Virtual Babyfur Con was held on Zoom on April 25, 2020. Organizers expected about 50 attendees, but more than 400 people from over 20 countries took part, with 30% of tickets donated to people facing hardship. Around $4,500 was raised to help establish PACI.",
       "address": "Virtual",
       "country": "USA",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": null,
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3p01hpian0luih244s",
       "slug": "babyfur-con-2023",
       "name": "Babyfur Con",
       "url": "https://consurf.net/babyfur-con-2023",
+      "theme": null,
+      "description": "The first in-person Babyfur Con was held October 6 to 9, 2023, in Santa Cruz, California, with the hotel booked entirely for the convention. It reached its attendance cap of 500 and offered indoor and outdoor play spaces and several panels.",
       "address": "Santa Cruz, CA, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": "America/Los_Angeles",
       "attendeeCount": 500,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -87,13 +104,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3p01hqian0a2lw1s3v",
       "slug": "babyfur-con-2024",
       "name": "Babyfur Con",
       "url": "https://consurf.net/babyfur-con-2024",
+      "theme": null,
+      "description": "Babyfur Con 2024 took place September 26 to 30 in Santa Cruz, with the attendance cap raised to 550. It had 533 attendees.",
       "address": "Santa Cruz, CA, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -103,7 +123,10 @@
       "timezone": "America/Los_Angeles",
       "attendeeCount": 533,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -111,13 +134,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3p01hrian0m6bv4dwx",
       "slug": "babyfur-con-2025",
       "name": "Babyfur Con",
       "url": "https://consurf.net/babyfur-con-2025",
+      "theme": null,
+      "description": "BFC Plushie Invasion, a virtual Babyfur Con event, was held March 15 and 16, 2025, returning the convention to its online roots and bringing attendees together from around the world.",
       "address": "Santa Cruz, CA, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -127,7 +153,10 @@
       "timezone": "America/Los_Angeles",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -135,7 +164,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgf000tiae08an5jsi4",
   "slug": "fursquare",
   "name": "FurSquare",
@@ -22,6 +22,8 @@
       "slug": "fursquare-2018",
       "name": "FurSquare",
       "url": "https://consurf.net/fursquare-2018",
+      "theme": null,
+      "description": "The first FurSquare was held in 2018 at the E88 Bangkok in Bangkok, with 46 registered circles.",
       "address": "E88 Bangkok, Nakhon, Thailand",
       "country": "THA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Asia/Jakarta",
       "attendeeCount": 502,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z2y00lrian07xjucnap",
       "slug": "fursquare-2019",
       "name": "FurSquare",
       "url": "https://consurf.net/fursquare-2019",
+      "theme": null,
+      "description": "FurSquare 2019 was held September 7 at the KX Bangkok, with 54 registered circles.",
       "address": "The Matrix, Nakhon Pathom, NP 73000, Thailand",
       "country": "THA",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "Asia/Jakarta",
       "attendeeCount": 548,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3100p8ian0b2mxqnvo",
       "slug": "fursquare-2023",
       "name": "FurSquare",
       "url": "https://consurf.net/fursquare-2023",
+      "theme": null,
+      "description": "FurSquare 2023 was held September 2 at the KX Bangkok, with 77 registered circles.",
       "address": "The Matrix, Nakhon Pathom, NP 73000, Thailand",
       "country": "THA",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": "Asia/Jakarta",
       "attendeeCount": 1030,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -87,13 +104,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3300rkian02j97i4qc",
       "slug": "fursquare-2024",
       "name": "FurSquare",
       "url": "https://consurf.net/fursquare-2024",
+      "theme": null,
+      "description": "FurSquare 2024, the final edition, was held September 7 at the Berkeley Hotel Pratunam in Bangkok, with 120 registered circles.",
       "address": "The Berkeley Hotel Pratunam, 559, Phetchaburi Road, Ratchathewi District, 10400, Thailand",
       "country": "THA",
       "category": "ON_SITE",
@@ -103,7 +123,10 @@
       "timezone": "Asia/Jakarta",
       "attendeeCount": 1205,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -111,7 +134,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

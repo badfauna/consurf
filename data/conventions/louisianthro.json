@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgm005riae0lln7raiv",
   "slug": "louisianthro",
   "name": "Louisianthro",
@@ -22,6 +22,8 @@
       "slug": "frosty-fur-fest-2026",
       "name": "Frosty Fur Fest",
       "url": "https://consurf.net/frosty-fur-fest-2026",
+      "theme": "Winter Wonderland",
+      "description": "",
       "address": "Crowne Plaza Executive Center Baton Rouge, 4728 Constitution Avenue, Baton Rouge, LA 70808, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": 515,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 1800,
       "charityName": null,
       "onlinePlatforms": [],
@@ -46,13 +51,16 @@
           "isMain": true
         }
       ],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmlsvkzfc0005lc01sq2zdnb1",
       "slug": "louisianthro-2027",
       "name": "Louisianthro",
       "url": "https://consurf.net/louisianthro-2027",
+      "theme": "Enchanted Furries in the Forest",
+      "description": "",
       "address": "Crowne Plaza Executive Center Baton Rouge, 4728 Constitution Avenue, Baton Rouge, LA 70808, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -62,7 +70,10 @@
       "timezone": "America/Chicago",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -101,7 +112,8 @@
           "currency": "USD",
           "rateCutoff": null
         }
-      ]
+      ],
+      "importantDates": []
     }
   ]
 }

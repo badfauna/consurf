@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgn006diae0hd0xy8sy",
   "slug": "furry-spring-break",
   "name": "Furry Spring Break",
@@ -22,6 +22,8 @@
       "slug": "furry-spring-break-2001",
       "name": "Furry Spring Break",
       "url": "https://consurf.net/furry-spring-break-2001",
+      "theme": null,
+      "description": "Furry Spring Break was held March 2 to 4, 2001, at the Ramada Resort and Convention Center in Orlando, Florida, with Phil Morrissey as Guest of Honor.",
       "address": "Orlando, FL, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/New_York",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -41,7 +46,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

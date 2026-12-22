@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmgiswmgk0045iae0gwjpmwes",
   "slug": "sin-city-murr-con",
   "name": "Sin City Murr Con",
@@ -22,6 +22,8 @@
       "slug": "sin-city-murr-con-2020",
       "name": "Sin City Murr Con",
       "url": "https://consurf.net/sin-city-murr-con-2020",
+      "theme": null,
+      "description": null,
       "address": "Renaissance Las Vegas Hotel, 3400 Paradise Road, Las Vegas, NV 89169, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/Los_Angeles",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -39,13 +44,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3200qgian0arks46g8",
       "slug": "sin-city-murr-con-2021",
       "name": "Sin City Murr Con",
       "url": "https://consurf.net/sin-city-murr-con-2021",
+      "theme": null,
+      "description": null,
       "address": "Renaissance Las Vegas Hotel, 3400 Paradise Road, Las Vegas, NV 89169, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -55,7 +63,10 @@
       "timezone": "America/Los_Angeles",
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -63,13 +74,16 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     },
     {
       "id": "cmhpe4z3400suian0oiyo8p0y",
       "slug": "sin-city-murr-con-2022",
       "name": "Sin City Murr Con",
       "url": "https://consurf.net/sin-city-murr-con-2022",
+      "theme": "Murder Mystery",
+      "description": "The first Sin City Murr Con was held February 4 to 6, 2022, at the Renaissance Las Vegas Hotel after being postponed from 2020. It had 815 attendees and raised $7,697 for charity. The planned Guests of Honor were Ash, HoundsTEETH and XenoCat Artifacts.",
       "address": "Renaissance Las Vegas Hotel, 3400 Paradise Road, Las Vegas, NV 89169, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -79,7 +93,10 @@
       "timezone": "America/Los_Angeles",
       "attendeeCount": 815,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 7697,
       "charityName": null,
       "onlinePlatforms": [],
@@ -91,7 +108,8 @@
       "sources": [],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }

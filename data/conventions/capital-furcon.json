@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmnex06ps0028no0102ztvl7t",
   "slug": "capital-furcon",
   "name": "Capital Furcon",
@@ -22,6 +22,8 @@
       "slug": "capital-furcon-2027",
       "name": "Capital Furcon",
       "url": "https://consurf.net/capital-furcon-2027",
+      "theme": "Launch!",
+      "description": "CFC is a 21+ convention and will take place minutes from the nation's capital, at the Gaylord National Resort & Convention Center",
       "address": "Gaylord National Resort and Convention Center, 201 Waterfront Street, National Harbor, MD 20745, United States of America",
       "country": "USA",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "America/New_York",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": "NoVA Prism Center, Inc.",
       "onlinePlatforms": [],
@@ -41,7 +46,34 @@
       "sources": [],
       "createdAt": "2026-03-31T17:54:05.782Z",
       "venues": [],
-      "prices": []
+      "prices": [],
+      "importantDates": [
+        {
+          "id": "cmnexilpb002sno0177c4830t",
+          "description": "Artist's Alley: Application opens",
+          "datetime": "2026-04-06T00:00:00.000Z"
+        },
+        {
+          "id": "cmnexhey1002kno01xlex1hj9",
+          "description": "Dealer's Den Application Opens",
+          "datetime": "2026-07-06T00:00:00.000Z"
+        },
+        {
+          "id": "cmnexjgjj002wno01wop50mpj",
+          "description": "Panels: Application opens",
+          "datetime": "2026-08-01T00:00:00.000Z"
+        },
+        {
+          "id": "cmnexhx67002ono014m40g12m",
+          "description": "Dealer's Den Application Closes",
+          "datetime": "2026-08-31T12:59:00.000Z"
+        },
+        {
+          "id": "cmnexk2d40030no01vs1yrvk8",
+          "description": "Panels: Application closes",
+          "datetime": "2026-09-30T12:59:00.000Z"
+        }
+      ]
     }
   ]
 }

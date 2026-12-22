@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmmxokbo3001pti01nyg6zd8e",
   "slug": "sfj",
   "name": "Sachsen Furs Jahreswechsel",
@@ -22,6 +22,8 @@
       "slug": "sfj-2026",
       "name": "Sachsen Furs Jahreswechsel",
       "url": "https://consurf.net/sfj-2026",
+      "theme": "New Year's Eve",
+      "description": "Over 4 days, you’ll have a small program as well as various group activities.\r\n\r\nWith a new concept for this year, we will have an unforgettable New Year’s celebration. Stay tuned!\r\n\r\nFurther information and registration details will be available in Fall 2026!",
       "address": "DJH Jugendherberge Dessau-Roßlau, Dessau-Roßlau, Germany",
       "country": "DEU",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": null,
       "attendeeCount": null,
       "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
       "vendorCount": null,
+      "artistCount": null,
       "charityRaised": null,
       "charityName": null,
       "onlinePlatforms": [],
@@ -64,7 +69,8 @@
           "currency": "EUR",
           "rateCutoff": null
         }
-      ]
+      ],
+      "importantDates": []
     }
   ]
 }

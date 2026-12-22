@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/convention.schema.json",
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "id": "cmkj9isqw000kp401szcqmzcr",
   "slug": "spring-fur-con",
   "name": "SpringFurCon",
@@ -22,6 +22,8 @@
       "slug": "spring-fur-con-2026",
       "name": "SpringFurCon",
       "url": "https://consurf.net/spring-fur-con-2026",
+      "theme": "The Enchanted Forest",
+      "description": "he ice age of the last RhönDance is over, the sun is bringing warmth back to the world.\r\n\r\nWill you also witness nature turning the land green, rivers and streams shedding their ice, and life returning?\r\n\r\nSpringFurCon 1: The Enchanted Forest! The forest awakens in wisps of mist, and with it all the animals and magical creatures that live within it.",
       "address": "Mercure Hotel Schweinfurt Maininsel, Maininsel 10-12, 97424 Schweinfurt, Germany",
       "country": "DEU",
       "category": "ON_SITE",
@@ -31,7 +33,10 @@
       "timezone": "Europe/Berlin",
       "attendeeCount": 0,
       "fursuiterCount": 0,
+      "paradeCount": 0,
+      "volunteerCount": 0,
       "vendorCount": 0,
+      "artistCount": 0,
       "charityRaised": 0,
       "charityName": null,
       "onlinePlatforms": [],
@@ -46,7 +51,8 @@
           "isMain": true
         }
       ],
-      "prices": []
+      "prices": [],
+      "importantDates": []
     }
   ]
 }
