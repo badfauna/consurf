@@ -15,7 +15,7 @@
   "minAge": null,
   "website": "https://ainmhicon.ie/",
   "url": "https://consurf.net/conventions/ainmhicon",
-  "lastModified": "2026-11-01T17:15:19.692Z",
+  "lastModified": "2026-12-22T19:20:39.964Z",
   "events": [
     {
       "id": "cmhpe4z3g0178ian046ep0jqu",
@@ -31,17 +31,19 @@
       "startDate": "2026-04-11",
       "endDate": "2026-04-12",
       "timezone": "Europe/London",
-      "attendeeCount": null,
-      "fursuiterCount": null,
+      "attendeeCount": 379,
+      "fursuiterCount": 154,
       "paradeCount": null,
       "volunteerCount": null,
       "vendorCount": null,
       "artistCount": null,
-      "charityRaised": null,
+      "charityRaised": 13035.17,
       "charityName": "Seal Rescue Ireland",
       "onlinePlatforms": [],
       "guestsOfHonor": [],
-      "sources": [],
+      "sources": [
+        "https://bsky.app/profile/ainmhicon.ie/post/3mlecq2hduz2c"
+      ],
       "createdAt": "2026-01-12T16:29:47.458Z",
       "venues": [],
       "prices": [

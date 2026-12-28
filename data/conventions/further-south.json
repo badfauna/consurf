@@ -15,7 +15,7 @@
   "minAge": 18,
   "website": "https://furthersouth.uk/",
   "url": "https://consurf.net/conventions/further-south",
-  "lastModified": "2026-12-13T00:46:36.733Z",
+  "lastModified": "2026-12-27T22:45:03.246Z",
   "events": [
     {
       "id": "cmmozz6gb0069oa01bj3xm4em",
@@ -35,7 +35,7 @@
       "fursuiterCount": 0,
       "paradeCount": 0,
       "volunteerCount": 0,
-      "vendorCount": 0,
+      "vendorCount": 3,
       "artistCount": 0,
       "charityRaised": 400.11,
       "charityName": "Trans Pride Portsmouth",
@@ -65,10 +65,10 @@
       "fursuiterCount": 0,
       "paradeCount": 0,
       "volunteerCount": 0,
-      "vendorCount": 0,
+      "vendorCount": 6,
       "artistCount": 0,
       "charityRaised": 375.32,
-      "charityName": "",
+      "charityName": null,
       "onlinePlatforms": [],
       "guestsOfHonor": [],
       "sources": [],
@@ -106,16 +106,22 @@
       "venues": [],
       "prices": [
         {
-          "priceType": "Attendance ticket",
-          "amount": 75,
-          "currency": "GBP",
-          "rateCutoff": null
-        },
-        {
-          "priceType": "Day pass",
+          "priceType": "Day Pass",
           "amount": 25,
           "currency": "GBP",
-          "rateCutoff": null
+          "rateCutoff": "2026-12-31T00:00:00.000Z"
+        },
+        {
+          "priceType": "Full Duration",
+          "amount": 75,
+          "currency": "GBP",
+          "rateCutoff": "2026-12-31T00:00:00.000Z"
+        },
+        {
+          "priceType": "Two Days",
+          "amount": 50,
+          "currency": "GBP",
+          "rateCutoff": "2026-12-31T00:00:00.000Z"
         }
       ],
       "importantDates": [

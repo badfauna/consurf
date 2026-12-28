@@ -15,7 +15,7 @@
   "minAge": null,
   "website": "https://mephitfurmeet.org",
   "url": "https://consurf.net/conventions/mephit-fur-meet",
-  "lastModified": "2026-11-01T17:13:59.831Z",
+  "lastModified": "2026-12-26T04:00:21.185Z",
   "events": [
     {
       "id": "cmhpe4z2g000gian0me1o8wkl",
@@ -939,6 +939,38 @@
       "guestsOfHonor": [],
       "sources": [],
       "createdAt": "2026-01-25T04:49:22.977Z",
+      "venues": [],
+      "prices": [],
+      "importantDates": []
+    },
+    {
+      "id": "cmy3w3f2n0031kw0119ueazq9",
+      "slug": "mephit-fur-meet-2027",
+      "name": "Mephit Fur Meet",
+      "url": "https://consurf.net/mephit-fur-meet-2027",
+      "theme": "Space Station Mephit",
+      "description": "",
+      "address": "Olive Branch, MS, United States of America",
+      "country": "USA",
+      "category": "ON_SITE",
+      "isCancelled": false,
+      "startDate": "2027-09-03",
+      "endDate": "2027-09-05",
+      "timezone": "America/Chicago",
+      "attendeeCount": null,
+      "fursuiterCount": null,
+      "paradeCount": null,
+      "volunteerCount": null,
+      "vendorCount": null,
+      "artistCount": null,
+      "charityRaised": null,
+      "charityName": null,
+      "onlinePlatforms": [],
+      "guestsOfHonor": [],
+      "sources": [
+        "https://www.mephitfurmeet.org/"
+      ],
+      "createdAt": "2026-12-26T03:58:35.279Z",
       "venues": [],
       "prices": [],
       "importantDates": []

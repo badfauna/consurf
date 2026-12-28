@@ -942,6 +942,16 @@
           "datetime": "2026-08-01T00:00:00.000Z"
         },
         {
+          "id": "cmy6pledu0027kw018d92q8fg",
+          "description": "Pannel Application Closes",
+          "datetime": "2027-01-15T23:59:00.000Z"
+        },
+        {
+          "id": "cmy6pknok0023kw01wd0tmn4j",
+          "description": "DJ Application Closes",
+          "datetime": "2027-01-31T23:59:00.000Z"
+        },
+        {
           "id": "cmqzivr50002ilh01dj5rxswy",
           "description": "Early Bird Pricing Closes",
           "datetime": "2027-02-28T12:59:00.000Z"

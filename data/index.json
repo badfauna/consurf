@@ -1,7 +1,7 @@
 {
   "$schema": "https://raw.githubusercontent.com/badfauna/consurf/main/schema/index.schema.json",
   "schemaVersion": 4,
-  "generatedAt": "2026-12-22T17:38:23.069Z",
+  "generatedAt": "2026-12-28T17:37:53.195Z",
   "conventions": [
     {
       "id": "cmnwk0g800049mc011x2mi3in",
@@ -40,8 +40,8 @@
       "slug": "ainmhicon",
       "name": "Ainmhícon",
       "path": "data/conventions/ainmhicon.json",
-      "sha256": "79cecca878f2ada09e8eccc08b78707609ca770c68aed7e56921888a3dae5aef",
-      "lastModified": "2026-11-01T17:15:19.692Z"
+      "sha256": "2d6f97053b932aae9c0a3311b0e3cc3a411de7df97ee999c013da373b7921e02",
+      "lastModified": "2026-12-22T19:20:39.964Z"
     },
     {
       "id": "cmgiswmgh002ciae0kg5fi3de",
@@ -860,6 +860,14 @@
       "lastModified": "2026-11-01T17:17:30.606Z"
     },
     {
+      "id": "cmy6htzis0009kw01ewz1bzdu",
+      "slug": "furality",
+      "name": "Furality",
+      "path": "data/conventions/furality.json",
+      "sha256": "a11551b8dbaed87a1b6b4967ff72cd37b76b35022a93c9d232e20e01a1d83642",
+      "lastModified": "2026-12-28T00:33:55.765Z"
+    },
+    {
       "id": "cmneqtb9t000fno01o24ieuf3",
       "slug": "furcalvadance",
       "name": "FurCalvaDance",
@@ -1056,8 +1064,8 @@
       "slug": "furnal-equinox",
       "name": "Furnal Equinox",
       "path": "data/conventions/furnal-equinox.json",
-      "sha256": "93d02fa95c8fa45cd5ea4ae416a183d65acd58c0d21be1d6a898ea0af1bf50bc",
-      "lastModified": "2026-11-05T14:35:50.627Z"
+      "sha256": "7366a6fc78203c0d78bb96d5ca7262a91b2c487d34efebd3a7c68784b74148ba",
+      "lastModified": "2026-12-25T19:29:15.651Z"
     },
     {
       "id": "cmgiswmgb000ciae0yz6k7vrj",
@@ -1440,8 +1448,8 @@
       "slug": "further-south",
       "name": "Further South",
       "path": "data/conventions/further-south.json",
-      "sha256": "5a7586641a1cd2eaee7f357d1e32c9d77695ff5ba44be2815a96e48954256faa",
-      "lastModified": "2026-12-13T00:46:36.733Z"
+      "sha256": "060acc45c0d2b50b7952626cb2ac91eb5022a6900a4f5ab6b87708bb1b359fca",
+      "lastModified": "2026-12-27T22:45:03.246Z"
     },
     {
       "id": "cmgiswmgg001xiae0nj7vdbh0",
@@ -1544,7 +1552,7 @@
       "slug": "fwa",
       "name": "Furry Weekend Atlanta",
       "path": "data/conventions/fwa.json",
-      "sha256": "84207639f7c8862454e4fd36d76967642fe59b04948784fb597b0d24547046b2",
+      "sha256": "21bda53ced6db36f88f588457b4bb441441666c49e97bd7227e950e78868d7d8",
       "lastModified": "2026-11-01T17:14:14.317Z"
     },
     {
@@ -1896,8 +1904,8 @@
       "slug": "mephit-fur-meet",
       "name": "Mephit Fur Meet",
       "path": "data/conventions/mephit-fur-meet.json",
-      "sha256": "51e74db09a49ecbf72c0d4c92e62b48d0d8107bb9329742def11bf7b3802bc28",
-      "lastModified": "2026-11-01T17:13:59.831Z"
+      "sha256": "82bab4d63328acde9c49ae39bee7836359cd743dbb255ca346b01d8d86a6edab",
+      "lastModified": "2026-12-26T04:00:21.185Z"
     },
     {
       "id": "cmgiswmge000liae0v5tppe0e",
@@ -2128,8 +2136,8 @@
       "slug": "painted-desert-fur-con",
       "name": "Painted Desert Fur Con",
       "path": "data/conventions/painted-desert-fur-con.json",
-      "sha256": "20574157682e8f86762926bdb2b829de5710b1fa8a2461fa227e2924d4aa56ab",
-      "lastModified": "2026-11-01T17:07:30.704Z"
+      "sha256": "93fbbe8965df7df55784f13c1ce443f58e977c5b1fe7a5842f6aecf31ae1a36b",
+      "lastModified": "2026-12-28T14:26:14.790Z"
     },
     {
       "id": "cms9ungdr006pp601z9vgwgqh",
@@ -2408,8 +2416,8 @@
       "slug": "scotiacon",
       "name": "Scotiacon",
       "path": "data/conventions/scotiacon.json",
-      "sha256": "b8faa4ef109e9ea8dcaaec1e9e1ea9440dedf1ab6fe3223cdce62adabacd9273",
-      "lastModified": "2026-11-01T17:12:36.254Z"
+      "sha256": "b9c4d0ec823efa1bf1b9391e2b291d9845191f0ad07673ad8119a4a2ef4772c3",
+      "lastModified": "2026-12-24T17:24:20.503Z"
     },
     {
       "id": "cmlegdk23001ulx014fbua067",

@@ -15,7 +15,7 @@
   "minAge": null,
   "website": "https://furnalequinox.com",
   "url": "https://consurf.net/conventions/furnal-equinox",
-  "lastModified": "2026-11-05T14:35:50.627Z",
+  "lastModified": "2026-12-25T19:29:15.651Z",
   "events": [
     {
       "id": "cmhpe4z2k0054ian0l3fa7sb8",
@@ -719,7 +719,7 @@
           "priceType": "Supporter (Pre-Reg)",
           "amount": 220,
           "currency": "CAD",
-          "rateCutoff": "2027-11-30T23:59:00.000Z"
+          "rateCutoff": "2026-11-30T00:00:00.000Z"
         }
       ],
       "importantDates": [
@@ -747,6 +747,11 @@
           "id": "cmulut1x0007ap6012vwn9k68",
           "description": "Registration: Pre-Reg Ends (Higher Tiers)",
           "datetime": "2026-11-30T12:59:00.000Z"
+        },
+        {
+          "id": "cmxz97vhp000akw01twnsygcu",
+          "description": "Overflow hotel opens",
+          "datetime": "2026-12-18T12:00:00.000Z"
         },
         {
           "id": "cmuluti1x007ep6013rpudza0",
